@@ -15,9 +15,9 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-11-29)
+## Latest (2026-11-30)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-11-29T23:00:49.881Z. 0 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-11-30T23:00:50.847Z. 0 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
 _No items above the threshold today._
 
@@ -38,6 +38,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-11-30](archive/2026-11-30.md)
 - [2026-11-29](archive/2026-11-29.md)
 - [2026-11-28](archive/2026-11-28.md)
 - [2026-11-27](archive/2026-11-27.md)
@@ -67,7 +68,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-03](archive/2026-11-03.md)
 - [2026-11-02](archive/2026-11-02.md)
 - [2026-11-01](archive/2026-11-01.md)
-- [2026-10-31](archive/2026-10-31.md)
 
 Full list in [`archive/`](archive/).
 
