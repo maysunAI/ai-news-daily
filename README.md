@@ -15,11 +15,63 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-11-30)
+## Latest (2026-12-01)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-11-30T23:00:50.847Z. 0 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-01T23:00:51.000Z. 4 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-_No items above the threshold today._
+### [Everything That Happened in AI Today Tuesday, December 1 (Anthropic delays next-model pretraining to January)](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-1-2026/)
+
+`score 25` · Company moves · 🇬🇧 English · via The Neuron
+
+According to The Neuron’s summary on December 1, Anthropic will postpone the pre-training of the next-generation model by at least six weeks (from November to January). Amodei said the reason is to strengthen the security protection of model weights and improve the quality of alignment. This statement comes from a syndicated briefing, and the original text has not yet been found.
+
+<details><summary>中文摘要</summary>
+
+据The Neuron 12月1日汇总，Anthropic将下一代模型的预训练至少推迟六周（由11月推到1月），Amodei称原因是要加强模型权重的安全保护并提升对齐质量。该说法来自聚合简报，尚未找到一手原文。
+
+</details>
+
+---
+
+### [Nvidia announces Kyber Galaxy AI infrastructure for orbital data centers with SpaceX](https://aiedgeinsights.com/ai-news-today-top-6-artificial-intelligence-updates-december-1-2026/)
+
+`score 25` · Company moves · 🇬🇧 English · via AI News Today (aiedgeinsights)
+
+According to a summary of AI Daily on December 1, Nvidia announced that it will jointly design Kyber Galaxy, an AI infrastructure for orbital data centers, with SpaceX. The source is an aggregate page, and the details (specifications, schedule) have not been verified.
+
+<details><summary>中文摘要</summary>
+
+据12月1日AI日报汇总，英伟达宣布与SpaceX联合设计面向轨道数据中心的AI基础设施Kyber Galaxy。来源为聚合页，细节（规格、时间表）未核实。
+
+</details>
+
+---
+
+### [Hut 8 signs 18-year, $7.2 billion lease for AI data center](https://explainx.ai/catch-up-on-ai/2026-12-01)
+
+`score 25` · Company moves · 🇬🇧 English · via explainx.ai daily digest
+
+According to AI summary on December 1, Hut 8, a data center operator transformed from a mining company, signed an 18-year AI data center lease with an unnamed cutting-edge AI developer totaling US$7.2 billion. The source is an aggregate page, and the identity of the tenant is not disclosed.
+
+<details><summary>中文摘要</summary>
+
+据12月1日AI汇总，矿企转型的数据中心运营商Hut 8与一家未具名的前沿AI开发商签下为期18年、总额72亿美元的AI数据中心租约。来源为聚合页，租户身份未披露。
+
+</details>
+
+---
+
+### [OpenAI countersues Apple](https://ai.info/daily/2026-12-01)
+
+`score 20` · Company moves · 🇬🇧 English · via ai.info Daily
+
+According to the ai.info daily report on December 1, OpenAI filed a countersuit against Apple. The source is an aggregation page. The cause of the lawsuit and the details of the claims cannot be verified, and only clues are recorded.
+
+<details><summary>中文摘要</summary>
+
+据ai.info 12月1日日报，OpenAI对苹果提起反诉。来源为聚合页，诉讼起因与诉求细节未能核实，仅作线索记录。
+
+</details>
 
 
 ---
@@ -38,6 +90,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-01](archive/2026-12-01.md)
 - [2026-11-30](archive/2026-11-30.md)
 - [2026-11-29](archive/2026-11-29.md)
 - [2026-11-28](archive/2026-11-28.md)
@@ -67,7 +120,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-04](archive/2026-11-04.md)
 - [2026-11-03](archive/2026-11-03.md)
 - [2026-11-02](archive/2026-11-02.md)
-- [2026-11-01](archive/2026-11-01.md)
 
 Full list in [`archive/`](archive/).
 
