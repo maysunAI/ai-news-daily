@@ -15,229 +15,285 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-03)
+## Latest (2026-12-04)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-03T23:01:35.000Z. 16 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-04T23:03:36.000Z. 20 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Nvidia CEO Jensen Huang Senate testimony: Live updates](https://www.cnbc.com/amp/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html)
+### ⭐ [Qwen4-35B-A3B open weights](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 
-`score 85` · Policy & safety · 🇬🇧 English · via CNBC
+`score 90` · Open-source projects · 🇬🇧 English · via Hugging Face (Qwen)
 
-On December 3, Jen-Hsun Huang publicly testified before the Senate Banking Committee. Members of both parties questioned whether chips had flowed into China, his relationship with people alleged to have Chinese intelligence background, and the company's succession plan. He admitted personal mistakes and extramarital affairs but denied leaking secrets. After the meeting, the committee voted to summon Commerce Secretary Lutnick.
+Alibaba Qianwen opens Qwen4-35B-A3B weight, total parameters 35B, activation 3B, supports image and text input. Small activation scale lowers the threshold for local deployment.
 
 <details><summary>中文摘要</summary>
 
-12月3日黄仁勋在参议院银行委员会公开作证，两党议员追问芯片是否流入中国、其与被指有中国情报背景人士的关系以及公司接班计划；他承认个人错误和婚外情但否认泄密，委员会会后表决传唤商务部长Lutnick。
+阿里千问开放Qwen4-35B-A3B权重，总参数35B、激活3B，支持图文输入。小激活规模降低了本地部署门槛。
 
 </details>
 
 ---
 
-### ⭐ [AI startup Cognition valued at $78 billion in $3 billion funding round](https://wncy.com/2026/12/03/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/)
+### ⭐ [MedGemma 2](https://blog.google/innovation-and-ai/technology/health/medgemma-2/)
 
-`score 75` · Company moves · 🇬🇧 English · via Reuters (WNCY)
+`score 75` · Model & product releases · 🇬🇧 English · via Google Blog
 
-Cognition, the developer of the programming intelligence Devin, has raised more than US$3 billion and is valued at US$78 billion; the company said annual revenue has increased from nearly US$900 million to more than US$1.4 billion.
+Google releases MedGemma 2, an open medical model based on Gemma 4, which developers can run on servers or offline devices.
 
 <details><summary>中文摘要</summary>
 
-编程智能体Devin的开发商Cognition融资逾30亿美元，估值780亿美元；公司称年化收入从近9亿美元增至超14亿美元。
+Google发布基于Gemma 4的开放医疗模型MedGemma 2，开发者可在服务器或离线设备上运行。
 
 </details>
 
 ---
 
-### ⭐ [DeepSeek open source production-grade Huawei Ascend inference code DeepInfer](https://www.ithome.com/1/035/314.htm)
+### ⭐ [Nvidia faces only more scrutiny after CEO Jensen Huang's bruising week in Washington](https://www.bnnbloomberg.ca/business/company-news/2026/12/04/nvidia-faces-only-more-scrutiny-after-ceo-jensen-huangs-bruising-week-in-washington/)
 
-`score 75` · Open-source projects · 🇨🇳 Chinese · via IT之家
+`score 70` · Policy & safety · 🇬🇧 English · via BNN Bloomberg (AP)
 
-DeepSeek open source DeepInfer's production-level inference code on Huawei's Ascend platform, optimizing operators, communication and memory management, which is conducive to the deployment of large models on domestic computing power.
+Huang Jen-Hsun admitted at a Senate hearing on December 3 that Nvidia chips were likely to be smuggled to China and said that he had not disclosed his personal relationship to the board of directors; the chairman of the Senate Banking Committee expressed his willingness to subpoena the board of directors. The company still has no CEO succession plan.
 
 <details><summary>中文摘要</summary>
 
-DeepSeek开源DeepInfer在华为昇腾平台上的生产级推理代码，优化算子、通信与内存管理，有利于大模型在国产算力上部署。
+黄仁勋12月3日在参议院听证中承认Nvidia芯片很可能被走私到中国，并表示未向董事会披露其私人关系；参议院银行委员会主席表示愿意传唤董事会。公司目前仍没有CEO继任计划。
 
 </details>
 
 ---
 
-### ⭐ [Anthropic, Microsoft and others urge post-quantum encryption push](https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html)
+### ⭐ [Trump AI task force sets year-end deadline for external auditors](https://www.bloomberg.com/news/articles/2026-12-04/trump-ai-task-force-sets-year-end-deadline-for-external-auditors)
 
-`score 70` · Policy & safety · 🇬🇧 English · via CNBC
+`score 70` · Policy & safety · 🇬🇧 English · via Bloomberg
 
-Following the warning issued by the NSA, Anthropic, OpenAI, Google, Microsoft, Apple, Amazon and other companies jointly called for accelerating the upgrade to stronger (quantum-resistant) encryption; the background is that Anthropic said that its model has made progress on relevant mathematical problems and there is currently no realistic security impact.
+The White House AI Working Group requires OpenAI, Anthropic, Google, Meta, Nvidia, and SpaceX to form internal security teams and hire external auditors by December 31, and establish an independent compliance committee by January 31. The arrangement is voluntary and provides no penalties.
 
 <details><summary>中文摘要</summary>
 
-继NSA发出警告后，Anthropic、OpenAI、Google、微软、苹果、亚马逊等公司联合呼吁加快升级到更强（抗量子）的加密；背景是Anthropic称其模型在相关数学问题上取得进展，目前尚无现实安全影响。
+白宫AI工作组要求OpenAI、Anthropic、Google、Meta、Nvidia、SpaceX在12月31日前组建内部安全团队并聘请外部审计方，1月31日前成立独立合规委员会。该安排为自愿性质，未规定处罚。
 
 </details>
 
 ---
 
-### ⭐ [MiniMax flagship model M4 released: long-range encoding performance significantly improved, adaptable to domestic chips such as Huawei 950DT](https://news.17173.com/content/12042026/023506751.shtml)
+### ⭐ [GPT-6.2 Astra solves UK AISI 'Zero Energy' cyber range; NCSC urges action](https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc)
 
-`score 70` · Model & product releases · 🇨🇳 Chinese · via 17173 / 新浪
+`score 70` · Policy & safety · 🇬🇧 English · via The Next Web
 
-MiniMax released the native multi-modal MoE model M4 (total parameters 2.74 trillion, 1 million token context), focusing on long-range programming and adapting to domestic chips; the weight has not yet been opened, and it is promised to be open source after security evaluation.
+According to the British AI Security Research Institute, the pre-release version of GPT-6.2 Astra with security protection turned off has broken through its network range in all 12 tests, with the fastest record of about 5 hours and a cost of about 50 US dollars. The UK NCSC calls on agencies to immediately reassess their defense capabilities.
 
 <details><summary>中文摘要</summary>
 
-MiniMax发布原生多模态MoE模型M4（总参数2.74万亿、100万token上下文），主打长程编程并适配国产芯片；权重尚未开放，承诺安全评测后开源。
+英国AI安全研究所称，关闭安全防护的GPT-6.2 Astra预发布版在12次测试中全部攻破其网络靶场，最快记录约5小时、成本约50美元。英国NCSC呼吁各机构立即重新评估防御能力。
 
 </details>
 
 ---
 
-### ⭐ [AWS brings Claude into customer data centers (Claude on-premises via AI Factories)](https://dealroom.co/news/177644-aws-puts-anthropic-s-claude-in-customer-data-centres-for-first-time/)
+### ⭐ [DeepSeek may limit open-source releases, citing safety issues](https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues)
 
-`score 70` · Model & product releases · 🇬🇧 English · via dealroom.co
+`score 70` · Policy & safety · 🇬🇧 English · via Bloomberg
 
-AWS and Anthropic announced at re:Invent that enterprises can run Claude in their own data centers through AWS AI Factories and Bedrock, with AWS responsible for deployment and operation. This is the first time that Claude supports local deployment.
+DeepSeek issued an AI risk management and control policy, stating that if the model lacks clear security margins in high-risk areas such as cyber attacks and biochemical threats, it will not be open for download. This may change its usual open weight approach.
 
 <details><summary>中文摘要</summary>
 
-AWS与Anthropic在re:Invent宣布，企业可通过AWS AI Factories和Bedrock在自有数据中心运行Claude，由AWS负责部署运维，这是Claude首次支持本地部署。
+DeepSeek发布AI风险管控政策，表示若模型在网络攻击、生化威胁等高风险领域缺乏明确安全余量，将不开放下载。这可能改变其一贯的开放权重做法。
 
 </details>
 
 ---
 
-### ⭐ [E.U. preliminarily finds Meta failed to stop AI scam ads on Facebook and Instagram](https://qz.com/eu-meta-ai-scam-ads-facebook-instagram-120326)
+### ⭐ [Google DeepMind agents prove part of a 1984 number-theory prediction (Cohen–Lenstra)](https://github.com/google-deepmind/superhuman/blob/main/cohen_lenstra/README.md)
 
-`score 70` · Policy & safety · 🇬🇧 English · via Quartz
+`score 70` · Research & papers · 🇬🇧 English · via GitHub (google-deepmind)
 
-The European Commission preliminarily determined on December 3 that Meta failed to adequately prevent fraudulent advertising (including AI forged content), violating the Digital Services Act, and could be fined up to 6% of global annual turnover; Meta denied that this is not yet a final ruling.
+Gemini 4-based agents, guided by mathematicians, proved part of a 42-year-old number theory prediction. The paper has not been peer-reviewed or formally verified in silico.
 
 <details><summary>中文摘要</summary>
 
-欧盟委员会12月3日初步认定Meta未充分防范诈骗广告（含AI伪造内容），违反《数字服务法》，最高可罚全球年营业额6%；Meta否认，尚非最终裁决。
+基于Gemini 4的智能体在数学家指导下证明了一个提出42年的数论预测的一部分。论文尚未经过同行评审或计算机形式化验证。
 
 </details>
 
 ---
 
-### ⭐ [Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say](https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309)
+### ⭐ [[经济] US economy shed 6,000 jobs in November, clouding the picture for the Fed](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)
 
-`score 60` · Company moves · 🇬🇧 English · via Reuters (Investing.com)
+`score 60` · Company moves · 🇬🇧 English · via CNBC
 
-According to people familiar with the matter, Tencent, Alibaba, and Byte are planning to shift part of Nvidia's chip and computing power budgets to domestic suppliers in 2027 due to new U.S. export restrictions; the proportion has not yet been finalized.
+Non-farm employment in the United States fell by 6,000 in November, while the market had expected an increase of 86,000; the unemployment rate dropped to 4% but the size of the labor force shrank. The data further complicates the outlook for next week's Federal Reserve interest rate meeting.
 
 <details><summary>中文摘要</summary>
 
-据知情人士，腾讯、阿里、字节因美国新出口限制，拟把2027年部分英伟达芯片与算力预算转向国产供应商；比例尚未最终确定。
+美国11月非农就业减少6000人，市场原预期增加8.6万人；失业率降至4%但劳动力规模收缩。数据使下周美联储议息前景更复杂。
 
 </details>
 
 ---
 
-### ⭐ [Meta nears deals worth tens of billions to rent Google's AI chips](https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg)
+### ⭐ [[经济] AI stocks slide on OpenAI growth jitters](https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html)
 
-`score 60` · Company moves · 🇬🇧 English · via The Next Web
+`score 60` · Company moves · 🇬🇧 English · via CNBC
 
-According to Bloomberg, Meta is close to reaching an agreement worth tens of billions of dollars to rent TPU computing power to Crux AI and Google Cloud backed by Blackstone and Alphabet; it has not yet signed a contract.
+Affected by WSJ's report that OpenAI's fourth-quarter revenue was lower than internal targets, Nasdaq fell approximately 2.3%, the S&P 500 fell approximately 1.5%, and Oracle fell nearly 9% during intraday trading on December 4. The annual revenue figure of approximately US$50 billion has not been announced by OpenAI.
 
 <details><summary>中文摘要</summary>
 
-据彭博报道，Meta接近达成价值数百亿美元的协议，向Blackstone与Alphabet支持的Crux AI及Google Cloud租用TPU算力；尚未签约。
+受WSJ报道OpenAI第四季度收入低于内部目标影响，12月4日盘中纳斯达克下跌约2.3%、标普500下跌约1.5%，Oracle跌近9%。年化收入约500亿美元的数字未经OpenAI公布。
 
 </details>
 
 ---
 
-### [US DOJ issues guidance on evaluating compliance programs at companies using AI](https://www.mlex.com/mlex/financial-crime/articles/2562777)
+### ⭐ [Nvidia shares slide as Semafor reports company expected to delay 10-Q filing](https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-slide-semafor-reports-143734087.html)
 
-`score 45` · Policy & safety · 🇬🇧 English · via MLex
+`score 60` · Company moves · 🇬🇧 English · via Yahoo Finance
 
-The U.S. Department of Justice has issued guidance on how prosecutors can evaluate the compliance systems of companies that develop, deploy, or use AI; reports indicate that the Department of Justice will not act as a general AI regulator.
+Semafor reported that Nvidia is expected to delay submitting its quarterly 10-Q report, and its stock price fell sharply on December 4. There are also reports that the CFO explained that it was for additional review of risk disclosures.
 
 <details><summary>中文摘要</summary>
 
-美国司法部发布指引，说明检察官如何评估开发、部署或使用AI的公司的合规体系；报道称司法部表示不会充当通用AI监管者。
+Semafor报道称Nvidia预计推迟提交季度10-Q报告，股价12月4日大幅下跌。另有报道称CFO解释是为了对风险披露做额外审查。
 
 </details>
 
 ---
 
-### [Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response](https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/)
+### ⭐ [Tesla and SpaceX aren't merging yet: 'We cannot guarantee that we will'](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)
 
-`score 40` · Research & papers · 🇬🇧 English · via MarkTechPost
+`score 60` · Company moves · 🇬🇧 English · via TechCrunch
 
-DeepMind released CellGemma (Apache 2.0), an open model based on Gemma 4, which predicts the response of human cells to interventions such as drugs and gene editing, and can perform virtual screening on a single GPU.
+Tesla's chairman said at the shareholder meeting that merger talks with SpaceX have not yet reached an agreement. Any merger would require approval from shareholders of both parties and could force Tesla to sell its China operations.
 
 <details><summary>中文摘要</summary>
 
-DeepMind发布基于Gemma 4的开放模型CellGemma（Apache 2.0），预测人体细胞对药物、基因编辑等干预的反应，可单GPU做虚拟筛选。
+Tesla董事长在股东大会上表示与SpaceX的合并谈判尚未达成协议。任何合并都需双方股东批准，且可能迫使Tesla出售中国业务。
 
 </details>
 
 ---
 
-### [Ai2 releases MolmoWeb 2, open web agents that beat Claude Opus 4.6 on one test](https://startupfortune.com/ai2-releases-molmoweb-2-open-web-agents-that-beat-claude-opus-46-on-one-test/)
+### ⭐ [Google Pillowfort: a Labs experiment for making games with AI](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)
 
-`score 40` · Open-source projects · 🇬🇧 English · via Startup Fortune
+`score 60` · Model & product releases · 🇬🇧 English · via The Verge
 
-Ai2 open source MolmoWeb 2 visual web agent (weights, data and training code are all public); the score exceeding Claude Opus 4.6 is the result of self-test.
+Google Labs launches Pillowfort, an experimental web canvas that can turn ideas or sketches into playable 2D/3D games.
 
 <details><summary>中文摘要</summary>
 
-Ai2开源MolmoWeb 2视觉网页智能体（权重、数据和训练代码全部公开）；超过Claude Opus 4.6的成绩为其自测结果。
+Google Labs推出实验性网页画布Pillowfort，可把创意或草图变成可玩的2D/3D游戏。
 
 </details>
 
 ---
 
-### [Xiaomi opens robotics model that edits training scenes across multiple cameras](https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/)
+### ⭐ [Mistral's latest AI model tackles physics instead of language](https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language)
 
-`score 40` · Open-source projects · 🇬🇧 English · via TechNode
+`score 60` · Model & product releases · 🇬🇧 English · via Semafor
 
-Xiaomi's open source 34B embodied intelligent model Xiaomi-Robotics-U1 can be used to consistently edit multi-view training images according to text instructions to expand robot training data.
+Mistral released the 1.5B parameter collision simulation basic model Crashtral, which can predict the complete collision trajectory of a vehicle within seconds; it is also reported that its open weight plan will be released in January 2027.
 
 <details><summary>中文摘要</summary>
 
-小米开源34B具身智能模型Xiaomi-Robotics-U1，可按文字指令对多视角训练画面做一致编辑，用于扩充机器人训练数据。
+Mistral发布1.5B参数的碰撞仿真基础模型Crashtral，可在数秒内预测车辆完整碰撞轨迹；另据报道其开放权重计划于2027年1月发布。
 
 </details>
 
 ---
 
-### [[经济] Japan stocks higher at close of trade; Nikkei 225 up 1.61%](https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-161-5063436)
+### ⭐ [DoorDash says AI used to hack customers in US, Canada, Australia](https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia)
 
-`score 40` · Company moves · 🇬🇧 English · via Investing.com
+`score 60` · Policy & safety · 🇬🇧 English · via Bloomberg
 
-According to Investing.com, the Nikkei 225 Index closed up 1.61% on Thursday (December 3); during the same period, the market focused on the risk of Japanese yen exchange rate intervention and the Bank of Japan meeting on December 18.
+DoorDash said hackers used AI tools to obtain customer names, email addresses, phone numbers and addresses, without passwords and bank card information; the number of people affected has not been announced.
 
 <details><summary>中文摘要</summary>
 
-据Investing.com，日经225指数周四（12月3日）收涨1.61%；同期市场关注日元汇率干预风险及日银12月18日会议。
+DoorDash称黑客利用AI工具获取了客户姓名、邮箱、电话和地址，不含密码与银行卡信息；受影响人数未公布。
 
 </details>
 
 ---
 
-### [China unveils humanoid military robot](https://www.timeslive.co.za/news/world/2026-12-03-china-unveils-humanoid-military-robot/)
+### [Tim Scott clears AI Overwatch, Chip Security and MATCH Acts for the NDAA](https://explainx.ai/blog/tim-scott-clears-ai-overwatch-chip-security-match-acts-ndaa-december-2026)
 
-`score 25` · Company moves · 🇬🇧 English · via TimesLIVE
+`score 55` · Policy & safety · 🇬🇧 English · via explainx.ai
 
-For the first time, China Central Television has released footage of a life-size military humanoid robot that can cooperate with a pack of robotic wolves. It is expected to be unveiled at the Zhuhai Air Show next week; it is not clear whether it has been installed.
+The chairman of the Senate Banking Committee agreed to incorporate three AI chip control bills into the fiscal year 2027 National Defense Authorization Act. The bill still needs to be passed by both houses of Congress and signed by the president, and has not yet become law.
 
 <details><summary>中文摘要</summary>
 
-中国央视首次公开可与机器狼群协同的真人大小军用人形机器人画面，预计下周在珠海航展亮相；是否已列装尚不清楚。
+参议院银行委员会主席同意把三项AI芯片管制法案并入2027财年国防授权法案。该法案仍需两院通过并经总统签署，尚未成为法律。
 
 </details>
 
 ---
 
-### [PIA Automation and Siemens test humanoid robot on live production line](https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/)
+### [Gemini 4 Neon now available for AI Mode in Google Search](https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search)
 
-`score 25` · Company moves · 🇬🇧 English · via Robotics & Automation News
+`score 45` · Model & product releases · 🇬🇧 English · via 9to5Google
 
-PIA Automation and Siemens are testing the humanoid robot I-Bot 2.0 on the actual production line in Germany, with the goal of reaching industrial application level in 2027.
+Google allows AI Pro and Ultra subscribers to choose Gemini 4 Neon in search AI Mode, and the default model is still Hydrogen.
 
 <details><summary>中文摘要</summary>
 
-PIA Automation与西门子在德国实际产线测试人形机器人I-Bot 2.0，目标是2027年达到工业应用水平。
+Google向AI Pro和Ultra订阅用户开放在搜索AI Mode中选用Gemini 4 Neon，默认模型仍为Hydrogen。
+
+</details>
+
+---
+
+### [OpenAI tells employees it must 'lean into' the pressures of being a public company](https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html)
+
+`score 40` · Company moves · 🇬🇧 English · via CNBC
+
+In an internal memo, OpenAI President Brockman asked employees to prepare for public company-level scrutiny and to use revenue instead of weekly active users as the most important indicator. The IPO is expected in 2027.
+
+<details><summary>中文摘要</summary>
+
+OpenAI总裁Brockman在内部备忘录中要求员工准备接受上市公司级别的审视，并以收入取代周活跃用户作为最重要指标。IPO预计在2027年。
+
+</details>
+
+---
+
+### [Anthropic to join Nasdaq 100 at annual index review](https://www.bloomberg.com/news/articles/2026-12-04/anthropic-to-join-nasdaq-100-at-annual-index-review)
+
+`score 40` · Company moves · 🇬🇧 English · via Bloomberg
+
+Anthropic will be included in the Nasdaq 100 Index during the annual adjustment in December.
+
+<details><summary>中文摘要</summary>
+
+Anthropic将在12月年度调整中被纳入纳斯达克100指数。
+
+</details>
+
+---
+
+### [F5 to acquire AI agent security firm Zenity for about $700M](https://explainx.ai/blog/f5-acquires-zenity-700-million-ai-agent-security-deal-december-2026)
+
+`score 25` · Company moves · 🇬🇧 English · via explainx.ai
+
+F5 announced the acquisition of Zenity, an AI agent security company, for approximately US$700 million, reflecting that agent security has become a hot spot for mergers and acquisitions.
+
+<details><summary>中文摘要</summary>
+
+F5宣布以约7亿美元收购AI智能体安全公司Zenity，反映智能体安全成为并购热点。
+
+</details>
+
+---
+
+### [[经济] Japanese Yen gains ground amid intervention risks, US NFP data in focus](https://www.fxstreet.com/news/japanese-yen-gains-ground-amid-intervention-risks-us-nfp-data-in-focus-202612040023)
+
+`score 25` · Company moves · 🇬🇧 English · via FXStreet
+
+The USD/JPY was around 160.90 during the Asian session on December 4; Japan’s Finance Minister expressed his readiness to take “decisive action” in the foreign exchange market.
+
+<details><summary>中文摘要</summary>
+
+美元兑日元12月4日亚洲时段在160.90附近；日本财务大臣表示准备在外汇市场采取“果断行动”。
 
 </details>
 
@@ -258,6 +314,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
 - [2026-12-02](archive/2026-12-02.md)
 - [2026-12-01](archive/2026-12-01.md)
@@ -287,7 +344,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-07](archive/2026-11-07.md)
 - [2026-11-06](archive/2026-11-06.md)
 - [2026-11-05](archive/2026-11-05.md)
-- [2026-11-04](archive/2026-11-04.md)
 
 Full list in [`archive/`](archive/).
 
