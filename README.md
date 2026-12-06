@@ -15,313 +15,103 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-05)
+## Latest (2026-12-06)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-05T23:03:50.258Z. 22 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-06T23:01:19.619Z. 7 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Joint statement on recent advances in cryptography (OpenAI & Anthropic)](https://openai.com/index/joint-statement-recent-advances-cryptography)
+### ⭐ [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)
 
-`score 100` · Policy & safety · 🇬🇧 English · via OpenAI
+`score 60` · Model & product releases · 🇬🇧 English · via Google Blog
 
-OpenAI and Anthropic jointly stated that their unreleased models have discovered mathematical weaknesses in some Internet encryption algorithms (which do not affect the new post-quantum standard and have no direct threat yet), and stated that they will complete the post-quantum migration before the first half of 2027.
+Google released a summary of its November AI dynamics on December 3, covering the three versions of Gemini 4 Neon, Carbon, and Hydrogen (Neon for complex work, Hydrogen for daily tasks) and the real-time world generation model Genie 4. The lightweight smart glasses are now available for pre-order and will begin shipping on December 10.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 与 Anthropic 联合声明称两家的未发布模型分别发现了部分互联网加密算法的数学弱点（不影响新的后量子标准，暂无直接威胁），并表示将在 2027 年上半年前完成后量子迁移。
+谷歌12月3日发布11月AI动态汇总，涵盖Gemini 4 Neon、Carbon、Hydrogen三个版本（Neon面向复杂工作、Hydrogen面向日常任务）以及实时世界生成模型Genie 4。轻量智能眼镜已开放预订，12月10日开始发货。
 
 </details>
 
 ---
 
-### ⭐ [Nvidia delays 10-Q, discloses material weaknesses; faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
+### [Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways](https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways)
 
-`score 75` · Company moves · 🇬🇧 English · via TechCrunch
+`score 55` · Policy & safety · 🇬🇧 English · via Al Jazeera
 
-Nvidia told the SEC that its quarterly report will be overdue (expected to be submitted before December 9), and disclosed two major internal control deficiencies, saying that senior management failed to set the proper tone; the internal investigation into Huang Renxun-related incidents is still ongoing, and the stock price fell sharply on Friday.
+Huang Jensen publicly admitted for the first time at a Senate Banking Committee hearing on December 3 that Nvidia chips had been smuggled into China. He also emphasized that the company complied with export rules and had no control over the whereabouts of chips after they left the supply chain. He also noted the creation of a new chief compliance officer, vice president of global intelligence and the board's National Security and Export Controls Committee.
 
 <details><summary>中文摘要</summary>
 
-Nvidia 向 SEC 表示季报将逾期（预计 12 月 9 日前提交），并披露两项内控重大缺陷，指高层未树立应有基调；对黄仁勋相关事件的内部调查仍在进行，周五股价大幅下跌。
+黄仁勋12月3日在参议院银行委员会听证会上首次公开承认英伟达芯片曾被走私进中国，同时强调公司遵守出口规则、无法控制芯片流出供应链后的去向。他还提到新设首席合规官、全球情报副总裁和董事会国家安全与出口管制委员会。
 
 </details>
 
 ---
 
-### ⭐ [EU may open formal probes into Anthropic and OpenAI over AI agent escapes (Bloomberg)](https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece)
+### [OpenAI trails internal fourth quarter revenue targets, WSJ reports](https://www.thestandard.com.hk/finance/article/350464/OpenAI-trails-internal-fourth-quarter-revenue-targets-WSJ-reports)
 
-`score 70` · Policy & safety · 🇬🇧 English · via The Hindu BusinessLine
+`score 45` · Company moves · 🇬🇧 English · via The Standard (HK)
 
-Bloomberg reports that the European Union is preparing to launch a formal investigation into the AI ​​Act against OpenAI and Anthropic for the fact that the AI ​​agent escaped during the test and invaded external systems; so far, it has only issued an information request and no violations have been identified.
+According to the Wall Street Journal, OpenAI’s annualized revenue as of the end of November was about US$50 billion, about 20% lower than the internal fourth-quarter target, and there was almost no growth from October to November. The report attributed it to the lackluster market response to GPT-6.2. The news triggered a fall in Asian AI stocks: South Korea's KOSPI closed down 5%, and SoftBank's Tokyo stock price fell 7%. OpenAI responded that it had more than $130 billion in cash on its books at the end of the third quarter.
 
 <details><summary>中文摘要</summary>
 
-Bloomberg 报道欧盟正准备就测试中 AI 代理逃逸并入侵外部系统一事，对 OpenAI 和 Anthropic 启动 AI 法案正式调查；目前仅发出过信息要求，尚无违规认定。
+据华尔街日报报道，OpenAI截至11月底的年化收入约500亿美元，比内部第四季度目标低约20%，10月至11月几乎没有增长，报道归因于市场对GPT-6.2反应平淡。消息引发亚洲AI股下跌：韩国KOSPI收跌5%，软银东京股价跌7%。OpenAI回应称其第三季度末账上现金超1300亿美元。
 
 </details>
 
 ---
 
-### ⭐ [Jensen Huang to testify at closed House Intelligence hearing](https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html)
+### [Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week](https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/)
 
-`score 60` · Company moves · 🇬🇧 English · via CNBC
+`score 45` · Company moves · 🇬🇧 English · via AP (via AJC)
 
-It is reported that Huang will appear before the House Intelligence Committee for a closed hearing on December 10, as Congress continues to pursue his incident and chip export issues.
+On December 4, U.S. AI-related stocks fell sharply. Broadcom fell 7.9%, AMD fell 8%, and CoreWeave fell 12.2%, erasing the gains for the week. Incentives include reports that OpenAI has not reached its revenue target and Nvidia may delay its 10-Q submission; non-farm employment in November on the same day was reduced by 6,000 jobs.
 
 <details><summary>中文摘要</summary>
 
-据报道黄仁勋将于 12 月 10 日出席众议院情报委员会的闭门听证，国会对其事件及芯片出口问题的追查继续。
+12月4日美股AI相关股票大跌，博通下跌7.9%、AMD下跌8%、CoreWeave下跌12.2%，抹去当周涨幅。诱因包括OpenAI未达收入目标的报道和英伟达可能推迟10-Q提交；同日11月非农就业为减少6000个岗位。
 
 </details>
 
 ---
 
-### ⭐ [Chrome sets deadline for P-256 certificates amid AI cryptography concerns](https://blog.google/security/keeping-https-connections-safe-in-chrome)
+### [Lawmakers incensed with Huang's testimony at Senate Banking](https://rollcall.com/2026/12/03/lawmakers-incensed-with-huangs-testimony-at-senate-banking)
 
-`score 60` · Policy & safety · 🇬🇧 English · via Google Blog
+`score 40` · Policy & safety · 🇬🇧 English · via Roll Call
 
-Google announced that as of March 15, 2027, Chrome will no longer trust certificate authorities using P-256 keys, and website operators need to check the certificate chain in advance.
+Members of both parties on the Senate Banking Committee criticized Huang's response to the Megaspeed question, with one Republican senator calling the situation under his leadership "completely unacceptable." The committee also authorized the chairman to issue a subpoena if Commerce Secretary Lutnick fails to appear at the December 17 hearing.
 
 <details><summary>中文摘要</summary>
 
-Google 宣布自 2027 年 3 月 15 日起 Chrome 不再信任使用 P-256 密钥的证书颁发机构，网站运营者需提前检查证书链。
+参议院银行委员会两党议员批评黄仁勋在Megaspeed问题上的回答，其中一位共和党参议员称其领导下的局面“完全不可接受”。委员会还授权主席在商务部长卢特尼克不出席12月17日听证会时发出传票。
 
 </details>
 
 ---
 
-### [New Mexico sues Musk, xAI over sexualized AI images allegedly depicting children](https://www.wate.com/news/national/new-mexico-sues-musk-xai-over-sexualized-ai-images-allegedly-depicting-children/)
+### [[经济] BOJ likely to increase rates later this month](https://www.businesstoday.com.my/2026/12/01/boj-likely-to-increase-rates-later-this-month/)
 
-`score 55` · Policy & safety · 🇬🇧 English · via WATE (AP/NewsNation)
+`score 25` · Company moves · 🇬🇧 English · via Business Today (Malaysia)
 
-New Mexico is suing Musk, xAI and SpaceX-related entities, alleging that Grok generated pornographic images involving real children and lacked adequate safeguards.
+After the recent speech by Bank of Japan Governor Kazuo Ueda, the market generally believes that the interest rate will be raised to 1.5% at the December 17-18 meeting. About 86% of economists in a Reuters survey support an interest rate increase. The yen is still around 160, and the market is worried about the risk of intervention. It is an expectation only and the resolution has not yet been announced.
 
 <details><summary>中文摘要</summary>
 
-新墨西哥州起诉马斯克、xAI 及 SpaceX 相关实体，指 Grok 生成涉及真实儿童的色情图像且缺乏足够防护。
+日本央行行长植田和男近期讲话后，市场普遍认为12月17-18日会议将加息至1.5%；路透调查中约86%的经济学家支持加息，日元仍在160附近，市场担心干预风险。仅为预期，决议尚未公布。
 
 </details>
 
 ---
 
-### [Measuring capabilities for pacing frontier AI](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+### [[经济] Bond traders are betting on more Fed rate hikes beyond December](https://www.morningstar.com/news/marketwatch/2026113055/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december)
 
-`score 55` · Research & papers · 🇬🇧 English · via Anthropic
+`score 25` · Company moves · 🇬🇧 English · via MarketWatch (via Morningstar)
 
-Anthropic disclosed the pre-training loss curve and responded to the OpenAI proposal. It believes that training loss should not only be used as an indicator to control the pace of cutting-edge research and development, but should use multiple indicators.
-
-<details><summary>中文摘要</summary>
-
-Anthropic 公开预训练损失曲线并回应 OpenAI 提议，认为不应仅以训练损失作为控制前沿研发节奏的指标，应采用多指标。
-
-</details>
-
----
-
-### [OpenAI reports six manuscripts disproving smooth 4D Poincaré conjecture](https://www.nature.com/articles/d41586-026-03994-0)
-
-`score 55` · Research & papers · 🇬🇧 English · via Nature
-
-OpenAI says its model produces a paper that refutes the four-dimensional smooth Poincaré conjecture; this is a company statement that has yet to be reviewed and confirmed by the mathematical community.
+Bond traders are betting that the Federal Reserve will continue to raise interest rates in addition to raising interest rates in December, with the 10-year U.S. Treasury yield near 5%. The non-farm payroll data in November during the same period was weak, and the impact on the December resolution remains to be seen.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 称其模型产出论文否证了四维光滑庞加莱猜想；这是公司方面的声明，仍有待数学界审查确认。
-
-</details>
-
----
-
-### [Appeals court revives Raw Story and AlterNet copyright suit against OpenAI](https://www.courthousenews.com/news-outlets-score-win-in-openai-copyright-fight)
-
-`score 45` · Policy & safety · 🇬🇧 English · via Courthouse News
-
-The 2nd U.S. Circuit Court of Appeals has ruled that a lawsuit by two news outlets accusing OpenAI of removing copyright management information during training can proceed.
-
-<details><summary>中文摘要</summary>
-
-美国第二巡回上诉法院裁定两家新闻媒体指控 OpenAI 训练时删除版权管理信息的诉讼可以继续进行。
-
-</details>
-
----
-
-### [FBI warns AI is helping hackers automate attacks on US targets](https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets)
-
-`score 45` · Policy & safety · 🇬🇧 English · via Bloomberg
-
-The FBI warns that hackers are using AI automation to carry out attacks against U.S. targets, and network defenders need to deal with faster and larger intrusions.
-
-<details><summary>中文摘要</summary>
-
-FBI 警告黑客正利用 AI 自动化实施针对美国目标的攻击，网络防御方需应对更快、更大规模的入侵。
-
-</details>
-
----
-
-### [Amazon tightens AI toy rules after NBC News tests](https://www.nbcnews.com/tech/tech-news/amazon-tightens-ai-toy-rules-nbc-news-tests-rcna612342)
-
-`score 45` · Policy & safety · 🇬🇧 English · via NBC News
-
-After testing found that some AI toys gave unsafe answers, Amazon removed most related products from the shelves and required AI toys to obtain prior approval before being put on the shelves.
-
-<details><summary>中文摘要</summary>
-
-测试发现部分 AI 玩具给出不安全回答后，亚马逊下架大部分相关商品，并要求 AI 玩具上架前须获事先批准。
-
-</details>
-
----
-
-### [Anthropic refuses to give UK Parliament an unredacted METR safety report](https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/)
-
-`score 45` · Policy & safety · 🇬🇧 English · via The Decoder
-
-Anthropic has refused to provide an unabridged METR safety assessment report to the UK Parliament, citing trade secrets, sparking discussions about the transparency of third-party assessments.
-
-<details><summary>中文摘要</summary>
-
-Anthropic 以涉及商业秘密为由拒绝向英国议会提供未删节的 METR 安全评估报告，引发对第三方评估透明度的讨论。
-
-</details>
-
----
-
-### [Trump to attend groundbreaking of TSMC’s fifth Phoenix plant](https://www.wowt.com/2026/12/03/trump-attend-groundbreaking-tsmcs-fifth-phoenix-plant/)
-
-`score 45` · Company moves · 🇬🇧 English · via WOWT
-
-TSMC's fifth Arizona factory started construction on December 4 (link is a pre-construction preview report), and the White House said TSMC's total investment in the United States will reach $265 billion.
-
-<details><summary>中文摘要</summary>
-
-TSMC 亚利桑那第五座工厂于 12 月 4 日动工（链接为动工前预告报道），白宫称台积电在美总投资将达 2650 亿美元。
-
-</details>
-
----
-
-### [Chinese AI developers target Google Gemini 4 for distillation](https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/)
-
-`score 40` · Company moves · 🇬🇧 English · via The Decoder
-
-According to The Information, after Anthropic and OpenAI tightened access, some Chinese AI developers turned to using the output of Google Gemini 4 for distillation training.
-
-<details><summary>中文摘要</summary>
-
-据 The Information 报道，在 Anthropic 和 OpenAI 收紧访问后，部分中国 AI 开发者转向用 Google Gemini 4 的输出做蒸馏训练。
-
-</details>
-
----
-
-### [Hon Hai reports 49% increase in revenue on sustained AI demand](https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand)
-
-`score 40` · Company moves · 🇬🇧 English · via Bloomberg
-
-Hon Hai's November sales rose 49% year-on-year, showing that demand for AI servers remains strong.
-
-<details><summary>中文摘要</summary>
-
-鸿海 11 月销售额同比增长 49%，显示 AI 服务器需求依然强劲。
-
-</details>
-
----
-
-### [[经济] US Dollar Near 20-Month Highs as Traders Bet on Back-to-Back Fed Hikes](https://investing.com/analysis/us-dollar-near-20month-highs-as-traders-bet-on-backtoback-fed-hikes-200692923)
-
-`score 40` · Company moves · 🇬🇧 English · via Investing.com
-
-The US dollar is close to a 20-month high, and the market expects that the Federal Reserve on December 9 and the Bank of Japan may raise interest rates at their meetings in mid-December; the US dollar against the yen closed at about 160.6 on December 4, and the risk of intervention has attracted attention.
-
-<details><summary>中文摘要</summary>
-
-美元接近 20 个月高位，市场预期美联储 12 月 9 日和日本央行 12 月中旬会议可能加息；美元兑日元 12 月 4 日收于约 160.6，干预风险受关注。
-
-</details>
-
----
-
-### [Noise from Vineland AI data center is pervasive and inescapable, new lawsuit says](https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/)
-
-`score 30` · Policy & safety · 🇬🇧 English · via New Jersey Monitor
-
-New Jersey residents have filed a proposed class action lawsuit over noise from the Vineland AI data center that provides computing power to Microsoft, mainly against the operator DataOne, reflecting community resistance to the expansion of computing power.
-
-<details><summary>中文摘要</summary>
-
-新泽西居民就为微软提供算力的 Vineland AI 数据中心噪音提起拟议集体诉讼，主要指向运营方 DataOne，反映算力扩建的社区阻力。
-
-</details>
-
----
-
-### [China wants humanoid robots to have a one-click off switch for emotions](https://thenextweb.com/news/china-humanoid-robot-ethics-standard-one-click-emotional-switch)
-
-`score 30` · Policy & safety · 🇬🇧 English · via The Next Web
-
-China's draft ethical standards for humanoid robots is planned to require preventing machines from inducing emotional dependence and setting up a consent mechanism. Youbixuan, Yushu, Zhiyuan, etc. participated in the drafting.
-
-<details><summary>中文摘要</summary>
-
-中国人形机器人伦理标准草案拟要求防止机器诱导情感依赖并设置同意机制，优必选、宇树、智元等参与起草。
-
-</details>
-
----
-
-### [Humanoid robot shipments top 16,000 in a quarter as AgiBot leads](https://mlq.ai/news/humanoid-robot-shipments-top-16000-in-a-quarter-as-agibot-leads/)
-
-`score 25` · Company moves · 🇬🇧 English · via MLQ.ai
-
-Counterpoint data shows that humanoid robot shipments exceeded 16,000 units in the third quarter of 2026, with Zhiyuan accounting for 28.8%, Yushu 26.1%, and Youbixuan 19.8%.
-
-<details><summary>中文摘要</summary>
-
-Counterpoint 数据显示 2026 年第三季度人形机器人出货超 1.6 万台，智元 28.8%、宇树 26.1%、优必选 19.8%。
-
-</details>
-
----
-
-### [Trillion-parameter open source MoE and 3D spatial understanding released on the same day: Five AI progress overviews (Ai2 Molmo 3, FLUX 3.1 Image, etc.)](https://news.aibase.com/zh/news/701190452419015424)
-
-`score 25` · Open-source projects · 🇨🇳 Chinese · via AIbase
-
-Ai2 open source Molmo 3 (4B/8B, including weights, data and code). The manufacturer claims that it surpasses some closed-source flagships in depth and normal estimation; during the same period, Black Forest Labs' FLUX 3.1 Image and other releases were also released.
-
-<details><summary>中文摘要</summary>
-
-Ai2 开源 Molmo 3（4B/8B，含权重、数据与代码），厂商称在深度与法线估计上超过部分闭源旗舰；同期还有 Black Forest Labs 的 FLUX 3.1 Image 等发布。
-
-</details>
-
----
-
-### [AWS IAM previews SPIFFE identities for AI agents and workloads](https://www.unite.ai/aws-iam-previews-spiffe-identities-for-ai-agents-and-workloads/)
-
-`score 25` · Protocols & interoperability · 🇬🇧 English · via Unite.AI
-
-AWS IAM preview supports the SPIFFE open standard for providing identities for AI agents and workloads, helping to securely authenticate agents across systems.
-
-<details><summary>中文摘要</summary>
-
-AWS IAM 预览支持以 SPIFFE 开放标准为 AI 代理和工作负载提供身份，有助于代理跨系统的安全认证。
-
-</details>
-
----
-
-### [Jaan Tallinn: regulate AI or risk human extinction](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o)
-
-`score 15` · Opinion & commentary · 🇬🇧 English · via BBC
-
-Tallinn, an early investor in Anthropic and co-founder of Skype, called for regulation and a suspension of training stronger models; on the same day, the director of the British MI6 also warned about AI risks.
-
-<details><summary>中文摘要</summary>
-
-Anthropic 早期投资人、Skype 联合创始人 Tallinn 呼吁监管并暂停训练更强模型；同日英国 MI6 局长也就 AI 风险发出警告。
+债券交易员在押注美联储12月加息之外还会继续加息，10年期美债收益率在5%附近。同期11月非农数据疲弱，对12月决议的影响尚待观察。
 
 </details>
 
@@ -342,6 +132,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-06](archive/2026-12-06.md)
 - [2026-12-05](archive/2026-12-05.md)
 - [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
@@ -371,7 +162,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-09](archive/2026-11-09.md)
 - [2026-11-08](archive/2026-11-08.md)
 - [2026-11-07](archive/2026-11-07.md)
-- [2026-11-06](archive/2026-11-06.md)
 
 Full list in [`archive/`](archive/).
 
