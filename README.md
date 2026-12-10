@@ -15,159 +15,187 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-09)
+## Latest (2026-12-10)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-09T23:01:09.985Z. 11 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-10T23:01:18.929Z. 13 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [DOJ serves Nvidia subpoenas related to alleged Chinese spy's data center company](https://foxbusiness.com/politics/doj-serves-nvidia-subpoenas-related-alleged-chinese-spys-data-center-company)
+### ⭐ [Synthesia launches free AI video detector](https://www.synthesia.io/post/synthesia-free-ai-video-detector)
 
-`score 60` · Company moves · 🇬🇧 English · via Fox Business
+`score 75` · Model & product releases · 🇬🇧 English · via Synthesia
 
-Reuters and Bloomberg reported that the U.S. Department of Justice issued a subpoena to Nvidia in connection with a chip smuggling investigation, involving the flow of Super Micro products and Singapore's Megaspeed. It was reported that Nvidia was regarded as a witness rather than a target. Nvidia stated that it would cooperate with the investigation. After the news, the stock price fell by about 1.8%.
+Synthesia released a free video detection tool that can only identify the characteristics of its own AI videos. A negative detection does not mean that the video must have been shot by a real person.
 
 <details><summary>中文摘要</summary>
 
-路透与彭博报道，美国司法部就芯片走私调查向英伟达发出传票，涉及 Super Micro 产品流向及新加坡 Megaspeed；消息称英伟达被视为证人而非目标，英伟达表示配合调查，消息后盘后股价一度下跌约1.8%。
+Synthesia发布免费视频检测工具，仅能识别其自家AI视频的特征，检测为阴性不代表视频一定由真人拍摄。
 
 </details>
 
 ---
 
-### ⭐ [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)
+### ⭐ [RaDaR: open-source reasoning model for rare-disease diagnosis (Nature Medicine)](https://www.nature.com/articles/s41591-026-04765-0)
 
-`score 60` · Model & product releases · 🇬🇧 English · via Google Blog
+`score 70` · Open-source projects · 🇬🇧 English · via Nature
 
-Google released its November AI summary on December 3: the Gemini 4 series expanded to include Neon, Carbon, and Hydrogen, as well as Genie 4 real-time world generation, Gemini Omni 1.2 Flash long video generation, eighth-generation TPU, and smart glasses in collaboration with Gentle Monster/Warby Parker (arrived on December 10).
+Researchers published the open source rare disease diagnostic reasoning model RaDaR in Nature Medicine and reported the results of physician-assisted trials.
 
 <details><summary>中文摘要</summary>
 
-谷歌12月3日发布11月AI汇总：Gemini 4 系列扩展出 Neon、Carbon、Hydrogen，另有 Genie 4 实时世界生成、Gemini Omni 1.2 Flash 长视频生成、第八代 TPU，以及与 Gentle Monster/Warby Parker 合作的智能眼镜（12月10日到货）。
+研究者在Nature Medicine发表开源罕见病诊断推理模型RaDaR，并报告了医生辅助试验的结果。
 
 </details>
 
 ---
 
-### ⭐ [Claude Managed Agents for Amazon Bedrock now in public preview](https://claude.com/blog/category/announcements)
+### ⭐ [Google launches Gemini Minis, work assistants like Dots and Muse](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
 
-`score 60` · Model & product releases · 🇬🇧 English · via Claude Blog (Anthropic)
+`score 60` · Model & product releases · 🇬🇧 English · via TechCrunch
 
-Anthropic announced on December 2 that Claude Managed Agents has landed on Amazon Bedrock and entered public preview, allowing enterprises to run managed Claude agents directly on AWS.
+Google launches Gemini Minis workplace assistant, and the team version of Minis is previewed in advance. It is Gemini’s new product form for office scenarios.
 
 <details><summary>中文摘要</summary>
 
-Anthropic 于12月2日宣布 Claude Managed Agents 登陆 Amazon Bedrock 并进入公开预览，让企业可在 AWS 上直接运行托管的 Claude 智能体。
+谷歌推出Gemini Minis职场助手，团队版Minis先行预览，是Gemini面向办公场景的新产品形态。
 
 </details>
 
 ---
 
-### ⭐ [ElevenLabs: What's new in Flows (video editing)](https://elevenlabs.io/blog/whats-new-in-flows)
+### [Exa raises $500M at $7B valuation (AI search for agents)](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/)
 
-`score 60` · Model & product releases · 🇬🇧 English · via ElevenLabs Blog
+`score 55` · Company moves · 🇬🇧 English · via TechCrunch
 
-ElevenLabs adds video editing capabilities to Flows, supports content generation, multi-track timeline arrangement and export, and adds Voice Design to keep character voices consistent in multiple scenes.
+Exa, a search engine for AI agents, completed US$500 million in financing and was valued at US$7 billion. Its valuation tripled in seven months, showing that intelligent agent infrastructure is still sought after by capital.
 
 <details><summary>中文摘要</summary>
 
-ElevenLabs 为 Flows 增加视频编辑能力，支持生成内容、多轨时间线排片与导出，并新增 Voice Design 以在多个场景中保持角色声音一致。
+面向AI智能体的搜索引擎Exa完成5亿美元融资，估值70亿美元，7个月内估值翻了3倍，显示智能体基础设施仍获资本追捧。
 
 </details>
 
 ---
 
-### [Nvidia's Huang Showed 'Willful Blindness,' Mast Says: BGOV Tech](https://news.bgov.com/us-law-week/nvidias-huang-showed-willful-blindness-mast-says-bgov-tech)
+### [World Mechanics launches with $30M to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/)
 
-`score 55` · Policy & safety · 🇬🇧 English · via Bloomberg Government
+`score 55` · Company moves · 🇬🇧 English · via TechCrunch
 
-Jen-Hsun Huang told the House Foreign Affairs Committee and the Select Committee on China during a closed-door inquiry that Megaspeed had not transferred chips to China to its knowledge, but refused to answer whether it still insisted on its previous statement that "there was no chip transfer"; committee chairman Mast criticized it for being "deliberately blind" to national security issues.
+World Mechanics received US$30 million in pre-seed financing led by a16z, focusing on the explainability research of robot AI.
 
 <details><summary>中文摘要</summary>
 
-黄仁勋在众议院外交委员会和中国问题特别委员会闭门问询中称 Megaspeed 据其所知未向中国转移芯片，但拒绝回答是否仍坚持此前“不存在芯片转移”的说法；委员会主席 Mast 批评其对国家安全问题“故意视而不见”。
+World Mechanics获a16z领投3000万美元种子前轮融资，专注机器人AI的可解释性研究。
 
 </details>
 
 ---
 
-### [Cohere updates its open source transcription model, launches a Nano version](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/)
+### [Sequoia-backed Astrocade bets AI-generated games can hook you](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
 
-`score 55` · Open-source projects · 🇬🇧 English · via TechCrunch
+`score 55` · Company moves · 🇬🇧 English · via TechCrunch
 
-Cohere released the open source speech recognition model Transcribe 2 and the client-side Nano version, which supports 14 languages ​​and is licensed under Apache 2.0. Transcribe 2 has an average word error rate of 4.39% on 7 English test sets.
+Astrocade, an AI game generation platform, received US$60 million in financing jointly led by Sequoia and Peak XV, with monthly active users reaching 15 million. Roblox and Google are also making competing products.
 
 <details><summary>中文摘要</summary>
 
-Cohere 发布开源语音识别模型 Transcribe 2 与端侧 Nano 版，支持14种语言、Apache 2.0 许可，Transcribe 2 在7个英文测试集上平均词错误率为4.39%。
+AI游戏生成平台Astrocade获红杉与Peak XV联合领投6000万美元融资，月活达1500万，Roblox和谷歌也在做竞品。
 
 </details>
 
 ---
 
-### [Announcing the 2026 Sejnowski-Hinton Prize](https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/)
+### [Mazda and OpenAI: AI-assisted automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra/)
 
-`score 55` · Research & papers · 🇬🇧 English · via NeurIPS Blog
+`score 55` · Research & papers · 🇬🇧 English · via OpenAI
 
-NeurIPS 2026 will award the Sejnowski-Hinton Award to the author of the paper that proposed elastic weight consolidation (EWC) to alleviate catastrophic forgetting in 2017.
+Mazda and OpenAI announced the simulation results of AI-assisted car design: 4 groups of 4 agents each achieved an estimated wind resistance reduction of approximately 9.3% on the 2017 CX-5. This is only a simulation and has not been verified by the actual vehicle.
 
 <details><summary>中文摘要</summary>
 
-NeurIPS 2026 将 Sejnowski-Hinton 奖授予2017年提出弹性权重巩固（EWC）、缓解灾难性遗忘的论文作者。
+马自达与OpenAI公布AI辅助汽车设计的仿真结果：4组各4个智能体在2017款CX-5上得到约9.3%的估算风阻降低，仅为仿真，未经实车验证。
 
 </details>
 
 ---
 
-### [AI helps spur ad growth to higher-than-expected 11% in 2026, new forecast says](https://www.wsj.com/cmo-today/ai-helps-spur-ad-growth-to-higher-than-expected-11-in-2026-new-forecast-says-293f3998)
+### [Hugging Face releases recall-eval, a benchmark for agent memory retrieval](https://huggingface.co/blog/recall-eval)
 
-`score 40` · Company moves · 🇬🇧 English · via The Wall Street Journal
+`score 55` · Open-source projects · 🇬🇧 English · via Hugging Face
 
-WPP Media raised its forecast for global advertising revenue growth in 2026 from 8.9% to 11%, and predicted that generative AI search advertising revenue will increase from US$9.8 billion in 2026 to US$22.9 billion in 2027.
+Hugging Face’s open source recall-eval benchmark is used to evaluate whether an agent’s memory system can retrieve past information.
 
 <details><summary>中文摘要</summary>
 
-WPP Media 将2026年全球广告收入增速预测从8.9%上调至11%，并预计生成式AI搜索广告收入将从2026年的98亿美元增至2027年的229亿美元。
+Hugging Face开源recall-eval基准，用于评测智能体记忆系统能否检索过往信息。
 
 </details>
 
 ---
 
-### [Spirit AI open-sources Spirit v1.8](https://interestingengineering.com/ai-robotics/spirit-ai-open-sources-spirit-v1-8)
+### [Claude's new Explore page lets you find artifacts created by colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)
 
-`score 40` · Open-source projects · 🇬🇧 English · via Interesting Engineering
+`score 45` · Model & product releases · 🇬🇧 English · via TechCrunch
 
-Spirit AI open source robot learning model Spirit v1.8 requires less training data; it achieved a 40.4% success rate on unseen tasks without additional training in 970 trials.
+Anthropic has added an Explore page to Claude, which allows you to find artifacts shared by colleagues. It is currently in internal testing for eligible Team and Enterprise packages.
 
 <details><summary>中文摘要</summary>
 
-Spirit AI 开源机器人学习模型 Spirit v1.8，训练数据需求更少；在970次试验中对未见任务无需额外训练即达到40.4%成功率。
+Anthropic为Claude新增Explore页面，可查找同事分享的artifact，目前向符合条件的Team和Enterprise套餐内测。
 
 </details>
 
 ---
 
-### [AI data startup Datology raises $100 million at $1 billion valuation](https://www.investing.com/news/stock-market-news/ai-data-startup-datology-raises-100-million-at-1-billion-valuation-5070305)
+### [Reflection Robotics' new model aims to one-shot electronics manufacturing](https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/)
 
-`score 40` · Company moves · 🇬🇧 English · via Investing.com
+`score 45` · Model & product releases · 🇬🇧 English · via TechCrunch
 
-DatologyAI, an AI training data preparation startup, completed a US$100 million Series B financing with a valuation of US$1 billion, jointly led by Bain Capital Ventures and NEA.
+Reflection Robotics released the robot model RM-1, which can teach industrial robot arms new tasks through brief demonstrations, targeting electronics manufacturing scenarios.
 
 <details><summary>中文摘要</summary>
 
-AI训练数据准备初创公司 DatologyAI 完成1亿美元B轮融资，估值10亿美元，由 Bain Capital Ventures 与 NEA 联合领投。
+Reflection Robotics发布机器人模型RM-1，可通过简短演示教会工业机械臂新任务，瞄准电子制造场景。
 
 </details>
 
 ---
 
-### [China Telecom Hong Kong AI Data Center launches with three hubs; XingChen TokenHub International](https://www.zawya.com/en/press-release/asia-press-releases/china-telecom-hong-kong-ai-data-center-launches-with-three-hubs-powering-next-gen-digital-infrastructure-2835016)
+### [Gemini 4 Carbon nears human practice gains on Earthborne Rangers (Epoch AI)](https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/)
 
-`score 25` · Company moves · 🇬🇧 English · via Zawya
+`score 40` · Research & papers · 🇬🇧 English · via The Decoder
 
-China Telecom launched international AI services for overseas customers (including model service gateway XingChen TokenHub International), and also launched a Hong Kong AI data center with a planned scale of over 100MW.
+Epoch AI research found that Gemini 4 Carbon completed about 7.2 more goals after 8 rounds of practice in the board game Earthborne Rangers, but the improvement mostly came from the accumulation of information rather than new strategies.
 
 <details><summary>中文摘要</summary>
 
-中国电信推出面向海外客户的国际AI服务（含模型服务网关 XingChen TokenHub International），同时启用规划规模超100MW的香港AI数据中心。
+Epoch AI研究发现Gemini 4 Carbon在桌游Earthborne Rangers中经8轮练习后多完成约7.2个目标，但提升多来自信息积累而非新策略。
+
+</details>
+
+---
+
+### [Bipartisan House proposal looks to create frontier AI safety requirements](https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/)
+
+`score 30` · Policy & safety · 🇬🇧 English · via Nextgov
+
+Members of both parties in the U.S. House of Representatives have proposed a framework for federal safety requirements for cutting-edge AI (SAFE AI Act), which is planned to be formally submitted in the next Congress and will not preempt state-level laws.
+
+<details><summary>中文摘要</summary>
+
+美国众议院两党议员提出前沿AI联邦安全要求的框架（SAFE AI Act），计划在下届国会正式提交，且不预先取代州级法律。
+
+</details>
+
+---
+
+### [[经济] USD/JPY holds near 160.4 in intervention zone ahead of Fed decision](https://www.fxstreet.com/news/japanese-yen-weakens-as-us-dollar-regains-ground-fed-policy-in-focus-202612081130)
+
+`score 25` · Company moves · 🇬🇧 English · via FXStreet
+
+On December 8, the U.S. dollar was about 160.4 against the yen, which was within the intervention range of the Japanese Ministry of Finance (there have been multiple interventions this year); the FOMC will meet on December 8-9, and the Bank of Japan will discuss interest rates on December 17-18. The market expects the Bank of Japan to raise interest rates to 1.50%.
+
+<details><summary>中文摘要</summary>
+
+12月8日美元兑日元约160.4，处于日本财务省干预区间（今年已有多次干预）；FOMC于12月8-9日开会，日银12月17-18日议息，市场多预期日银加息至1.50%。
 
 </details>
 
@@ -188,6 +216,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-10](archive/2026-12-10.md)
 - [2026-12-09](archive/2026-12-09.md)
 - [2026-12-08](archive/2026-12-08.md)
 - [2026-12-07](archive/2026-12-07.md)
@@ -217,7 +246,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-13](archive/2026-11-13.md)
 - [2026-11-12](archive/2026-11-12.md)
 - [2026-11-11](archive/2026-11-11.md)
-- [2026-11-10](archive/2026-11-10.md)
 
 Full list in [`archive/`](archive/).
 
