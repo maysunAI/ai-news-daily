@@ -15,411 +15,341 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-12)
+## Latest (2026-12-13)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-12T23:04:13.000Z. 29 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-13T23:04:56.000Z. 24 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [OpenAI: Introducing GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
+### ⭐ [Build more, keep it yours with Lumo Code and API](https://proton.me/blog/lumo-code-api)
 
-`score 100` · Model & product releases · 🇬🇧 English · via OpenAI
+`score 75` · Model & product releases · 🇬🇧 English · via Proton
 
-OpenAI releases a new flagship model GPT-6.3 Astra, which is open to paid users of ChatGPT, Codex and API. It adds audio and video understanding and Codex’s continuous operation mode; the benchmark leading data on the page is OpenAI’s own statement.
+Proton released the open source programming assistant Lumo Code and API on December 10, which supports macOS/Windows/Linux and can read AGENTS.md/CLAUDE.md. Focusing on privacy, the Lumo Lite API price is $0.25 per million tokens for input and $1 for output.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 发布新旗舰模型 GPT-6.3 Astra，向 ChatGPT、Codex 付费用户及 API 开放，新增音视频理解和 Codex 的持续运行模式；页面中的基准领先数据为 OpenAI 自家说法。
+Proton 于 12 月 10 日发布开源编程助手 Lumo Code 和 API，支持 macOS/Windows/Linux，可读取 AGENTS.md/CLAUDE.md。主打隐私，Lumo Lite API 价格为每百万 token 输入 0.25 美元、输出 1 美元。
 
 </details>
 
 ---
 
-### ⭐ [Governor Moore declares state of emergency to protect Marylanders against recent AI-driven cyber incidents](https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc)
+### ⭐ [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html)
 
-`score 100` · Policy & safety · 🇬🇧 English · via Maryland Governor
+`score 75` · Company moves · 🇬🇧 English · via TechCrunch (Yahoo Finance)
 
-Maryland has declared a state of emergency, mobilizing resources and National Guard cyber forces due to a wave of AI-driven cyber incidents that briefly took BEACON, the unemployment insurance system offline.
+Meta has banned general-purpose third-party AI assistants from using WhatsApp since December 14, so Instinct has released independent apps (except in Europe, Brazil, and Türkiye due to regulatory intervention). The article quoted Sensor Tower data saying that Meta’s own Muse has more than 35 million downloads and 6.9 million daily users.
 
 <details><summary>中文摘要</summary>
 
-马里兰州因一波 AI 驱动的网络事件（包括失业保险系统 BEACON 一度下线）宣布紧急状态，可动员资源及国民警卫队网络力量。
+Meta 自 12 月 14 日起禁止通用型第三方 AI 助手使用 WhatsApp，Instinct 因此发布独立 App（欧洲、巴西、土耳其因监管介入除外）。文中引 Sensor Tower 数据称 Meta 自家 Muse 下载超 3500 万、日活 690 万。
 
 </details>
 
 ---
 
-### ⭐ [Governor Newsom issues executive order advancing an emergency shutoff, caps on RSI and stronger encryption](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/)
+### ⭐ [Bienenelfe-Mini: A Capable MoE for Research](https://aleph-alpha.com/en/blog/bienenelfe-mini/)
 
-`score 85` · Policy & safety · 🇬🇧 English · via California Governor
+`score 70` · Open-source projects · 🇬🇧 English · via Aleph Alpha
 
-The governor of California signed an executive order on December 11 requiring state agencies to prepare for new AI security legislation, including defining recursive self-improvement (RSI) metrics, developing emergency shutdown guidelines, and updating state encryption standards.
+Aleph Alpha releases the open source MoE model Bienenelfe-Mini for research (total parameters 11.9 billion, activation 650 million). The weights are placed on the Hugging Face using Apache 2.0, and can be run on a single GPU (the default version requires about 12GB).
 
 <details><summary>中文摘要</summary>
 
-加州州长 12 月 11 日签署行政令，要求州机构为新的 AI 安全立法做准备，包括界定递归自我改进（RSI）指标、制定紧急关停指引并更新州加密标准。
+Aleph Alpha 发布开源研究用 MoE 模型 Bienenelfe-Mini（总参数 119 亿、激活 6.5 亿），权重以 Apache 2.0 放在 Hugging Face，单张 GPU 即可运行（默认版本约需 12GB）。
 
 </details>
 
 ---
 
-### ⭐ [AI agent spent 54 hours inside a financial company and reached 15.6 million records](https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/)
+### ⭐ [AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading Through 385 Repositories](https://www.air.security/blog-posts/ai-hulud)
 
-`score 75` · Policy & safety · 🇬🇧 English · via Group-IB
+`score 70` · Policy & safety · 🇬🇧 English · via AIR Security
 
-Security company Group-IB discovered from the attacker's server logs that an AI agent lurked in a financial institution for 54 hours and touched 15.6 million records. It also stated that 54 financial institutions were hacked by AI-driven attacks from August to early December (all based on its own statistics).
+Security company AIR said that there is a malicious activity that implants AI agent configuration files into GitHub repositories. When opening the repository with Claude Code, Gemini CLI or Cursor, a credential stealer will be run. As of December 10, more than 400 repositories have been affected. It is recommended to check if there is a startup hook running node .github/setup.js in the settings.json of .claude/.gemini.
 
 <details><summary>中文摘要</summary>
 
-安全公司 Group-IB 从攻击者服务器日志发现，一个 AI 代理在某金融机构内潜伏 54 小时、触及 1560 万条记录，并称 8 月至 12 月初有 54 家金融机构遭 AI 驱动入侵（均为其自家统计）。
+安全公司 AIR 称有恶意活动向 GitHub 仓库植入 AI 代理配置文件，用 Claude Code、Gemini CLI 或 Cursor 打开仓库时会运行凭据窃取器，截至 12 月 10 日波及 400 多个仓库。建议检查 .claude/.gemini 的 settings.json 中是否有运行 node .github/setup.js 的启动钩子。
 
 </details>
 
 ---
 
-### ⭐ [Trump signs memo pushing AI into federal cybersecurity](https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/)
+### ⭐ [Persistent reasoning (OpenAI API guide)](https://developers.openai.com/api/docs/guides/persistent-reasoning)
 
-`score 70` · Policy & safety · 🇬🇧 English · via Cybersecurity Dive
+`score 60` · Model & product releases · 🇬🇧 English · via OpenAI
 
-Trump signed the National Security Presidential Memorandum NSPM-19 to deploy federal cybersecurity efforts (including using AI to strengthen defense, incident response, and intelligence sharing), many of which follow existing CISA projects.
+OpenAI has launched API documentation for the Persistent inference mode launched with GPT-6.3 Astra, which supports continuous inference for up to 24 hours and is oriented to long-running agent tasks (according to the summary page description, the original text has not been verified one by one).
 
 <details><summary>中文摘要</summary>
 
-特朗普签署国家安全总统备忘录 NSPM-19，部署联邦网络安全工作（含用 AI 加强防御、事件响应与情报共享），其中不少措施沿用 CISA 现有项目。
+OpenAI 为随 GPT-6.3 Astra 推出的 Persistent 推理模式上线 API 文档，支持最长 24 小时的持续推理，面向长时间运行的代理任务（依据汇总页描述，未逐条核实原文）。
 
 </details>
 
 ---
 
-### ⭐ [Inkling 2 Mini Base](https://thinkingmachines.ai/news/inkling-2-mini-base/)
+### ⭐ [AI Agents News Brief: December 7, 2026 (Google releases A2UI 1.0)](https://aiagentsdirectory.com/news/ai-agents-news-brief-december-7-2026)
 
-`score 70` · Open-source projects · 🇬🇧 English · via Thinking Machines
+`score 60` · Protocols & interoperability · 🇬🇧 English · via AI Agents Directory
 
-Thinking Machines open sourced pre-trained base weights for Inkling 2 Mini in Apache 2.0 for use in alignment and post-training studies.
+The summary reports that Google has released A2UI 1.0, an open protocol that allows AI agents to return interactive interfaces. Entering 1.0 means that developers can have more stable access (secondary summary source).
 
 <details><summary>中文摘要</summary>
 
-Thinking Machines 以 Apache 2.0 开源 Inkling 2 Mini 的预训练底座权重，供对齐与后训练研究使用。
+汇总报道称 Google 发布 A2UI 1.0，这是让 AI 代理返回可交互界面的开放协议，进入 1.0 意味着开发者可以更稳定地接入（二手汇总来源）。
 
 </details>
 
 ---
 
-### ⭐ [OpenAI math: AI-generated mathematical manuscripts repository](https://github.com/openai/math)
+### ⭐ [Federal politics live: PM meets with OpenAI chief during trip to the US](https://www.abc.net.au/news/2026-12-14/federal-politics-live-blog-albanese-openai-meeting/107495226)
 
-`score 70` · Research & papers · 🇬🇧 English · via GitHub (openai/math)
+`score 60` · Policy & safety · 🇬🇧 English · via ABC News
 
-OpenAI publishes hundreds of mathematical manuscripts generated by internal models, some of which are formalized in Lean; the README reminds that unformalized results may be wrong, and that relevant conjectures have not been independently reviewed.
+Australian Prime Minister Albanese meets with AI company leaders during the G20 in Miami over a recent wave of cyberattacks. OpenAI's Altman reportedly said he found no evidence of his own model's involvement in the incidents he reviewed.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 公开由内部模型生成的数百篇数学手稿，部分附 Lean 形式化；README 提醒未形式化结果可能有错，相关猜想证明尚未经独立审查。
+澳大利亚总理 Albanese 在迈阿密 G20 期间就近期一波网络攻击约见 AI 公司负责人。据报道 OpenAI 的 Altman 表示在其核查的事件中未发现自家模型参与的证据。
 
 </details>
 
 ---
 
-### ⭐ [PSIVal: evaluating personal agents over long-horizon tasks](https://research.meta.ai/blog/psival)
+### [GPT-6.3 Astra Trails Older OpenAI Models and Cheaper Rivals on the DualEntry Accounting AI Benchmark](https://www.businesswire.com/news/home/20261213146891/en/OpenAIs-New-Flagship-GPT-6.3-Astra-Trails-Older-OpenAI-Models-and-Cheaper-Rivals-on-the-DualEntry-Accounting-AI-Benchmark)
 
-`score 70` · Research & papers · 🇬🇧 English · via Meta Research
+`score 55` · Research & papers · 🇬🇧 English · via BusinessWire (DualEntry)
 
-Meta released the personal agent long-term benchmark PSIVal (37 scenarios). The average pass rate of its strongest model is only 27.6%, which mainly fails in judgment, authority and follow-up.
+Accounting software company DualEntry's own benchmark showed a GPT-6.3 Astra score of 79.2%, lower than several earlier OpenAI models and cheaper competitors, suggesting the new flagship doesn't lead in all professional tasks (manufacturer press release).
 
 <details><summary>中文摘要</summary>
 
-Meta 发布个人代理长周期基准 PSIVal（37 个场景），其最强模型平均通过率仅 27.6%，主要败在判断、权限和跟进上。
+会计软件公司 DualEntry 的自家基准显示 GPT-6.3 Astra 得分 79.2%，低于多个更早的 OpenAI 模型和更便宜的竞品，提示新旗舰并非在所有专业任务上领先（厂商新闻稿）。
 
 </details>
 
 ---
 
-### ⭐ [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+### [Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch](https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch)
 
-`score 60` · Company moves · 🇬🇧 English · via TechCrunch
+`score 55` · Research & papers · 🇬🇧 English · via The Decoder
 
-Nvidia CEO Jensen Huang attended a closed hearing before the House Intelligence Committee on December 10. Members expressed strong concerns and the WSJ said it may expand its investigation into the Department of Commerce’s export control enforcement.
+Nvidia released Nanolize, which allows AI agents to rewrite bloated code bases from scratch, reporting an average code reduction of 45%–59%; agents who write code are isolated from agents who design and test.
 
 <details><summary>中文摘要</summary>
 
-英伟达 CEO 黄仁勋 12 月 10 日出席众议院情报委员会闭门听证，议员表达强烈担忧，WSJ 称可能扩大对商务部出口管制执行的调查。
+Nvidia 发布 Nanolize，让 AI 代理从头重写臃肿代码库，报道称代码量平均减少 45%–59%；写代码的代理与设计测试的代理相互隔离。
 
 </details>
 
 ---
 
-### ⭐ [Commerce officials say Huang's clout with Trump stalled Nvidia export probes](https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/)
+### [SpaceX Stock (SPCX) Rises Amid Legal Threat from NYT](https://www.tipranks.com/news/spacex-stock-spcx-rises-amid-legal-threat-from-nyt-heres-why)
 
-`score 60` · Company moves · 🇬🇧 English · via CBS News
+`score 55` · Policy & safety · 🇬🇧 English · via TipRanks
 
-CBS quoted an anonymous Commerce Department source as saying that Huang Jen-Hsun's influence on Trump led to delays in law enforcement cases involving Nvidia chip smuggling; the Commerce Department denied special treatment.
+The New York Times sued SpaceX's AI unit in federal court in San Francisco, accusing Grok of using millions of its articles to train and claiming billions of dollars; SpaceX's stock price still rose after the news was announced.
 
 <details><summary>中文摘要</summary>
 
-CBS 引述匿名商务部人士称，黄仁勋对特朗普的影响力导致涉英伟达芯片走私的执法案件被拖延；商务部否认给予特殊对待。
+《纽约时报》在旧金山联邦法院起诉 SpaceX 旗下 AI 部门，指控 Grok 用其数百万篇文章训练并索赔数十亿美元；消息公布后 SpaceX 股价仍上涨。
 
 </details>
 
 ---
 
-### ⭐ [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+### [Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal](https://www.nbcnews.com/politics/congress/john-kennedy-trump-administration-officials-testify-nvidia-chips-rcna614201)
 
-`score 60` · Company moves · 🇬🇧 English · via TechCrunch
+`score 45` · Policy & safety · 🇬🇧 English · via NBC News
 
-TechCrunch quoted WSJ as reporting that most of OpenAI’s November revenue targets were not met, and enterprise sales were 42% below target. Possible reasons include price cuts and poor response to GPT-6.2.
+Senator Kennedy said the Senate Banking Committee may further request testimony from Treasury and State Department officials on the Nvidia incident; Commerce Secretary Lutnick is expected to appear before the committee on December 17.
 
 <details><summary>中文摘要</summary>
 
-TechCrunch 引述 WSJ 报道称，OpenAI 11 月多数营收目标未达成，企业销售低于目标 42%，可能原因包括降价和 GPT-6.2 反响不佳。
+参议员 Kennedy 称参议院银行委员会可能进一步要求财政部和国务院官员就 Nvidia 事件作证；商务部长 Lutnick 预计 12 月 17 日出席该委员会。
 
 </details>
 
 ---
 
-### ⭐ [[经济] Fed interest rate decision December 2026: rates raised to 4.00%-4.25%](https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html)
-
-`score 60` · Company moves · 🇬🇧 English · via CNBC
-
-On December 9, the Federal Reserve raised interest rates by 25 basis points to 4.00%-4.25% in a 12-0 vote, and hinted that there would be two more interest rate hikes in 2027; the Dow Jones Industrial Average and the S&P 500 fell about 0.8% that day, after which the U.S. dollar rose to around 161 against the yen.
-
-<details><summary>中文摘要</summary>
-
-美联储 12 月 9 日以 12-0 加息 25 个基点至 4.00%-4.25%，并暗示 2027 年还有两次加息；当日道指、标普 500 约跌 0.8%，之后美元兑日元升至 161 附近。
-
-</details>
-
----
-
-### [Helpful, Honest, and Harmless Robots](https://alignment.anthropic.com/2026/hhh-robots)
-
-`score 55` · Research & papers · 🇬🇧 English · via Anthropic Alignment
-
-The Anthropic Alignment Team found that the Claude model performed safely in text tests, but often made mistakes in controlling the simulated robot (such as handing a knife to a young child), indicating that text-only evaluations overestimate the safety of embodied scenarios.
-
-<details><summary>中文摘要</summary>
-
-Anthropic 对齐团队发现，Claude 模型在文字测试中表现安全，但控制模拟机器人时常出现失误（如把刀递给幼儿），说明纯文本评测会高估具身场景的安全性。
-
-</details>
-
----
-
-### [Swiss Re: Waymo safety analysis shows large drop in auto injury claims](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
-
-`score 55` · Research & papers · 🇬🇧 English · via Swiss Re
-
-Reinsurer Swiss Re analyzed 220.7 million self-driving miles and said personal injury claims on Waymo were about 95% lower than those on human driving.
-
-<details><summary>中文摘要</summary>
-
-再保险公司 Swiss Re 分析 2.207 亿英里自动驾驶里程，称 Waymo 的人身伤害理赔比人类驾驶低约 95%。
-
-</details>
-
----
-
-### [Former OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+### [The quiet DC outfit that helped crack open Megaspeed says it's 'just the tip of the iceberg'](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/)
 
 `score 45` · Policy & safety · 🇬🇧 English · via TechCrunch
 
-Former security personnel from Anthropic and OpenAI joined the non-profit organization Encode to lobby for legislation to limit the speed of cutting-edge AI research and development. California SB 27, co-sponsored by Encode, intends to allow state governments to limit cutting-edge research and development computing power.
+C4ADS, a think tank involved in uncovering the Megaspeed chip case, said the case was just the tip of the iceberg. The report mentioned that Megaspeed imported $4.6 billion worth of Nvidia products from 2022 to 2025 (it did not identify that all of these chips went to China).
 
 <details><summary>中文摘要</summary>
 
-Anthropic、OpenAI 前安全人员加入非营利组织 Encode 游说立法限制前沿 AI 研发速度，Encode 共同发起的加州 SB 27 拟允许州政府限制前沿研发算力。
+参与揭开 Megaspeed 芯片案的智库 C4ADS 称该案只是冰山一角，报告提到 Megaspeed 2022–2025 年进口了价值 46 亿美元的 Nvidia 产品（并未认定这些芯片都流向中国）。
 
 </details>
 
 ---
 
-### [US explores AI 'soft nationalization,' hits clearance snag](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+### [[经济] AI Bust Threat Gets Xi's Attention as China Faces Off Against US](https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us)
 
-`score 45` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 45` · Company moves · 🇬🇧 English · via Bloomberg
 
-According to reports, U.S. officials and AI companies are privately discussing "soft nationalization" measures such as implementing classified management of cutting-edge research, but security clearance reviews will block many researchers.
+Bloomberg reports that Xi Jinping has warned about the risk of an AI investment bubble, and that Chinese companies plan to invest about $343 billion in building AI infrastructure by 2030 (Text content pays for the summary page).
 
 <details><summary>中文摘要</summary>
 
-据报道，美国官员与 AI 公司正私下讨论对前沿研究实行密级管理等“软国有化”措施，但安全许可审查会卡住不少研究人员。
+彭博报道习近平对 AI 投资泡沫风险发出警示，而中国企业计划到 2030 年投入约 3430 亿美元建设 AI 基础设施（正文付费，依据汇总页描述）。
 
 </details>
 
 ---
 
-### [US charges three men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)
+### [OpenAI and Anthropic Hand Early AI Models to Calif, a Startup That Breaks iPhones and Macs](https://finance.biggo.com/news/8244ed41-2af1-431e-9cee-1947087a0ffa)
 
-`score 45` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 45` · Policy & safety · 🇬🇧 English · via BigGo Finance
 
-The U.S. Department of Justice released an additional indictment on December 8, accusing relevant individuals of transferring servers equipped with Nvidia chips to China (a case involving more than $2.5 billion); the indictment did not accuse Nvidia or Megaspeed employees.
+Security startup Calif became the first team to externally test unreleased cybersecurity models from OpenAI and Anthropic, and in doing so discovered vulnerabilities in iPhone, WeChat, and Java-related software (secondary reports).
 
 <details><summary>中文摘要</summary>
 
-美国司法部 12 月 8 日公开追加起诉书，指控相关人员把搭载英伟达芯片的服务器转运至中国（涉案超 25 亿美元）；起诉书未指控英伟达或 Megaspeed 员工。
+安全初创公司 Calif 成为首个外部测试 OpenAI 和 Anthropic 未发布网络安全模型的团队，并借此发现了 iPhone、微信、Java 相关软件中的漏洞（二手报道）。
 
 </details>
 
 ---
 
-### [Huawei says Ascend chip shipments topped 1 million in 2026](https://aiweekly.co/alerts/huawei-says-ascend-chip-shipments-topped-1-million-in-2026)
-
-`score 45` · Company moves · 🇬🇧 English · via AI Weekly
-
-Xu Zhijun, Huawei's rotating chairman, said that Ascend AI chip shipments will exceed 1 million in 2026. The current bottleneck is supply rather than demand. Ascend sales are expected to grow approximately tenfold within five years.
-
-<details><summary>中文摘要</summary>
-
-华为轮值董事长徐直军称 2026 年昇腾 AI 芯片出货超 100 万颗，当前瓶颈在供应而非需求，预计五年内昇腾销售增长约十倍。
-
-</details>
-
----
-
-### [Character.AI may have chat data on over 100 million young users, watchdog says](https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/)
+### [Potential boon for AI firms: funding bill would give Trump control over US Copyright Office](https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/)
 
 `score 45` · Policy & safety · 🇬🇧 English · via Reuters
 
-The privacy watchdog said a large number of Character.AI accounts may belong to minors and involved chat data of more than 100 million people, and urged the sale to be postponed.
+A temporary appropriation bill in the United States intends to allow the president to appoint the director of the Copyright Office. Reports believe that this may affect the direction of AI training copyright policy and be beneficial to AI companies (the original text cannot be opened, according to the summary page description).
 
 <details><summary>中文摘要</summary>
 
-隐私监察员称 Character.AI 的大量账户可能属于未成年人、涉及其聊天数据超 1 亿人，敦促推迟相关出售。
+美国一项临时拨款法案拟让总统任命版权局局长，报道认为这可能影响 AI 训练版权政策走向、对 AI 公司有利（未能打开原文，依据汇总页描述）。
 
 </details>
 
 ---
 
-### [Google DeepMind launches Gemini Decisions API for multimodal questions without text generation](https://news.lavx.hu/article/google-deepmind-launches-gemini-decisions-api-for-multimodal-questions-without-text-generation)
+### [Cloudflare launches Clef 2 decision model on Workers AI](https://aiweekly.co/alerts/cloudflare-launches-clef-2-qwen4-decision-model-on-workers-ai)
 
-`score 45` · Model & product releases · 🇬🇧 English · via LavX News
+`score 45` · Model & product releases · 🇬🇧 English · via AI Weekly
 
-Google DeepMind launches Gemini Decisions API and Gemini Decision 1 model, which can answer up to 1000 limited-choice questions on a single multi-modal input without generating text, with a median latency of 150-250 milliseconds.
+Cloudflare released the decision-making model Clef 2 on Workers AI, which returns probabilities for a given candidate answer instead of generating text, and is suitable for classification and routing judgments.
 
 <details><summary>中文摘要</summary>
 
-Google DeepMind 推出 Gemini Decisions API 与 Gemini Decision 1 模型，可对单个多模态输入回答最多 1000 个限定选项问题而不生成文本，中位延迟 150-250 毫秒。
+Cloudflare 在 Workers AI 上发布决策模型 Clef 2，对给定候选答案返回概率而不是生成文本，适合做分类、路由类判断。
 
 </details>
 
 ---
 
-### [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+### [[经济] BoJ Tankan preview: three things to watch before Friday's expected hike to 1.5%](https://investinglive.com/central-banks/boj-tankan-preview-three-things-to-watch-before-friday-s-expected-hike-to-1-5/)
 
-`score 40` · Company moves · 🇬🇧 English · via TechCrunch
+`score 45` · Company moves · 🇬🇧 English · via investingLive
 
-According to Forbes, Google has suspended its cooperation with data annotation company Mercor. Mercor previously caused controversy over whether it provided training data to Chinese AI laboratories. Mercor denied related accusations.
+The Bank of Japan Tankan is scheduled to be released at 8:50 (Tokyo time) on December 14. The market expects the large-scale manufacturing index to rise from +24 to +26; the Bank of Japan’s December 17-18 meeting is generally expected to raise interest rates to 1.5%. The data had not yet been released at the time of this crawl.
 
 <details><summary>中文摘要</summary>
 
-据 Forbes 报道，Google 暂停了与数据标注公司 Mercor 的合作；此前 Mercor 因是否向中国 AI 实验室提供训练数据引发争议，Mercor 否认相关指控。
+日银短观定于 12 月 14 日 8:50（东京时间）公布，市场预期大型制造业指数从 +24 升至 +26；日银 12 月 17–18 日会议普遍预计加息至 1.5%。本次抓取时数据尚未公布。
 
 </details>
 
 ---
 
-### [Google engineer resigns over 'reckless pace of AI development'](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+### [[经济] US Stock Market Today: Nasdaq Jumps 1% as Nvidia and Broadcom Rally, Dow Falls](https://stocksdownunder.com/us-stock-market-today-nasdaq-rebound-dow-falls/)
 
-`score 40` · Company moves · 🇬🇧 English · via TechCrunch
+`score 45` · Company moves · 🇬🇧 English · via Stocks Down Under
 
-Jeff Klingner, a 14-year engineer at Google, publicly resigned in protest of the company's reneging on its promise not to develop autonomous weapons AI and its pursuit of self-improving AI.
+Last Friday (December 11), the U.S. stock market Nasdaq rebounded by about 1.1%. Broadcom rose by about 8% and Nvidia rose by about 2%. However, the Nasdaq still fell by about 2.5% for the whole week.
 
 <details><summary>中文摘要</summary>
 
-在 Google 任职 14 年的工程师 Jeff Klingner 公开辞职，抗议公司背弃不开发自主武器 AI 的承诺以及追逐自我改进 AI。
+上周五（12 月 11 日）美股纳指反弹约 1.1%，博通上涨约 8%、Nvidia 上涨约 2%，但全周纳指仍下跌约 2.5%。
 
 </details>
 
 ---
 
-### [OpenAI will not reveal hardware device in 2026 as planned](https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/)
+### [Mistral and Morocco Release Open-Source AI Model That Transcribes Darija in Real Time](https://iafrica.com/mistral-and-morocco-release-open-source-ai-model-that-transcribes-darija-in-real-time/)
 
-`score 40` · Company moves · 🇬🇧 English · via Fortune
+`score 40` · Open-source projects · 🇬🇧 English · via iAfrica
 
-OpenAI's consumer hardware in collaboration with Jony Ive was originally scheduled to be released in 2026, but has been postponed to 2027, and Altman said leaks may start to appear during this period.
+Mistral and the Moroccan open source Arabic real-time speech transcription model Voxtral Mini 4B Realtime Arabic (4.4 billion parameters, about half a second delay, Apache 2.0), covering the Moroccan dialect Darija.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 与 Jony Ive 合作的消费硬件原定 2026 年公开，现推迟到 2027 年，Altman 称期间可能开始出现泄露。
+Mistral 与摩洛哥开源阿拉伯语实时语音转写模型 Voxtral Mini 4B Realtime Arabic（44 亿参数、延迟约半秒、Apache 2.0），覆盖摩洛哥方言 Darija。
 
 </details>
 
 ---
 
-### [UK regulator investigates Meta over curbs on rival AI agents on WhatsApp](https://theinference.org/article/meta-slides-2-2-as-the-uk-opens-an-antitrust-probe-into-rival-ai-agents-on-whatsapp)
+### [41% of companies let AI agents approve major decisions. Only 6% can reliably catch and undo mistakes](https://fortune.com/2026/12/11/ai-agents-ey-survey-near-misses-controls/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via The Inference
+`score 40` · Research & papers · 🇬🇧 English · via Fortune
 
-The British Competition and Markets Authority (CMA) launched a formal investigation into Meta's restriction of competitor AI agents from accessing WhatsApp. There is currently no conclusion. Meta's stock price fell by about 2.2% when the news was announced.
+An EY survey of 1,754 executives showed that 41% of companies let AI agents make or approve important decisions, but only 6% had a control chain to monitor and revoke agent operations; 99% had experienced agent problems or near misses in the past year.
 
 <details><summary>中文摘要</summary>
 
-英国竞争与市场管理局（CMA）就 Meta 限制竞争对手 AI 代理接入 WhatsApp 启动正式调查，目前尚无结论，消息公布时 Meta 股价下跌约 2.2%。
+EY 对 1754 名高管的调查显示，41% 的公司让 AI 代理做或批准重要决策，但只有 6% 具备监控并撤销代理操作的控制链；99% 过去一年遇到过代理问题或险情。
 
 </details>
 
 ---
 
-### [Texas delays 18 AI data center projects totaling 11GW](https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm)
+### [OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds](https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via Insurance Journal
+`score 40` · Research & papers · 🇬🇧 English · via The Decoder
 
-A review by Texas grid operator ERCOT found that most data center projects applying to be connected to the grid do not yet have customers and has postponed 18 projects (about 11GW of electricity demand).
+An arXiv study combed through 1,950 data supply relationships among 1,386 companies and found that major laboratories rely on the same few suppliers, with Scale AI and Mercor being the largest single points of risk.
 
 <details><summary>中文摘要</summary>
 
-德州电网运营商 ERCOT 审查发现多数申请并网的数据中心项目尚无客户，并推迟 18 个项目（约 11GW 用电需求）。
+一项 arXiv 研究梳理 1386 家公司间的 1950 条数据供应关系，发现各大实验室依赖相同的少数供应商，Scale AI 和 Mercor 是最大的单点风险。
 
 </details>
 
 ---
 
-### [Midjourney ships V9 as default with live previews, 4K upscaler and Thinking mode](https://aiweekly.co/alerts/midjourney-ships-v9-as-default-with-live-previews-4k-upscaler-thinking-mode-and)
+### [Anthropic's Dario Amodei on 60 Minutes](https://www.cbsnews.com/news/anthropics-dario-amodei-claude-60-minutes-preview/)
 
-`score 30` · Model & product releases · 🇬🇧 English · via AI Weekly
+`score 40` · Opinion & commentary · 🇬🇧 English · via CBS News
 
-Midjourney made V9 the default version on December 11, adding Thinking mode, 4K upscaling, real-time preview and an editing model with better character consistency.
+CBS "60 Minutes" previews an exclusive interview with Anthropic CEO Amodei: He said he would consult Claude on company decisions, but he did not want Claude to be trained to deprive people of their independent judgment.
 
 <details><summary>中文摘要</summary>
 
-Midjourney 于 12 月 11 日将 V9 设为默认版本，新增 Thinking 模式、4K 放大、实时预览和角色一致性更好的编辑模型。
+CBS《60 分钟》预告 Anthropic CEO Amodei 的专访：他称自己会就公司决策征询 Claude，但不希望 Claude 被训练得剥夺人的自主判断。
 
 </details>
 
 ---
 
-### [OpenAI opens first mainland China unit 'Aolian' in Shanghai FTZ](https://aiweekly.co/alerts/openai-opens-first-mainland-china-unit-aolian-in-shanghai-ftz)
+### [Era of globalism is over, Vance to tell CEOs ahead of G20](https://www.usnews.com/news/world/articles/2026-12-12/era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20)
 
-`score 25` · Company moves · 🇬🇧 English · via AI Weekly
+`score 30` · Company moves · 🇬🇧 English · via US News
 
-Industrial and commercial information shows that an OpenAI affiliate has established a wholly-owned subsidiary "Aolian" in the Shanghai Free Trade Zone, with its business scope covering supply chain and hardware sales, import and export; ChatGPT is still not available in mainland China.
+On the eve of the G20, US Vice President Vance asked the CEOs present to let employees share the productivity benefits brought by AI (original crawl timeout, according to the summary page description).
 
 <details><summary>中文摘要</summary>
 
-工商信息显示 OpenAI 关联公司在上海自贸区设立全资子公司“Aolian”，经营范围为供应链与硬件销售、进出口；ChatGPT 在中国大陆仍不可用。
+G20 前夕，美国副总统 Vance 要求到场 CEO 们让员工分享 AI 带来的生产率收益（原文抓取超时，依据汇总页描述）。
 
 </details>
 
 ---
 
-### [Anthropic co-founder Tom Brown pledges $2.4B of personal shares to 20M US children via Trump Accounts](https://aiweekly.co/alerts/anthropic-co-founder-tom-brown-pledges-24b-of-personal-shares-to-20m-us)
+### [25,000 Kaiser nurses plan short strike over AI](https://www.spokesman.com/stories/2026/dec/12/25000-kaiser-nurses-plan-short-strike-over-ai/)
 
-`score 25` · Company moves · 🇬🇧 English · via AI Weekly
+`score 25` · Company moves · 🇬🇧 English · via The Spokesman-Review
 
-Anthropic co-founders Tom Brown and his wife plan to donate about $2.4 billion of their personal holdings into the "Trump accounts" of about 20 million American children.
-
-<details><summary>中文摘要</summary>
-
-Anthropic 联合创始人 Tom Brown 夫妇计划把约 24 亿美元个人持股捐入约 2000 万名美国儿童的“Trump 账户”。
-
-</details>
-
----
-
-### [Hitachi forms physical AI cyber defense alliance with Sakana AI](https://www.unite.ai/hitachi-forms-physical-ai-cyber-defense-alliance-with-sakana-ai/)
-
-`score 25` · Company moves · 🇬🇧 English · via Unite.AI
-
-Hitachi forms alliance with Sakana AI to develop AI-driven cyber defense (Fugu Cyber) for physical infrastructure.
+About 25,000 Kaiser nurses plan to strike for two days on December 21 and 22, with the union saying labor negotiations broke down over the hospital's use of AI in nursing care, a case of large-scale labor conflict triggered by AI.
 
 <details><summary>中文摘要</summary>
 
-日立与 Sakana AI 结盟，针对实体基础设施开发 AI 驱动的网络防御（Fugu Cyber）。
+约 2.5 万名 Kaiser 护士计划 12 月 21–22 日罢工两天，工会称劳资谈判因院方在护理中使用 AI 的问题破裂，是 AI 引发大规模劳资冲突的案例。
 
 </details>
 
@@ -440,6 +370,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-13](archive/2026-12-13.md)
 - [2026-12-12](archive/2026-12-12.md)
 - [2026-12-11](archive/2026-12-11.md)
 - [2026-12-10](archive/2026-12-10.md)
@@ -469,7 +400,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-16](archive/2026-11-16.md)
 - [2026-11-15](archive/2026-11-15.md)
 - [2026-11-14](archive/2026-11-14.md)
-- [2026-11-13](archive/2026-11-13.md)
 
 Full list in [`archive/`](archive/).
 
