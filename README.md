@@ -15,397 +15,341 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-14)
+## Latest (2026-12-15)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-14T23:03:15.458Z. 28 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-15T23:03:15.140Z. 24 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [DeepSeek-V4.1-Flash-1214: open weights, co-trained on Nvidia and Huawei Ascend](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+### ⭐ [Apple Intelligence officially launched in China with iOS 27.3](https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/)
 
-`score 100` · Model & product releases · 🇬🇧 English · via Hugging Face (DeepSeek)
+`score 85` · Model & product releases · 🇬🇧 English · via MacRumors
 
-DeepSeek released and open sourced V4.1-Flash-1214 under the MIT license to enhance computer operations and parallel tool calls. The API price remains unchanged; officials said it was jointly trained by NVIDIA and Huawei Ascend 950DT. Benchmark results are self-reported by manufacturers.
+Apple officially launched Apple Intelligence in mainland China with iOS 27.3 (it was previously a developer beta version since November and connected to local partners such as Alibaba Qwen). Features such as Siri AI and Image Playground are still not included in the launch.
 
 <details><summary>中文摘要</summary>
 
-DeepSeek 发布并以 MIT 许可开源 V4.1-Flash-1214，增强电脑操作与并行工具调用，API 价格不变；官方称其由英伟达与华为昇腾 950DT 联合训练。基准成绩为厂商自报。
+苹果随 iOS 27.3 正式在中国大陆上线 Apple Intelligence（此前自 11 月起为开发者测试版，接入阿里 Qwen 等本地合作方），Siri AI 与 Image Playground 等功能仍不在首发范围内。
 
 </details>
 
 ---
 
-### ⭐ [Google introduces the new proactive Gemini agent](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/)
+### ⭐ [US space, energy, patent agencies hit by new AI hacking wave, data shows](https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/)
 
-`score 100` · Model & product releases · 🇬🇧 English · via Google Blog
+`score 85` · Policy & safety · 🇬🇧 English · via Reuters
 
-Google released a new active Agent in the Gemini application, which can handle transactions across applications and web pages. It was first launched in the United States, Canada, Australia, and South Korea; Gemini Live also added agent capabilities to the world (more than 70 languages).
+According to Reuters, about 80 federal agencies, including NASA, the Department of Energy, and the Patent Office, encountered a new round of AI-driven cyber attacks after the disclosure of Microsoft software vulnerabilities, highlighting the scale of AI-assisted attacks. (Quoted based on the digital summary page, the original text has not been read)
 
 <details><summary>中文摘要</summary>
 
-谷歌在 Gemini 应用发布新的主动式 Agent，可跨应用和网页代办事务，先在美国、加拿大、澳大利亚、韩国推出；Gemini Live 同时向全球增加代理能力（70 多种语言）。
+据路透社报道，美国国家航空航天局、能源部、专利局等约 80 个联邦机构在微软软件漏洞披露后遭遇新一轮由 AI 驱动的网络攻击，凸显 AI 辅助攻击的规模化趋势。（依据数字摘要页转述，未读原文）
 
 </details>
 
 ---
 
-### ⭐ [OpenAI's Skydive offers high-speed voice-controlled computer use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)
+### ⭐ [Cloudflare signs $8.6B seven-year computing deal with unnamed US AI company](https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm)
 
-`score 85` · Model & product releases · 🇬🇧 English · via TechCrunch
+`score 75` · Company moves · 🇬🇧 English · via Cloudflare (SEC 8-K)
 
-OpenAI releases Skydive, which uses voice to control computers in real time in the desktop version of ChatGPT. It is available to paying users such as Pro and is limited by time limit; officials say it is 17 times faster than the existing voice function.
+Cloudflare disclosed that it had signed a seven-year agreement with an unnamed American AI company, totaling more than US$8.6 billion, of which approximately US$7.9 billion is a CPU computing power infrastructure contract, and another US$750 million in cloud service commitment expansion; this is its first contract to reserve computing power hardware for a single customer, reflecting the demand for CPU computing power by AI agents.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 发布 Skydive，在桌面版 ChatGPT 中用语音实时操控电脑，面向 Pro 等付费用户并按时长限额；官方称比现有语音功能快 17 倍。
+Cloudflare 披露与一家未具名的美国 AI 公司签订为期七年、总额超 86 亿美元的协议，其中约 79 亿美元为 CPU 算力基础设施合同，另有约 7.5 亿美元云服务承诺扩展；这是其首个为单一客户预留算力硬件的合同，反映 AI 智能体对 CPU 算力的需求。
 
 </details>
 
 ---
 
-### ⭐ [Perplexity raises at $35 billion valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)
+### ⭐ [OpenAI: Preserving human understanding](https://openai.com/index/preserving-human-understanding/)
 
-`score 75` · Company moves · 🇬🇧 English · via TechCrunch
+`score 60` · Policy & safety · 🇬🇧 English · via OpenAI
 
-Perplexity CEO said that the company completed a new round of financing at a valuation of US$35 billion, with Nvidia participating in a large amount and the amount was not disclosed; the enterprise business accounted for 48% of revenue.
+OpenAI's document promises to keep AI research under human guidance rather than completely autonomous self-improvement, and explains how to maintain human understanding of model research results. This is the latest statement of its position on the governance of AI automation research.
 
 <details><summary>中文摘要</summary>
 
-Perplexity CEO 称公司以 350 亿美元估值完成新一轮融资，英伟达大额参与，金额未披露；企业业务占收入 48%。
+OpenAI 发文承诺让 AI 研究始终处于人类指导之下，而非完全自主的自我改进，并阐述保持人类对模型研究成果理解的做法，是其对 AI 自动化研究治理立场的最新表述。
 
 </details>
 
 ---
 
-### ⭐ [UK CMA orders Meta to keep rival AI agents on WhatsApp](https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures)
+### ⭐ [Eleven Dubbing v2.5](https://elevenlabs.io/blog/eleven-dubbing-v2-5)
 
-`score 70` · Policy & safety · 🇬🇧 English · via The Next Web
+`score 60` · Model & product releases · 🇬🇧 English · via ElevenLabs
 
-The UK Competition and Markets Authority issued temporary measures requiring Meta to continue to allow third-party AI assistants to run on WhatsApp under the conditions before the case was filed on December 9; at this time, Meta was removing such assistants in most countries.
+ElevenLabs released Eleven Dubbing v2.5, saying it is the first dubbing model that can "sing", covering more than 90 languages, and can retain singing content in video dubbing.
 
 <details><summary>中文摘要</summary>
 
-英国竞争与市场管理局下达临时措施，要求 Meta 按 12 月 9 日立案前的条件继续允许第三方 AI 助手在 WhatsApp 运行；此时 Meta 正在多数国家移除这类助手。
+ElevenLabs 发布 Eleven Dubbing v2.5，称这是首个能够“演唱”的配音模型，覆盖 90 多种语言，可在视频配音中保留歌唱内容。
 
 </details>
 
 ---
 
-### ⭐ [OpenAI plans new Texas data centers on land owned by billionaire fracking family](https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family)
+### [Bipartisan proposal could let Commerce block some AI model releases](https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models)
 
-`score 60` · Company moves · 🇬🇧 English · via Semafor
+`score 55` · Policy & safety · 🇬🇧 English · via Semafor
 
-OpenAI’s “Project Primrose” plans to build at least two data centers at an investment of no less than $4 billion each on about 3,500 acres in Eastland County, Texas, where a 10-year property tax break is being voted on.
+According to Semafor, a bipartisan proposal in the United States will authorize the Department of Commerce to approve or block the release of certain AI models. If passed, it will directly affect the release process of cutting-edge models. (Quoted from the abstract page)
 
 <details><summary>中文摘要</summary>
 
-OpenAI 的 “Project Primrose” 计划在德州 Eastland 县约 3500 英亩土地上建至少两座数据中心，每座投资不低于 40 亿美元，当地正就 10 年房产税减免投票。
+据 Semafor 报道，美国一项两党提案将授权商务部对某些 AI 模型的发布进行审批或阻止，若通过将直接影响前沿模型的发布流程。（依据摘要页转述）
 
 </details>
 
 ---
 
-### ⭐ [Anthropic shares drop on lockup jitters, new OpenAI model](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model)
+### [Irregular, AI testing startup linked to OpenAI and Anthropic, raises $200M](https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html)
 
-`score 60` · Company moves · 🇬🇧 English · via Bloomberg
+`score 55` · Company moves · 🇬🇧 English · via CNBC
 
-Anthropic's stock price is under pressure before the lock-up period expires on December 15 (up to about 303 million shares can be tradable), and it also faces competition from OpenAI's new model; various reports on the direction of the day's rise and fall are different. According to the search summary, the original text cannot be opened.
+Irregular, a startup that tests the security of AI systems for cutting-edge labs like OpenAI and Anthropic, has raised $200 million, reportedly valuing it at about $1.5 billion.
 
 <details><summary>中文摘要</summary>
 
-Anthropic 股价在 12 月 15 日锁定期到期（最多约 3.03 亿股可流通）前承压，同时面临 OpenAI 新模型竞争；各家对当日涨跌方向报道不一。依据搜索摘要，原文无法打开。
+为 OpenAI 和 Anthropic 等前沿实验室测试 AI 系统安全性的初创公司 Irregular 完成 2 亿美元融资，据报道估值约 15 亿美元。
 
 </details>
 
 ---
 
-### ⭐ [Seed3D 3.0: ByteDance generates 3D objects with 4K geometry and 8K textures](https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/)
+### [Halter hits $5.3 billion valuation with $255M round bringing AI to cows](https://www.bloomberg.com/news/articles/2026-12-15/halter-hits-5-3-billion-valuation-with-new-deal-bringing-ai-to-cows)
 
-`score 60` · Model & product releases · 🇬🇧 English · via The Decoder
+`score 55` · Company moves · 🇬🇧 English · via Bloomberg
 
-ByteDance releases Seed3D 3.0, a 3D generative model that supports 4K geometry and 8K textures, for industrial design and simulation; it has announced that it will provide an API, but no time or price has been given.
+Halter, a New Zealand ranch technology company, has completed US$255 million in financing, with a valuation of US$5.3 billion. Investors include Iconiq, DST Global and Thiel's funds. It focuses on collar equipment that uses AI to manage cattle herds.
 
 <details><summary>中文摘要</summary>
 
-字节跳动发布 3D 生成模型 Seed3D 3.0，支持 4K 几何与 8K 纹理，面向工业设计和仿真；已宣布将提供 API，但未给出时间和价格。
+新西兰牧场科技公司 Halter 完成 2.55 亿美元融资，估值达 53 亿美元，投资方包括 Iconiq、DST Global 和 Thiel 旗下基金，主打用 AI 管理牛群的项圈设备。
 
 </details>
 
 ---
 
-### ⭐ [South Korea launches free, government-backed AI service to rival ChatGPT](https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/)
+### [Anthropic's math results verified by independent mathematician](https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/)
 
-`score 60` · Policy & safety · 🇬🇧 English · via The Decoder
+`score 55` · Research & papers · 🇬🇧 English · via Scientific American
 
-South Korea’s Ministry of Science and Technology, together with SK Telecom, KT, and Kakao, launched a free service “AI for All” based on local models, which will be tested publicly from December 15 to 30, with a budget of approximately US$189 million in 2027.
+According to Scientific American, independent mathematicians have verified the logic of dozens of number theory results given by the Anthropic model; it is also reported that its internal model gives counterexamples to the invariant subspace problem and is accompanied by Lean verification, but this has not yet been peer-reviewed.
 
 <details><summary>中文摘要</summary>
 
-韩国科技部联合 SK Telecom、KT、Kakao 发布基于本土模型的免费服务 “AI for All”，12 月 15 至 30 日公开测试，2027 年预算约 1.89 亿美元。
+据《科学美国人》报道，独立数学家核实了 Anthropic 模型给出的数十项数论结果的逻辑；另有报道称其内部模型给出不变子空间问题的反例并附 Lean 验证，但尚未经同行评审。
 
 </details>
 
 ---
 
-### ⭐ [Claude builds home-screen widgets on iPhone, iPad and Android](https://claude.com/resources/articles/make-widgets)
+### [This famous number is irrational, according to AI — mathematicians have deeper questions](https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/)
 
-`score 60` · Model & product releases · 🇬🇧 English · via Claude (Anthropic)
+`score 55` · Research & papers · 🇬🇧 English · via Scientific American
 
-Anthropic has launched a beta feature for paying customers that lets Claude generate home screen widgets on iPhone, iPad, and Android. Publication date based on summary page, not verified in original article.
+A proof generated by OpenAI's internal model that purports to solve the transcendence/irrationality problem about a famous number has been argued by mathematicians to raise deeper questions that remain to be reviewed by the community.
 
 <details><summary>中文摘要</summary>
 
-Anthropic 面向付费用户推出测试功能，可让 Claude 在 iPhone、iPad 和 Android 上生成主屏小组件。发布日期依据汇总页，未在原文核实。
+OpenAI 内部模型生成的证明声称解决了关于一个著名数的超越/无理性问题，数学家认为该证明引出了更深层的问题，仍待社区审查。
 
 </details>
 
 ---
 
-### ⭐ [Attackers exploit critical Vite bug to steal credentials from AI coding agents](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
+### [Suspected AI agent exploits critical Citrix NetScaler flaw in six-hour attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
 
-`score 60` · Policy & safety · 🇬🇧 English · via The Hacker News
+`score 45` · Policy & safety · 🇬🇧 English · via The Hacker News
 
-Attackers exploit Vite development server vulnerabilities to steal credentials for coding agents such as Claude Code, Codex, and Gemini CLI. Developers using these tools should check the versions and exposed ports. According to the summary page description, the original text cannot be opened.
+An attacker suspected to be powered by an AI agent took only about six hours to exploit and steal configurations after a critical vulnerability in Citrix NetScaler was patched, security researchers said, showing that agent-based attacks shorten the window from patch to exploit.
 
 <details><summary>中文摘要</summary>
 
-攻击者利用 Vite 开发服务器漏洞窃取 Claude Code、Codex、Gemini CLI 等编码代理的凭据，使用这些工具的开发者应检查版本与暴露端口。依据汇总页描述，原文无法打开。
+安全研究人员称，一个疑似由 AI 智能体驱动的攻击者在 Citrix NetScaler 严重漏洞刚被修补后，仅用约六小时就完成利用并窃取配置，显示智能体化攻击缩短了从补丁到被利用的时间窗口。
 
 </details>
 
 ---
 
-### ⭐ [Apple says Siri Recap and Live Rewind won't ship with its latest software update](https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/)
+### [Trump's cyber chief pick invested in Anthropic after helping the Pentagon blacklist it](https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html)
 
-`score 60` · Model & product releases · 🇬🇧 English · via TechCrunch
+`score 45` · Policy & safety · 🇬🇧 English · via CNBC
 
-Apple stated that the official version of watchOS 27.3 will not release two Apple Watch audio AI functions (Siri Recap, Live Rewind) for the time being, and will continue to polish them in the beta version; the same update expands the language and device range of Siri AI.
+Kirsten Davies, Trump's nominee to lead cybersecurity, bought Anthropic stock after helping the Pentagon blacklist the company, raising conflict of interest questions, CNBC reported.
 
 <details><summary>中文摘要</summary>
 
-苹果表示 watchOS 27.3 正式版暂不发布两项 Apple Watch 音频 AI 功能（Siri Recap、Live Rewind），留在测试版继续打磨；同一更新扩大了 Siri AI 的语言和设备范围。
+据 CNBC 报道，特朗普提名的网络安全负责人 Kirsten Davies 在协助五角大楼将 Anthropic 列入黑名单后买入了 Anthropic 股票，引发利益冲突质疑。
 
 </details>
 
 ---
 
-### [Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise](https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise)
+### [Oracle spends $30.8bn in a quarter and says it is fully funded to 2030](https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus)
 
-`score 55` · Company moves · 🇬🇧 English · via TechCrunch
+`score 45` · Company moves · 🇬🇧 English · via The Next Web
 
-Small modular reactor company Antares has raised $465 million in Series D funding, valuing it at $4 billion, driven by power demand for AI data centers. According to summary page description.
+Oracle's revenue in the second quarter of its fiscal year increased 38% year-on-year to US$22.1 billion, with capital expenditures of US$30.8 billion in a single quarter. Oracle said that funds for the expansion of its AI data center have covered until 2030, and the Abilene campus in Texas was completed ahead of schedule.
 
 <details><summary>中文摘要</summary>
 
-小型模块化反应堆公司 Antares 完成 4.65 亿美元 D 轮融资，估值 40 亿美元，受 AI 数据中心用电需求推动。依据汇总页描述。
+甲骨文财年第二季度营收同比增长 38% 至 221 亿美元，单季资本开支 308 亿美元，并称其 AI 数据中心扩张的资金已覆盖到 2030 年，得克萨斯州 Abilene 园区提前建成。
 
 </details>
 
 ---
 
-### [Kara raises $8.2M to cool AI chips with lab-grown diamonds](https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/)
+### ['Super Intelligence' is in G20 statement out of respect for US](https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us)
 
-`score 55` · Company moves · 🇬🇧 English · via TechCrunch
+`score 45` · Policy & safety · 🇬🇧 English · via Bloomberg
 
-Startup Kara raises $8.2 million to use artificial diamond to dissipate heat for AI chips. Just the title, not the full text.
+According to Bloomberg, the term "superintelligence" was used to refer to AI in the Miami G20 leaders' communique, which was due to the US's preference for wording. The G20 agenda includes AI governance issues. (Quoted from the abstract page)
 
 <details><summary>中文摘要</summary>
 
-初创公司 Kara 融资 820 万美元，用人造金刚石为 AI 芯片散热。仅据标题，未读全文。
+据 Bloomberg 报道，迈阿密 G20 领导人公报中采用“超级智能”一词指代 AI，是应美方措辞偏好所致，G20 议程包含 AI 治理议题。（依据摘要页转述）
 
 </details>
 
 ---
 
-### [[经济] US stocks close lower as early rally dies; S&P 500 back in correction](https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026)
+### [[经济] Stock futures tumbled after the Fed's rate hike](https://247wallst.com/investing/2026/12/10/stock-futures-tumbled-wednesday-night-after-the-feds-rate-hike/)
 
-`score 45` · Company moves · 🇬🇧 English · via The Company Chronicle
+`score 45` · Company moves · 🇬🇧 English · via 247WallSt
 
-On December 14, U.S. stocks rose and fell, with chips, large technology and banking stocks leading the decline: the S&P 500 fell 1.15%, the Nasdaq fell 1.2%, and Nvidia fell about 3%; Oracle released its financial report after the market closed, with free cash flow of negative $24.4 billion.
+The Federal Reserve voted 12-0 on December 9 to raise interest rates by 25 basis points to 4%-4.25% (the second rate increase this year), and is expected to raise interest rates twice more in 2027. After the decision, stock index futures fell sharply, with major stock indexes closing basically unchanged, and the Nasdaq Composite rising slightly. Only state facts.
 
 <details><summary>中文摘要</summary>
 
-12 月 14 日美股冲高回落，芯片、大型科技与银行股领跌：标普 500 跌 1.15%、纳指跌 1.2%，英伟达约跌 3%；甲骨文盘后公布财报，自由现金流为负 244 亿美元。
+美联储 12 月 9 日以 12-0 投票加息 25 个基点至 4%–4.25%（今年第二次加息），并预计 2027 年再加息两次；决议后股指期货一度大跌，主要股指收盘基本持平，纳指略涨。仅陈述事实。
 
 </details>
 
 ---
 
-### [[经济] Nikkei jumps 2% on Tankan and chip rebound](https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/)
+### [Mistral secures €229M financing for Paris-area compute](https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing)
 
-`score 45` · Company moves · 🇬🇧 English · via investingLive
+`score 40` · Company moves · 🇬🇧 English · via The Next Web
 
-The Bank of Japan's Tankan showed that the large-scale manufacturing sentiment index was +27, the highest since 1991; the Nikkei rose about 2% during the session, and USD/JPY was about 161.4. The market is paying attention to the Bank of Japan's interest rate meeting this Sunday.
+Mistral received 229 million euros in bank financing to build an AI computing facility in Les Ulis in the Paris region. (Quoted from the abstract page)
 
 <details><summary>中文摘要</summary>
 
-日银短观显示大型制造业景气指数 +27，为 1991 年以来最高；日经指数盘中涨约 2%，美元兑日元约 161.4。市场关注本周日银议息。
+Mistral 获得 2.29 亿欧元银行融资，用于在巴黎地区 Les Ulis 建设 AI 算力设施。（依据摘要页转述）
 
 </details>
 
 ---
 
-### [Hawley bill would ban all US AI chip and research exports to China](https://www.cbsnews.com/news/artificial-intelligence-china-ai-chips-technology-exports-diversion-new-bill/)
+### [Florida subpoenas Meta over Muse agent's access to personal data](https://thenextweb.com/news/florida-meta-muse-privacy-subpoena)
 
-`score 45` · Policy & safety · 🇬🇧 English · via CBS News
+`score 30` · Policy & safety · 🇬🇧 English · via The Next Web
 
-Senator Hawley proposed the "No AI Chips to China Act", which intends to prohibit the export or transfer of U.S. AI chips and technology to China, and prohibit U.S. investment in Chinese AI development; it is currently only a bill proposal.
+The state of Florida reportedly issued a subpoena to Meta over the access Meta's Muse agent had to personal data. (Quoted based on the abstract page, the original text has not been read)
 
 <details><summary>中文摘要</summary>
 
-参议员 Hawley 提出 “No AI Chips to China Act”，拟禁止向中国出口或转移美国 AI 芯片与技术，并禁止美国投资中国 AI 开发；目前仅为法案提案。
+据报道，佛罗里达州就 Meta 的 Muse 智能体对个人数据的访问权限向 Meta 发出传票。（依据摘要页转述，未读原文）
 
 </details>
 
 ---
 
-### [OpenAI is folding ChatGPT's "Work" agent mode into regular chat](https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/)
+### [Pope Leo calls for ban on autonomous weapons and binding AI rules](https://thenextweb.com/news/pope-leo-ban-autonomous-weapons-ai-rules)
 
-`score 45` · Model & product releases · 🇬🇧 English · via The Decoder
+`score 30` · Policy & safety · 🇬🇧 English · via The Next Web
 
-OpenAI cancels the independent Work label in ChatGPT, integrates the agent function into ordinary conversations, and pushes it to Plus, Pro, and Business users. ChatGPT and Codex share usage quotas.
+In his World Day of Peace message, Pope Leo called for a ban on autonomous weapons and binding rules on AI.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 取消 ChatGPT 中独立的 Work 标签，把代理功能并入普通对话，向 Plus、Pro、Business 用户推送，ChatGPT 与 Codex 共享用量额度。
+教宗利奥在世界和平日致辞中呼吁禁止自主武器并制定具有约束力的 AI 规则。
 
 </details>
 
 ---
 
-### [DOJ Issues New Guidance on AI Compliance Programs](https://natlawreview.com/article/doj-issues-new-guidance-ai-compliance-programs-signaling-increased-scrutiny-federal)
+### [Tim Scott threatens to subpoena Lutnick, but he'll testify on Nvidia](https://www.ibtimes.co.uk/lutnick-senate-hearing-nvidia-amd-chips-china-1836269)
 
-`score 45` · Policy & safety · 🇬🇧 English · via National Law Review
+`score 30` · Policy & safety · 🇬🇧 English · via IBTimes UK
 
-The U.S. Department of Justice issued a memorandum (December 3, reported on December 9) explaining how prosecutors evaluate companies’ AI compliance systems; the existing framework will be used without adding new legal obligations, but the review of federal contractors will be tightened.
+Senate Banking Committee Chairman Tim Scott has threatened to subpoena Commerce Secretary Lutnick, who said he will testify on Nvidia's chip exports to China. The hearing is scheduled for December 17. The specific form (open or closed) has been reported by different parties.
 
 <details><summary>中文摘要</summary>
 
-美国司法部发布备忘录（12 月 3 日，报道于 12 月 9 日），说明检察官如何评估企业的 AI 合规体系；沿用现有框架，不新增法律义务，但对联邦承包商审查趋严。
+参议院银行委员会主席 Tim Scott 曾威胁传唤商务部长卢特尼克，后者表示将就英伟达对华芯片出口问题作证，听证安排在 12 月 17 日，具体形式（公开或闭门）各方报道不一。
 
 </details>
 
 ---
 
-### [What happened when Shanghai's AI industry grew too fast for the party to keep up](https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/)
+### [Kling 4.5 Preview: 45-second videos and cheaper draft mode](https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/)
 
-`score 45` · Policy & safety · 🇬🇧 English · via The Decoder
+`score 30` · Model & product releases · 🇬🇧 English · via TechNode
 
-According to the Wall Street Journal, party investigators are questioning local AI company executives after the Shanghai party secretary was removed from office in a corruption investigation.
+According to TechNode reports, the preview version of Kling 4.5 can generate videos of up to 45 seconds at a time and provides a low-priced 480p draft mode; this information mainly comes from preview reports and has not been officially confirmed.
 
 <details><summary>中文摘要</summary>
 
-据《华尔街日报》，上海市委书记因腐败调查落马后，党内调查人员正在问询当地 AI 公司高管。
+据 TechNode 报道，快手可灵 Kling 4.5 预览版可一次生成最长 45 秒视频，并提供低价 480p 草稿模式；该信息主要来自预览报道，官方尚未另行确认。
 
 </details>
 
 ---
 
-### [Multiple departments have released new regulations on digital identity and AI governance, and agent attacks have become a security focus](https://news.aibase.com/zh/news/152208719745878088)
+### [Genmo releases Mochi 2 world model for robot control](https://www.marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control/)
 
-`score 45` · Policy & safety · 🇨🇳 Chinese · via AIbase
+`score 30` · Model & product releases · 🇬🇧 English · via MarkTechPost
 
-The Cyberspace Administration of China and 11 other departments issued the "Regulations on the Interoperability and Mutual Recognition of Distributed Digital Identities" (effective on March 1, 2027), which involves scenarios such as intelligent identity identification. Secondary reports, publication date approximately December 8th.
+Genmo releases Mochi 2, a 45 billion-parameter world model that can simulate the environment and be used to control robots. (Quoted from the abstract page)
 
 <details><summary>中文摘要</summary>
 
-中国网信办等 11 部门发布《分布式数字身份互通互认应用规定》（2027 年 3 月 1 日施行），涉及智能体身份标识等场景。二手报道，发布日期约为 12 月 8 日。
+Genmo 发布 450 亿参数的世界模型 Mochi 2，可模拟环境并用于控制机器人。（依据摘要页转述）
 
 </details>
 
 ---
 
-### [Microsoft president warns lack of public trust could hold back AI innovation](https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html)
+### [Google DeepMind chief urges No 10 to expand use of AI in UK defence](https://www.theguardian.com/politics/2026/dec/15/google-deepmind-chief-no-10-expand-use-ai-uk-defence)
 
-`score 40` · Opinion & commentary · 🇬🇧 English · via CNBC
+`score 25` · Opinion & commentary · 🇬🇧 English · via The Guardian
 
-Microsoft President Brad Smith said that a lack of public trust may slow down the benefits brought by AI, called on the U.S. Congress to pass AI safety legislation in the first half of 2027, and mentioned that many state unemployment systems were recently attacked by AI-assisted attacks.
+According to The Guardian , DeepMind CEO Demis Hassabis has privately suggested to the British Prime Minister’s Office to expand the use of AI in defense.
 
 <details><summary>中文摘要</summary>
 
-微软总裁 Brad Smith 称公众信任不足可能拖慢 AI 带来的收益，呼吁美国国会在 2027 年上半年通过 AI 安全立法，并提及近期多州失业系统遭 AI 辅助攻击。
+据卫报报道，DeepMind 首席执行官 Demis Hassabis 私下向英国首相府建议扩大 AI 在国防领域的应用。
 
 </details>
 
 ---
 
-### [Claude users' biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+### [Anthropic to cover TeraWulf bond interest above 8.6%](https://thenextweb.com/news/anthropic-terawulf-bond-interest-subsidy-kentucky)
 
-`score 40` · Research & papers · 🇬🇧 English · via TechCrunch
+`score 25` · Company moves · 🇬🇧 English · via The Next Web
 
-Anthropic surveyed about 490,000 Claude users, and the top request (32%) was safer development of AI; the company explained that the sample did not represent the general public.
+Anthropic agreed to foot the bill for more than 8.6% of the interest on TeraWulf's $5.25 billion bond used to finance the Kentucky data center it leases, Bloomberg reported.
 
 <details><summary>中文摘要</summary>
 
-Anthropic 调查了约 49 万名 Claude 用户，最多的诉求（32%）是更安全地开发 AI；公司说明样本不代表一般公众。
+据 Bloomberg 转述，Anthropic 同意为 TeraWulf 52.5 亿美元债券中超过 8.6% 的利息部分兜底，该债券用于为其租用的肯塔基州数据中心融资。
 
 </details>
 
 ---
 
-### [Video game traps can delay autonomous AI hackers](https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/)
+### [China Academy of Information and Communications Technology’s global large-scale model test results announced: MiniMax M4 among the top ten is the “only national model”](https://www.qbitai.com/2026/12/516144.html)
 
-`score 40` · Research & papers · 🇬🇧 English · via The Decoder
+`score 25` · Research & papers · 🇨🇳 Chinese · via 量子位
 
-Security firm Tracebit found that game-based decoys resulted in 21% fewer attacks completed by seven models tested, but some newer models were able to bypass them.
-
-<details><summary>中文摘要</summary>
-
-安全公司 Tracebit 发现，游戏类诱饵让受测的 7 个模型完成的攻击目标减少 21%，但部分较新模型已能绕过。
-
-</details>
-
----
-
-### [How Meta's secret AI book project made scanners the next hardware casualty](https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/)
-
-`score 40` · Company moves · 🇬🇧 English · via The Decoder
-
-Court documents show that Meta had planned to scan as many as 20 million books for AI training and purchased scanners in large quantities, involving a dispute over the copyright of training data; the report is based on Politico.
+China Academy of Information and Communications Technology announced the global large model test results in December: Anthropic’s Claude Fable 5.2 topped the overall list, and only the MiniMax M4 among domestic models entered the top ten.
 
 <details><summary>中文摘要</summary>
 
-法院文件显示 Meta 曾计划扫描多达 2000 万本书用于 AI 训练并大量采购扫描仪，牵涉训练数据版权争议；报道基于 Politico。
-
-</details>
-
----
-
-### [Open-weight models: Hugging Face crosses 3M, community outpaces labs](https://ngrok.com/blog/open-weight-models)
-
-`score 40` · Open-source projects · 🇬🇧 English · via ngrok Blog
-
-According to ngrok's analysis, there are more than 3 million Hugging Face open weight models, and the number of community-derived models far exceeds the number released by the official team.
-
-<details><summary>中文摘要</summary>
-
-ngrok 的分析称 Hugging Face 开放权重模型超过 300 万个，社区衍生模型数量远超官方团队发布。
-
-</details>
-
----
-
-### [Anthropic launches 'Auto Model' router for Claude Enterprise](https://newsquawk.com/headlines/anthropic-ant-launches-auto-model-for-claude-enterprise)
-
-`score 30` · Model & product releases · 🇬🇧 English · via Newsquawk
-
-Anthropic launches “Auto Model” routing feature for Claude Enterprise that automatically selects models. Based on summary page alerts only.
-
-<details><summary>中文摘要</summary>
-
-Anthropic 为 Claude Enterprise 推出自动选择模型的 “Auto Model” 路由功能。仅据汇总页快讯。
-
-</details>
-
----
-
-### [FT: AI chip-backed debt passes $200bn as lenders bet GPUs hold their value](https://startupfortune.com/chip-backed-ai-debt-passes-200bn-as-lenders-bet-gpus-hold-their-value/)
-
-`score 30` · Company moves · 🇬🇧 English · via Startup Fortune
-
-Quote from the Financial Times: AI debt secured by chips such as GPUs reaches US$232 billion, most of which were newly added this year, reflecting the leverage risk of expanding computing power.
-
-<details><summary>中文摘要</summary>
-
-转述《金融时报》：以 GPU 等芯片作抵押的 AI 债务达 2320 亿美元，多数为今年新增，反映算力扩张的杠杆风险。
+中国信通院公布 12 月全球大模型测试结果：Anthropic 的 Claude Fable 5.2 居综合榜首，国产模型中仅 MiniMax M4 进入前十。
 
 </details>
 
@@ -426,6 +370,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-15](archive/2026-12-15.md)
 - [2026-12-14](archive/2026-12-14.md)
 - [2026-12-13](archive/2026-12-13.md)
 - [2026-12-12](archive/2026-12-12.md)
@@ -455,7 +400,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-18](archive/2026-11-18.md)
 - [2026-11-17](archive/2026-11-17.md)
 - [2026-11-16](archive/2026-11-16.md)
-- [2026-11-15](archive/2026-11-15.md)
 
 Full list in [`archive/`](archive/).
 
