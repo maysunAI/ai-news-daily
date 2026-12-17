@@ -15,33 +15,47 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-16)
+## Latest (2026-12-17)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-16T23:01:57.106Z. 2 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-17T23:01:21.000Z. 3 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### [2026 artificial intelligence rules: global data protection risks (Australia automated decision-making transparency from Dec 10)](https://www.americanbar.org/groups/litigation/resources/newsletters/corporate-counsel/2026-artificial-intelligence-rules-global-data-protection-risks/)
+### [Nvidia halts China shipments of RTX Pro 5500 and RTX Pro 6000D](https://techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china)
 
-`score 30` · Policy & safety · 🇬🇧 English · via American Bar Association
+`score 45` · Company moves · 🇬🇧 English · via TechPowerUp
 
-According to a legal review, Australia will require privacy policies to make specific transparency disclosures on automated decision-making (ADM) starting from December 10, 2026; this date is only mentioned by a few sources and needs to be verified against the official text.
+According to Reuters, NVIDIA has suspended the delivery of four compliant graphics cards, L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, to China due to U.S. export controls, and notified customers to cancel RTX Pro 5500 shipments in December. Reports indicate that orders from Byte, Alibaba, and Tencent total more than 3 million units, with a price tag exceeding US$35 billion (order figures from each source vary, and NVIDIA has not responded publicly).
 
 <details><summary>中文摘要</summary>
 
-据法律综述，澳大利亚自 2026 年 12 月 10 日起要求隐私政策对自动化决策（ADM）作出具体透明度披露；该日期仅有少数来源提及，需对照官方文本核实。
+据路透社报道，英伟达因美国出口管制暂停向中国交付L20、RTX Pro 5000、RTX Pro 5500、RTX Pro 6000D四款合规显卡，并通知客户取消12月的RTX Pro 5500出货；报道称字节、阿里、腾讯的订单合计逾300万张、标价超350亿美元（各来源订单数字不一，英伟达未公开回应）。
 
 </details>
 
 ---
 
-### [ZoomInfo acquires Lavender, the AI email coach and autonomous outreach agent](https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week)
+### [Howard Lutnick faces bipartisan Senate questions over Nvidia chip exports to China](https://cryptobriefing.com/lutnick-senate-nvidia-chip-exports-china/)
 
-`score 25` · Company moves · 🇬🇧 English · via MarketingProfs
+`score 30` · Policy & safety · 🇬🇧 English · via Crypto Briefing
 
-ZoomInfo has acquired Lavender, an AI email coaching and automated outreach agency, for an undisclosed amount in its third AI-related acquisition of 2026. The deal shows sales software vendors are accelerating the acquisition of AI agent capabilities.
+Secretary of Commerce Lutnick was originally scheduled to attend a hearing before the Senate Banking Committee on December 17. Members of both parties asked questions about NVIDIA's chip export license to China and Megaspeed's delay in being blacklisted. On December 14, members of both parties jointly sent a letter requesting the revocation or suspension of NVIDIA's license to China and Southeast Asia (the results of the hearing were not retrieved this time).
 
 <details><summary>中文摘要</summary>
 
-ZoomInfo 收购了 AI 邮件辅导与自动外联代理公司 Lavender，这是其 2026 年的第三笔 AI 相关收购，交易金额未披露。该交易显示销售软件厂商正加速并购 AI 代理能力。
+商务部长卢特尼克原定12月17日出席参议院银行委员会听证，两党议员就英伟达对华芯片出口许可及Megaspeed迟迟未列入黑名单提问；12月14日两党议员已联名致信要求撤销或暂停英伟达对华及东南亚的许可（听证结果本次未检索到）。
+
+</details>
+
+---
+
+### [All 70 economists expect a BOJ hike this month, but dovish board picks could slow 2027](https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027)
+
+`score 25` · Company moves · 🇬🇧 English · via InvestingLive
+
+[Economy] Before the Bank of Japan’s meeting on December 17-18, a Reuters survey showed that economists unanimously expected to raise interest rates by 25 basis points to 1.5%; the US dollar against the yen was around 160-161, and the market paid attention to Ueda Kazuo’s subsequent interest rate hike guidance (the resolution results were not retrieved this time, only expectations).
+
+<details><summary>中文摘要</summary>
+
+[经济] 日本央行12月17-18日会议前，路透调查显示经济学家一致预期加息25个基点至1.5%；美元兑日元约在160-161附近，市场关注植田和男的后续加息指引（决议结果本次未检索到，仅为预期）。
 
 </details>
 
@@ -62,6 +76,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-17](archive/2026-12-17.md)
 - [2026-12-16](archive/2026-12-16.md)
 - [2026-12-15](archive/2026-12-15.md)
 - [2026-12-14](archive/2026-12-14.md)
@@ -91,7 +106,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-20](archive/2026-11-20.md)
 - [2026-11-19](archive/2026-11-19.md)
 - [2026-11-18](archive/2026-11-18.md)
-- [2026-11-17](archive/2026-11-17.md)
 
 Full list in [`archive/`](archive/).
 
