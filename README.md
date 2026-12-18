@@ -15,47 +15,33 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-17)
+## Latest (2026-12-18)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-17T23:01:21.000Z. 3 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-18T23:01:07.814Z. 2 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### [Nvidia halts China shipments of RTX Pro 5500 and RTX Pro 6000D](https://techpowerup.com/355841/nvidia-halts-rtx-pro-5500-and-rtx-pro-6000d-shipments-to-china)
+### [Seres launches AIROB robotics brand with consumer robot dog due December 17](https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/)
 
-`score 45` · Company moves · 🇬🇧 English · via TechPowerUp
+`score 40` · Company moves · 🇬🇧 English · via TechNode
 
-According to Reuters, NVIDIA has suspended the delivery of four compliant graphics cards, L20, RTX Pro 5000, RTX Pro 5500, and RTX Pro 6000D, to China due to U.S. export controls, and notified customers to cancel RTX Pro 5500 shipments in December. Reports indicate that orders from Byte, Alibaba, and Tencent total more than 3 million units, with a price tag exceeding US$35 billion (order figures from each source vary, and NVIDIA has not responded publicly).
+Cyrus launched its physical AI brand AIROB on December 14-15, covering industrial, service and consumer robots. Humanoid robots have been produced in its Chongqing factory. Brio, the first consumer-grade quadruped robot, is scheduled to be unveiled at the Volcano Engine FORCE conference on December 17. The specifications and price have not yet been announced.
 
 <details><summary>中文摘要</summary>
 
-据路透社报道，英伟达因美国出口管制暂停向中国交付L20、RTX Pro 5000、RTX Pro 5500、RTX Pro 6000D四款合规显卡，并通知客户取消12月的RTX Pro 5500出货；报道称字节、阿里、腾讯的订单合计逾300万张、标价超350亿美元（各来源订单数字不一，英伟达未公开回应）。
+赛力斯于12月14-15日发布实体AI品牌AIROB，覆盖工业、服务与消费机器人，人形机器人已在其重庆工厂参与生产；首款消费级产品四足机器人Brio定于12月17日在火山引擎FORCE大会亮相，规格与价格尚未公布。
 
 </details>
 
 ---
 
-### [Howard Lutnick faces bipartisan Senate questions over Nvidia chip exports to China](https://cryptobriefing.com/lutnick-senate-nvidia-chip-exports-china/)
+### [Claude users biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via Crypto Briefing
+`score 40` · Research & papers · 🇬🇧 English · via TechCrunch
 
-Secretary of Commerce Lutnick was originally scheduled to attend a hearing before the Senate Banking Committee on December 17. Members of both parties asked questions about NVIDIA's chip export license to China and Megaspeed's delay in being blacklisted. On December 14, members of both parties jointly sent a letter requesting the revocation or suspension of NVIDIA's license to China and Southeast Asia (the results of the hearing were not retrieved this time).
-
-<details><summary>中文摘要</summary>
-
-商务部长卢特尼克原定12月17日出席参议院银行委员会听证，两党议员就英伟达对华芯片出口许可及Megaspeed迟迟未列入黑名单提问；12月14日两党议员已联名致信要求撤销或暂停英伟达对华及东南亚的许可（听证结果本次未检索到）。
-
-</details>
-
----
-
-### [All 70 economists expect a BOJ hike this month, but dovish board picks could slow 2027](https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027)
-
-`score 25` · Company moves · 🇬🇧 English · via InvestingLive
-
-[Economy] Before the Bank of Japan’s meeting on December 17-18, a Reuters survey showed that economists unanimously expected to raise interest rates by 25 basis points to 1.5%; the US dollar against the yen was around 160-161, and the market paid attention to Ueda Kazuo’s subsequent interest rate hike guidance (the resolution results were not retrieved this time, only expectations).
+Anthropic announced a large-scale interview survey of more than 490,000 Claude users (covering 180 countries): 32% of people’s primary demand is safer AI development, 27% want easier access to AI, and about 44% actively mentioned concerns about over-reliance on AI; the results only reflect Anthropic’s own user group.
 
 <details><summary>中文摘要</summary>
 
-[经济] 日本央行12月17-18日会议前，路透调查显示经济学家一致预期加息25个基点至1.5%；美元兑日元约在160-161附近，市场关注植田和男的后续加息指引（决议结果本次未检索到，仅为预期）。
+Anthropic公布对49万余名Claude用户（覆盖180个国家）的大规模访谈式调查：32%的人首要诉求是更安全的AI开发，27%希望更易获得AI，约44%主动提到对AI过度依赖的担忧；结果仅反映Anthropic自身用户群体。
 
 </details>
 
@@ -76,6 +62,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-18](archive/2026-12-18.md)
 - [2026-12-17](archive/2026-12-17.md)
 - [2026-12-16](archive/2026-12-16.md)
 - [2026-12-15](archive/2026-12-15.md)
@@ -105,7 +92,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-21](archive/2026-11-21.md)
 - [2026-11-20](archive/2026-11-20.md)
 - [2026-11-19](archive/2026-11-19.md)
-- [2026-11-18](archive/2026-11-18.md)
 
 Full list in [`archive/`](archive/).
 
