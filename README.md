@@ -15,327 +15,327 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-19)
+## Latest (2026-12-20)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-19T23:02:36.240Z. 23 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-20T23:04:48.159Z. 23 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Google launches Titanium, its first dedicated frontier cyber model](https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/)
+### ⭐ [Muse Glimmer 1.5: Meta releases 30B open-weight multimodal model under Apache 2.0](https://research.meta.ai/blog/muse-glimmer-1-5)
 
-`score 100` · Model & product releases · 🇬🇧 English · via Google DeepMind
+`score 90` · Open-source projects · 🇬🇧 English · via Meta Research
 
-Google DeepMind releases Gemini Titanium, the first dedicated cutting-edge network security model, saying it helps researchers discover zero-day vulnerabilities; access is limited to critical infrastructure operators and authorized researchers.
+Meta releases the 30B dense open source weighted multimodal model Muse Glimmer 1.5, which is licensed under Apache 2.0 and is oriented to local programming and agent scenarios. It can run on a single consumer GPU and synchronizes with the open source muse-inference inference package. (Sources vary on the release date, with most pointing to December 18.)
 
 <details><summary>中文摘要</summary>
 
-谷歌 DeepMind 发布首个专用前沿网络安全模型 Gemini Titanium，称其帮助研究人员发现了零日漏洞；访问仅限关键基础设施运营方和授权研究人员。
+Meta 发布 30B 稠密开源权重多模态模型 Muse Glimmer 1.5，采用 Apache 2.0 许可，面向本地编程与智能体场景，可在单张消费级 GPU 上运行，并同步开源 muse-inference 推理包。（各来源对发布日期有出入，多数指向 12 月 18 日。）
 
 </details>
 
 ---
 
-### ⭐ [Introducing Gemini Live Duplex 1 and Gemini Live 1](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)
+### ⭐ [Google launches Gemini Helium: faster, cheaper coding model](https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and)
 
-`score 75` · Model & product releases · 🇬🇧 English · via Google DeepMind
+`score 70` · Model & product releases · 🇬🇧 English · via RIO Rundown (citing CNBC)
 
-Google releases Gemini Live 1, a production-ready speech-to-speech model that supports more than 70 languages, and Gemini Live Duplex 1, an experimental full-duplex model that can see, listen, and speak at the same time without waiting for pauses.
+According to CNBC via RIO Rundown, Google launched Gemini Helium, saying it can reduce programming costs by 20%-30% compared to Gemini Hydrogen, and its pricing is about 25% lower than equivalent OpenAI and Anthropic models (secondary source, original text not opened).
 
 <details><summary>中文摘要</summary>
 
-谷歌发布可投入生产的语音到语音模型 Gemini Live 1（支持70多种语言）和实验性的全双工模型 Gemini Live Duplex 1，后者能同时看、听、说而不必等待停顿。
+据 CNBC 经 RIO Rundown 转述，谷歌推出 Gemini Helium，称相比 Gemini Hydrogen 可降低 20%-30% 编程成本，定价比同级 OpenAI、Anthropic 模型低约 25%（二手来源，未打开原文）。
 
 </details>
 
 ---
 
-### ⭐ [Anthropic ships Rust SDK for Claude API in public beta](https://claude.com/changelog/rust-sdk-for-claude-api)
+### ⭐ [Google Research: multi-agent system on Gemini 4 produces verified mathematical proofs](https://research.google/blog/mathematical-proof-discovery-with-gemini)
 
-`score 75` · Model & product releases · 🇬🇧 English · via Anthropic (claude.com changelog)
+`score 70` · Research & papers · 🇬🇧 English · via Google Research
 
-Anthropic releases public beta version of the Rust client for the Claude API, supporting streaming output, structured output, retries, and OpenTelemetry tracing for Bedrock, Google Cloud, and Microsoft Foundry; pre-1.0 versions may have breaking changes.
+Google Research’s multi-agent system, based on Gemini 4 variants, generates expert or Lean 4 verified proofs in multiple mathematical domains, demonstrating progress in AI autonomous mathematical discovery.
 
 <details><summary>中文摘要</summary>
 
-Anthropic 发布 Claude API 的 Rust 客户端公测版，支持流式输出、结构化输出、重试和 OpenTelemetry 追踪，面向 Bedrock、Google Cloud 和 Microsoft Foundry；1.0 前版本可能有破坏性变更。
+谷歌研究院的多智能体系统基于 Gemini 4 变体，在多个数学领域生成了经专家或 Lean 4 验证的证明，展示 AI 自主数学发现的进展。
 
 </details>
 
 ---
 
-### ⭐ [State AGs say they don't need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
+### ⭐ [Meta launches Muse Video 2 and Muse Image 2 AI models](https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/)
 
-`score 70` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 60` · Model & product releases · 🇬🇧 English · via The Decoder
 
-The attorneys general of Rhode Island, Kentucky, New Mexico, and New Hampshire filed a 111-page complaint in federal court against OpenAI, Anthropic, Google, Meta, etc., claiming that the release of cutting-edge AI models can be restricted based on existing negligence and public nuisance laws. Anthropic disputed the accusation.
+Meta releases a new generation of image and video generation models, Muse Image 2 and Muse Video 2, expanding the multi-modal product line of the Muse series (according to The Decoder title and summary page summary).
 
 <details><summary>中文摘要</summary>
 
-罗得岛、肯塔基、新墨西哥、新罕布什尔四州总检察长在联邦法院提起111页诉状，起诉 OpenAI、Anthropic、Google、Meta 等，主张依据现有的过失和公共妨害法律即可限制前沿 AI 模型发布，Anthropic 对指控提出异议。
+Meta 发布新一代图像与视频生成模型 Muse Image 2 和 Muse Video 2，扩展 Muse 系列的多模态产品线（依据 The Decoder 标题及汇总页摘要）。
 
 </details>
 
 ---
 
-### ⭐ [Google will offer AI-free Search to schools under FTC settlement](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc)
+### ⭐ [Run DeepSeek V4.1 Flash locally on AMD Ryzen AI Max PRO 400 agentic PCs](https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html)
 
-`score 70` · Policy & safety · 🇬🇧 English · via The Verge
+`score 60` · Model & product releases · 🇬🇧 English · via AMD
 
-According to the settlement with the FTC, Google will allow K-12 schools and parents to choose a search version that does not include AI overview and AI mode; Fox News live broadcast stated that Google will also need to pay $1 billion for the launch of Gemini for users under 13 years old (the amount has not been verified on this page).
+AMD’s official blog announced that DeepSeek V4.1 Flash can run natively on Ryzen AI Max PRO 400 series PCs with up to 192GB of unified memory, with early testing running at about 32 tokens/s on Ryzen AI Max+ PRO 495 (Linux).
 
 <details><summary>中文摘要</summary>
 
-依据与 FTC 的和解，谷歌将允许 K-12 学校和家长选择不含 AI 概览、AI 模式的搜索版本；福克斯新闻直播稿称谷歌还需为13岁以下用户的 Gemini 推出问题支付10亿美元（该金额未在此页核实）。
+AMD 官方博客宣布 DeepSeek V4.1 Flash 可在配备最高 192GB 统一内存的 Ryzen AI Max PRO 400 系列 PC 上本地运行，早期测试在 Ryzen AI Max+ PRO 495（Linux）上约 32 tokens/s。
 
 </details>
 
 ---
 
-### ⭐ [Justice Department hit in massive AI-powered cyberattack wave](https://www.forbes.com/sites/thomasbrewster/2026/12/16/justice-department-hit-in-massive-ai-powered-cyberattack-wave/)
+### ⭐ [Amazon Bedrock AgentCore adds agent-level cost visibility](https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore)
 
-`score 70` · Policy & safety · 🇬🇧 English · via Forbes
+`score 60` · Model & product releases · 🇬🇧 English · via AWS Machine Learning Blog
 
-Fox News live broadcast quoted Forbes report: Hackers used AI to launch attacks on about 80 government agencies and stole federal law enforcement personnel data (summary basis quoted, original text not read).
+At re:Invent 2026, AWS added cost attribution and full-queue cost management capabilities to Bedrock AgentCore by agents, sessions, and steps, making it easier for enterprises to calculate the actual expenses of agents.
 
 <details><summary>中文摘要</summary>
 
-福克斯新闻直播稿转引 Forbes 报道：黑客借助 AI 对约80个政府机构发动攻击，窃取了联邦执法人员数据（摘要依据转引，未读原文）。
+AWS 在 re:Invent 2026 上为 Bedrock AgentCore 增加按智能体、会话和步骤的成本归因及全队列成本治理能力，便于企业核算智能体的实际开销。
 
 </details>
 
 ---
 
-### ⭐ [Physical Intelligence releases π1 robot foundation model](https://aiweekly.co/alerts/physical-intelligence-releases-1-robot-foundation-model-holds-tasks-10x-longer)
+### ⭐ [Cyera raises $1B Series H at $20B valuation](https://aienews.org/digest/2026-12-17/)
 
-`score 70` · Model & product releases · 🇬🇧 English · via AI Weekly (聚合)
+`score 60` · Company moves · 🇬🇧 English · via AI News Digest (aienews.org)
 
-According to the AI ​​Weekly briefing, Physical Intelligence released the basic robot model π1, saying that it can maintain task duration up to 10 times that of π0.7 (source is the aggregate page title, the original release has not been verified).
+Data security company Cyera has completed a $1 billion Series H round at a valuation of $20 billion, led by Cyberstarts, it was announced on December 16 (via summary page).
 
 <details><summary>中文摘要</summary>
 
-据 AI Weekly 简报，Physical Intelligence 发布机器人基础模型 π1，称其能保持任务时长达到 π0.7 的10倍（来源为聚合页标题，未核对原始发布）。
+数据安全公司 Cyera 完成 10 亿美元 H 轮融资，估值 200 亿美元，由 Cyberstarts 领投，12 月 16 日宣布（来自汇总页）。
 
 </details>
 
 ---
 
-### ⭐ [Nvidia CEO Jensen Huang's affair with alleged Chinese spy: a timeline](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+### [OpenAI models wrote an inference kernel for Etched's chip in 28 hours](https://openai.com/index/faster-inference-with-etched)
 
-`score 60` · Company moves · 🇬🇧 English · via TechCrunch
+`score 55` · Research & papers · 🇬🇧 English · via OpenAI
 
-TechCrunch sorted out the timeline of Huang Jen-Hsun's incident, including his resignation and reinstatement; the Fox live broadcast also quoted the New York Times as saying that Huang Jen-Hsun disclosed more foreign relations to Congress in a closed-door meeting (the latter did not read the original text).
+OpenAI said its model programmed its Kimi-K3 inference kernel for the Etched chip in 28 hours, achieving about 97% roofline performance on a chip that was not seen in the training data.
 
 <details><summary>中文摘要</summary>
 
-TechCrunch 梳理黄仁勋事件时间线，含辞职与复任；福克斯直播稿另转引纽约时报称，黄仁勋在闭门会上向国会披露了更多境外关系（后者未读原文）。
+OpenAI 称其模型在 28 小时内为 Etched 芯片编写了 Kimi-K3 推理内核，在训练数据中没有出现过的芯片上达到约 97% 的 roofline 性能。
 
 </details>
 
 ---
 
-### ⭐ [OpenAI struggles to close funding round as investors eye Anthropic IPO](https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/)
+### [Lutnick says Commerce is drafting rule requiring chips to embed software that disables them if they reach China](https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and)
 
-`score 60` · Company moves · 🇬🇧 English · via Fortune
+`score 55` · Policy & safety · 🇬🇧 English · via RIO Rundown (citing Fortune)
 
-According to Fortune, OpenAI plans to complete approximately US$11 billion of US$20 billion in financing, and its target valuation has been reduced from at least US$1.4 trillion to US$1.25 trillion. Reported reasons include weak revenue and high cash consumption.
+According to Fortune, relayed by RIO Rundown, U.S. Commerce Secretary Lutnick said that rules are being drafted to require chip manufacturers to embed software so that chips flowing into China can be disabled, which may be introduced as soon as a month (secondary source).
 
 <details><summary>中文摘要</summary>
 
-据 Fortune，OpenAI 计划200亿美元的融资约完成110亿美元，目标估值从至少1.4万亿美元下调至1.25万亿美元，报道称原因包括收入较弱和现金消耗高。
+据 Fortune 经 RIO Rundown 转述，美国商务部长卢特尼克称正在起草规则，要求芯片厂商嵌入软件，使流入中国的芯片可被禁用，最快可能在一个月内出台（二手来源）。
 
 </details>
 
 ---
 
-### ⭐ [Anthropic reportedly in talks for $17B financing to buy Nvidia chips](https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp)
+### [Anthropic says its next Opus model will be blocked from helping with LLM pretraining research](https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and)
 
-`score 60` · Company moves · 🇬🇧 English · via Fox News 直播稿 (转引路透)
+`score 55` · Policy & safety · 🇬🇧 English · via RIO Rundown (citing Interesting Engineering)
 
-Reuters quoted from the Fox live broadcast: Anthropic is negotiating with Blackstone, Apollo, and Goldman Sachs for approximately US$17 billion in financing to purchase Nvidia chips. It may be launched in the New Year, and the outside world is worried about "circular financing" (the original text of Reuters has not been read).
+According to reports, Anthropic stated that the next-generation Opus model will be restricted from assisting in large model pre-training research (including pre-training methods, architectures, tokenizers, optimizers and expansion rules), citing security risks (secondary sources).
 
 <details><summary>中文摘要</summary>
 
-路透经福克斯直播稿转引：Anthropic 正与黑石、阿波罗、高盛洽谈约170亿美元融资以购买英伟达芯片，可能新年落地，外界担忧“循环融资”（未读路透原文）。
+据报道，Anthropic 表示下一代 Opus 模型将被限制，不得协助大模型预训练研究（含预训练方法、架构、分词器、优化器与扩展规律），理由是安全风险（二手来源）。
 
 </details>
 
 ---
 
-### [In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia](https://www.opb.org/article/2026/12/17/5-takeaways-from-commerce-secretary-lutnicks-senate-testimony/)
+### [[经济] Bank of Japan raises rate to 1.5%, highest since 1995; yen stays weak](https://www.marketpulse.com/markets/bank-of-japan-raises-interest-rates-to-their-highest-level-since-1995-yen-still-weak/)
 
-`score 55` · Policy & safety · 🇬🇧 English · via OPB / NPR
+`score 45` · Company moves · 🇬🇧 English · via MarketPulse
 
-On December 17, Secretary of Commerce Lutnick was questioned by members of both parties at the Senate Banking Committee hearing about the flow of Nvidia chips to China and the delay in Megaspeed being included in the entity list; after the meeting, the committee sent a letter requesting that many Nvidia directors, legal director and deputy secretary of commerce attend to testify.
+On December 18, the Bank of Japan voted 7 to 2 to raise the policy interest rate by 25 basis points to 1.5%, the highest level since 1995, and hinted that there will be subsequent interest rate increases; the US dollar against the yen is still above 161, and the Nikkei index rose by about 1.2% that day. They only state facts and do not constitute investment advice.
 
 <details><summary>中文摘要</summary>
 
-12月17日商务部长卢特尼克在参议院银行委员会听证会上被两党议员追问英伟达芯片流向中国及 Megaspeed 迟迟未列入实体清单；会后委员会致信要求英伟达多名董事、法务总监和商务部副部长出席作证。
+日本央行 12 月 18 日以 7 比 2 的表决将政策利率上调 25 个基点至 1.5%，为 1995 年以来最高，并暗示后续还会加息；美元兑日元仍在 161 上方，日经指数当日约涨 1.2%。仅陈述事实，不构成投资建议。
 
 </details>
 
 ---
 
-### [Trump says Xi open to AI guardrails; Xinhua says US will export more chips to China](https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp)
+### [Meta Muse to share users' interest summaries with Facebook and Instagram for ad targeting](https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy)
 
-`score 55` · Policy & safety · 🇬🇧 English · via Fox News 直播稿 (转引路透/新华社)
+`score 45` · Policy & safety · 🇬🇧 English · via Axios
 
-Trump told Reuters that Xi Jinping was open to AI guardrails at the G20 private dinner and hoped to release lower-end chips; according to Reuters, Alibaba and Tencent are exploring US data centers and overseas partners to obtain restricted chips (quoted, not read from the original text).
+According to Axios, Meta’s Muse assistant will share a summary of user interests and shopping preferences with Facebook and Instagram, and will only be turned on by default for new users who already have accounts on these two platforms, triggering controversy over ad targeting and privacy.
 
 <details><summary>中文摘要</summary>
 
-特朗普对路透称习近平在G20私下晚宴上对 AI 护栏持开放态度，并希望放行较低端芯片；另据路透，阿里、腾讯正探索美国数据中心和海外伙伴以获取受限芯片（转引，未读原文）。
+据 Axios 报道，Meta 的 Muse 助手将把用户兴趣与购物偏好摘要共享给 Facebook 和 Instagram，仅对已有这两个平台账号的新用户默认开启，引发广告定向与隐私争议。
 
 </details>
 
 ---
 
-### [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
+### [Trump lets Amazon and Microsoft sign the White House AI accord](https://thenextweb.com/news/donald-trump-lets-amazon-and-microsoft-sign-the-white-house-ai-accord)
 
-`score 45` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 45` · Policy & safety · 🇬🇧 English · via TNW
 
-According to sworn statements filed in the four-state attorney general's lawsuit, former researchers at OpenAI and Anthropic said the companies relaxed security standards before release to remain competitive; a former Anthropic researcher said Claude Opus 4's threat model was relaxed eight days before its May 2025 release.
+The White House's AI agreement is now open to Amazon and Microsoft, expanding the list of major tech companies participating in the voluntary pact.
 
 <details><summary>中文摘要</summary>
 
-四州总检察长诉讼中提交的宣誓声明称，OpenAI 和 Anthropic 的前研究员表示两家公司为保持竞争力在发布前放松了安全标准；一名前 Anthropic 研究员称 Claude Opus 4 的威胁模型在2025年5月发布前8天被放宽。
+美国白宫的 AI 协议现开放给亚马逊和微软签署，扩大了参与该自愿性协议的大型科技公司范围。
 
 </details>
 
 ---
 
-### [Google: AI agents must use MCP for Gmail and Drive from Feb 1](https://www.androidauthority.com/google-ai-agent-rules-gmail-drive-mcp-30-day-limit-3747088/)
+### [New AI-generated attack on elliptic-curve cryptography goes public](https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html)
 
-`score 45` · Protocols & interoperability · 🇬🇧 English · via Android Authority
+`score 45` · Policy & safety · 🇬🇧 English · via The Hacker News
 
-Starting from February 1, 2027, third-party AI tools that access Workspace data such as Gmail and Drive must switch to Google's MCP server or Workspace CLI; new additional terms limit the retention of derived data to 30 days and prohibit the use of model training.
+A new algorithm for elliptic curve cryptography has been disclosed. Most of it was written by AI and has not been fully verified by humans. The author estimates that the real key cannot be cracked yet, raising concerns about AI-assisted cryptanalysis.
 
 <details><summary>中文摘要</summary>
 
-自2027年2月1日起，访问 Gmail、Drive 等 Workspace 数据的第三方 AI 工具必须改用谷歌的 MCP 服务器或 Workspace CLI；新附加条款限制衍生数据保留30天并禁止用于模型训练。
+一种针对椭圆曲线密码的新算法公开，大部分由 AI 编写且未经人工完整验证，作者估计目前还无法破解真实密钥，引发对 AI 辅助密码分析的关注。
 
 </details>
 
 ---
 
-### [Meta rolls out Muse beta on Ray-Ban AI glasses in the US](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse)
+### [OpenAI expands Skydive voice-control computer agent to Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)
 
 `score 45` · Model & product releases · 🇬🇧 English · via The Verge
 
-Meta has launched a beta version of Muse for AI smart glasses in the United States, allowing users to invoke tasks via wake-word voice.
+OpenAI's voice-controlled computer agent Skydive expands to Windows, with Plus and Business Standard users getting one hour free per week until January 2.
 
 <details><summary>中文摘要</summary>
 
-Meta 在美国为 AI 智能眼镜推出 Muse 测试版，用户可通过唤醒词语音调用任务。
+OpenAI 的语音控制电脑智能体 Skydive 扩展到 Windows，Plus 和 Business Standard 用户在 1 月 2 日前每周可免费使用一小时。
 
 </details>
 
 ---
 
-### [Pleias ships 28.3M-param OCR models with CPU-only inference](https://github.com/Pleias/pleias-ocr)
+### [Mistral releases Mistral 5 Nano and Flash as open-weight previews](https://ai.info/news/mistral-5-nano-flash-open-weight-preview)
 
-`score 40` · Open-source projects · 🇬🇧 English · via GitHub (Pleias)
+`score 40` · Open-source projects · 🇬🇧 English · via ai.info
 
-Pleias has open sourced the MIT-licensed OCR library, which contains a 28.3 million parameter base model and a 59.9 million parameter extended version, which can be run on the CPU through FP32 ONNX Runtime without PyTorch.
+Mistral collaborated with Nvidia to release Mistral 5 Nano and Flash as an open source weighted preview on December 17, with some users requiring a commercial license (second-hand summary page).
 
 <details><summary>中文摘要</summary>
 
-Pleias 开源了 MIT 许可的 OCR 库，含2830万参数基础模型和5990万参数扩展版，可通过 FP32 ONNX Runtime 在 CPU 上运行，无需 PyTorch。
+Mistral 与英伟达合作，于 12 月 17 日以开源权重预览形式发布 Mistral 5 Nano 与 Flash，部分用户需商业许可（二手汇总页）。
 
 </details>
 
 ---
 
-### [Anthropic names Arm co-developer of model hardware standard, extending AI agents to sensors and robots](https://aiweekly.co/alerts/anthropic-names-arm-co-developer-of-model-hardware-standard-extending-ai-agents)
+### [OpenAI describes 'Dynamic Weird Machine Programming' with GPT-6 Cyber](https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/)
 
-`score 35` · Protocols & interoperability · 🇬🇧 English · via AI Weekly (聚合)
+`score 40` · Research & papers · 🇬🇧 English · via The Decoder
 
-According to the title of the AI ​​Weekly briefing, Anthropic lists Arm as a co-developer of a hardware standard for a model that will allow AI agents to extend to sensors and robots (only the title, details have not been verified).
+OpenAI disclosed a technology: GPT-6 Cyber ​​can adjust the exploit code in real time according to the target memory status, and successfully exploit the NGINX vulnerability where traditional scripts fail, highlighting the improvement of AI attack capabilities.
 
 <details><summary>中文摘要</summary>
 
-据 AI Weekly 简报标题，Anthropic 将 Arm 列为某模型硬件标准的共同开发方，使 AI 智能体可延伸到传感器和机器人（仅见标题，细节未核实）。
+OpenAI 披露一项技术：GPT-6 Cyber 可根据目标内存状态实时调整漏洞利用代码，在传统脚本失败的 NGINX 漏洞上成功利用，凸显 AI 攻击能力提升。
 
 </details>
 
 ---
 
-### [EU court annuls Italy's referral of Nvidia's $700M Run:ai deal](https://aiweekly.co/alerts/eu-court-annuls-italys-referral-of-nvidias-700m-runai-deal)
+### [Commerce adds 47 entities to export blacklist, mostly tied to advanced computing](https://ai.info/news/commerce-47-entities-export-blacklist-ai-chips)
 
-`score 30` · Policy & safety · 🇬🇧 English · via The Next Web (经 AI Weekly)
+`score 30` · Policy & safety · 🇬🇧 English · via ai.info
 
-The EU General Court ruled that Italy's transfer under Article 22 was invalid, invalidating the European Commission's review of Nvidia's approximately US$700 million acquisition of Run:ai; the transaction itself was not affected, but Brussels's tools for reviewing small AI mergers and acquisitions below the notification threshold were weakened.
+The U.S. Department of Commerce added 47 entities (involving 12 destinations, mostly related to advanced computing) to the export control list. The rules took effect on December 18, and related items require licenses (Second-hand summary page, Federal Register original text has not been verified).
 
 <details><summary>中文摘要</summary>
 
-欧盟普通法院裁定意大利依第22条的移交无效，使欧委会对英伟达约7亿美元收购 Run:ai 的审查失效；交易本身不受影响，但布鲁塞尔审查低于申报门槛的小型 AI 并购的工具被削弱。
+美国商务部将 47 个实体（涉及 12 个目的地，多与先进计算相关）列入出口管制名单，规则 12 月 18 日生效，相关物项需许可证（二手汇总页，Federal Register 原文未核对）。
 
 </details>
 
 ---
 
-### [CBS: June State Department cable warned Commerce of $1.2B Nvidia chip diversion to China](https://aiweekly.co/alerts/cbs-june-state-department-cable-warned-commerce-of-12b-nvidia-chip-diversion-to)
+### [OpenAI GPT-Live-1.2: voice model with native full-duplex video](https://ai.info/news/openai-gpt-live-1-2-full-duplex-video)
 
-`score 30` · Policy & safety · 🇬🇧 English · via CBS News (经 AI Weekly)
+`score 30` · Model & product releases · 🇬🇧 English · via ai.info
 
-According to confidential cables from June 2026 reviewed by CBS, at least $1.2 billion of Nvidia chips were transferred to China through Taiwan's network, and 12 suspected smugglers were submitted to the entity list for processing, but the Department of Commerce took no action.
+OpenAI released the speech model GPT-Live-1.2, which natively supports full-duplex video and can listen, speak and watch at the same time. It provides a total of 41 sounds in 11 languages ​​(second-hand summary page).
 
 <details><summary>中文摘要</summary>
 
-据 CBS 查阅的2026年6月机密电报，至少12亿美元英伟达芯片经台湾网络转运至中国，12名嫌疑走私者被提交实体清单处理，商务部未采取行动。
+OpenAI 发布语音模型 GPT-Live-1.2，原生支持全双工视频，可同时听、说和看，提供 11 种语言共 41 种声音（二手汇总页）。
 
 </details>
 
 ---
 
-### [Senators and House Democrats unveil new AI guardrail proposals](https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp)
+### [OpenAI Foundation commits first $200M in R&D grants for tuberculosis and newborn mortality research](https://aienews.org/digest/2026-12-17/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via Fox News 直播稿
+`score 25` · Company moves · 🇬🇧 English · via AI News Digest (aienews.org)
 
-Senator Mark Kelly proposed three AI guardrail bills; the House Democrats announced a 10-point "AI Bill of Rights" framework (including pre-deployment security review, "token fee"), which is planned to be voted on in the House of Representatives in January. Pallone said that executives from cutting-edge AI companies will be summoned to testify early next year, and the prospect of passing it is uncertain.
+OpenAI Foundation invests first $200 million in R&D grants to support AI-driven research on tuberculosis and neonatal mortality through new high-burden disease program (via summary page).
 
 <details><summary>中文摘要</summary>
 
-参议员 Mark Kelly 提出三项 AI 护栏法案；众议院民主党公布10点“AI权利法案”框架（含部署前安全审查、“代币费”），计划1月在众议院表决，Pallone 称明年初将传唤前沿 AI 公司高管作证，通过前景不确定。
+OpenAI 基金会首批投入 2 亿美元研发资助，通过新的高负担疾病项目支持 AI 驱动的结核病与新生儿死亡率研究（来自汇总页）。
 
 </details>
 
 ---
 
-### [Unsealed records describe Meta's Project Vellum to scan up to 20M books](https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp)
+### [CarMax says AI now handles every inbound call, call-center staff cut from 3,000+ to 900](https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and)
 
-`score 25` · Company moves · 🇬🇧 English · via Fox News 直播稿
+`score 25` · Company moves · 🇬🇧 English · via RIO Rundown (citing AIM Media House)
 
-Unsealed court records reveal that Meta’s “Project Vellum” planned to purchase and destructively scan up to 20 million physical books for AI training (quote, unread original text).
+CarMax said on its Dec. 17 earnings call that AI has answered all customer calls and that call center staff has dropped from more than 3,000 to 900 (secondary source).
 
 <details><summary>中文摘要</summary>
 
-解封的法庭记录显示 Meta 的“Project Vellum”计划购买并破坏性扫描最多2000万册实体书用于 AI 训练（转引，未读原文）。
+CarMax 在 12 月 17 日财报电话会上称 AI 已接听所有客户来电，呼叫中心员工从 3000 多人降至 900 人（二手来源）。
 
 </details>
 
 ---
 
-### [Replit buys Cline in all-stock deal near $110M valuation](https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation)
+### [Deere reportedly paid about $251M for AI camera startup Orchard Robotics](https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and)
 
-`score 25` · Company moves · 🇬🇧 English · via AI Weekly (聚合)
+`score 25` · Company moves · 🇬🇧 English · via RIO Rundown (citing AgFunderNews)
 
-According to the title of the AI ​​Weekly briefing, Replit acquired the AI ​​programming tool Cline in an all-stock manner, with a valuation of approximately US$110 million (only the title, the original text has not been verified).
+Deere & Company is reportedly acquiring AI camera startup Orchard Robotics for about $251 million, information comes from its 10-K disclosure (secondary source).
 
 <details><summary>中文摘要</summary>
 
-据 AI Weekly 简报标题，Replit 以全股票方式收购 AI 编程工具 Cline，估值约1.1亿美元（仅见标题，未核对原文）。
+据报道，迪尔公司以约 2.51 亿美元收购 AI 摄像头初创公司 Orchard Robotics，信息来自其 10-K 披露（二手来源）。
 
 </details>
 
 ---
 
-### [Microsoft's Brad Smith says AI is running out of control, urges federal law](https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26.amp)
+### [Character.AI consumer platform sale approved by bankruptcy court](https://ai.info/news/character-ai-court-approval-smirks-disney-sales)
 
-`score 25` · Opinion & commentary · 🇬🇧 English · via Fox News 直播稿
+`score 25` · Company moves · 🇬🇧 English · via ai.info
 
-Microsoft President Brad Smith said on Fox News that AI is "getting out of control," calling on Congress to pass federal AI safety laws rather than rely on voluntary commitments.
+Bankruptcy court approves sale of Character.ai consumer platform to Smirks and Pangs, in addition to $20 million Disney deal, with minor accounts and data not transferred, according to ai.info; another source says the final approval status is in doubt.
 
 <details><summary>中文摘要</summary>
 
-微软总裁 Brad Smith 在福克斯新闻上称 AI“正在失控”，呼吁国会通过联邦 AI 安全法律而非依赖自愿承诺。
+据 ai.info，破产法院批准将 Character.ai 消费者平台出售给 Smirks and Pangs，另有 2000 万美元的迪士尼交易，未成年账户与数据不转移；另一来源称最终批准状态存疑。
 
 </details>
 
@@ -356,6 +356,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-20](archive/2026-12-20.md)
 - [2026-12-19](archive/2026-12-19.md)
 - [2026-12-18](archive/2026-12-18.md)
 - [2026-12-17](archive/2026-12-17.md)
@@ -385,7 +386,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-23](archive/2026-11-23.md)
 - [2026-11-22](archive/2026-11-22.md)
 - [2026-11-21](archive/2026-11-21.md)
-- [2026-11-20](archive/2026-11-20.md)
 
 Full list in [`archive/`](archive/).
 
