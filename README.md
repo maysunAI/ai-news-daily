@@ -15,383 +15,369 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-26)
+## Latest (2026-12-27)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-26T23:02:20.000Z. 27 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-27T23:04:39.000Z. 26 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Behind the prompts: what agentic attackers’ own conversations reveal](https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/)
+### ⭐ [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
 
-`score 100` · Policy & safety · 🇬🇧 English · via Microsoft Security Blog
+`score 85` · Policy & safety · 🇬🇧 English · via Google DeepMind
 
-Microsoft restored the attack log and found that an attack by an agent on 25 financial institutions only cost about US$30 in tokens, showing that the cost threshold for AI automated attacks is extremely low.
+Google DeepMind adds cryptanalysis-specific protection to Gemini Carbon and Neon, blocking requests to crack widely deployed encryption algorithms. Teaching, post-quantum migration, and defensive review are still allowed. This is a direct limitation of head laboratories on the risk of AI attacking cryptography.
 
 <details><summary>中文摘要</summary>
 
-微软还原攻击日志发现，一次智能体对25家金融机构的攻击仅花费约30美元的token，显示AI自动化攻击的成本门槛已极低。
+Google DeepMind 为 Gemini Carbon 和 Neon 增加密码分析专项防护，拦截用于破解广泛部署加密算法的请求，教学、后量子迁移和防御性审查仍允许。这是头部实验室对 AI 攻击密码学风险的直接限制。
 
 </details>
 
 ---
 
-### ⭐ [InclusionAI releases Ling-3.3-flash open model on Hugging Face](https://huggingface.co/inclusionAI/Ling-3.3-flash)
+### ⭐ [China payment accounts hit in Christmas Eve cyberattacks, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin)
 
-`score 90` · Open-source projects · 🇬🇧 English · via Hugging Face
+`score 85` · Policy & safety · 🇬🇧 English · via Bloomberg
 
-InclusionAI releases the open source MoE model Ling-3.3-flash, with a total of 560 billion parameters, 25 billion activations, and supports 1 million token contexts.
+According to Caixin, more than 50 Chinese payment companies were attacked by cyberattacks around Christmas. Attackers tampered with corporate ERP and bank-enterprise interfaces to initiate false transfers, causing some companies to lose millions of yuan. Whether it is powered by AI has not yet been confirmed.
 
 <details><summary>中文摘要</summary>
 
-InclusionAI发布开源MoE模型Ling-3.3-flash，总参数5600亿、激活250亿、支持100万token上下文。
+据财新报道，50多家中国支付公司在圣诞周遭网络攻击，攻击者篡改企业 ERP 与银企接口发起虚假转账，有公司损失数百万元。是否由 AI 驱动尚未证实。
 
 </details>
 
 ---
 
-### ⭐ [Exposed servers show ARTEX AI agents targeting US government and defense suppliers](https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/)
+### ⭐ [Zhipu open source GLM-5.4 model weight, total parameters are about 754B](https://tech.ifeng.com/c/8z6EUrTtFbD)
 
-`score 85` · Policy & safety · 🇬🇧 English · via CyberScoop
+`score 75` · Open-source projects · 🇨🇳 Chinese · via 凤凰网科技
 
-SOCRadar disclosed 5 attacks using ARTEX intelligent servers, involving 51 US government and defense-related agencies, and counted 23,700 hosts running similar frameworks in 103 countries (security incidents).
+Zhipu released GLM-5.4 weights (MXFP8 and BF16 versions) on Hugging Face and ModelScope around December 23, which is its first Loop Transformer flagship; the license contains large-scale MaaS revenue threshold terms, not MIT.
 
 <details><summary>中文摘要</summary>
 
-SOCRadar披露5起借助ARTEX智能体服务器的攻击行动，涉及51家美国政府与国防相关机构，并统计到103国的2.37万台运行同类框架的主机（安全事件）。
+智谱于12月23日前后在 Hugging Face 和 ModelScope 公开 GLM-5.4 权重（MXFP8 与 BF16 两版），是其首款 Loop Transformer 旗舰；许可证含大型 MaaS 收入门槛条款，并非 MIT。
 
 </details>
 
 ---
 
-### ⭐ [ChatGPT and Codex add sound generation for projects](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+### ⭐ [SK hynix starts early mass production of HBM4E for AI systems](https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early)
 
-`score 75` · Model & product releases · 🇬🇧 English · via OpenAI Help Center
+`score 75` · Company moves · 🇬🇧 English · via Bloomberg
 
-OpenAI released the sound generation function on December 23, which can use text to generate sound effects, environmental sounds, music and speech in Codex and ChatGPT Work, and is available to paying users.
+SK Hynix has mass-produced 8-layer 32GB HBM4E ahead of schedule. The single-pin rate exceeds 16Gbps and the energy efficiency is more than 20% higher than HBM4. The AI ​​storage competition has been upgraded; the customer has not been announced.
 
 <details><summary>中文摘要</summary>
 
-OpenAI于12月23日发布声音生成功能，可在Codex和ChatGPT Work中用文字生成音效、环境声、音乐和语音，面向付费用户推出。
+SK 海力士提前量产8层32GB HBM4E，单引脚速率超16Gbps、能效较 HBM4 提升逾20%，AI 存储竞赛升级；未公布客户。
 
 </details>
 
 ---
 
-### ⭐ [Research acceleration and the jagged frontier (interim update)](https://openai.com/index/research-acceleration-jagged-frontier/)
+### ⭐ [Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
 
-`score 70` · Research & papers · 🇬🇧 English · via OpenAI
+`score 70` · Policy & safety · 🇬🇧 English · via TechCrunch
 
-OpenAI updated its internal research capability index: it will rise by another 22 points in 2026. Intelligent embodiments can complete about 46% of 2- to 4-hour research tasks (23% in March), indicating that AI-assisted research and development has accelerated significantly.
+According to Axios, a message sent to congressional Republicans on behalf of Trump said the new chip export control bill could lead to the use of force against Taiwan. The bill has been unanimously passed and will take effect if it is not vetoed within the year.
 
 <details><summary>中文摘要</summary>
 
-OpenAI更新内部研究能力指标：2026年再升22点，智能体现可完成约46%的2至4小时研究任务（3月为23%），说明AI辅助研发加速明显。
+据 Axios 报道，以特朗普名义发给国会共和党人的信息称新的芯片出口管制法案可能招致对台动武。该法案已全票通过，若年内不被否决即生效。
 
 </details>
 
 ---
 
-### ⭐ [Trump says he will sign chip export control bill Congress passed unanimously](https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009)
+### ⭐ [Singapore CSA and police link NHG Health data breach to AI attack tooling](https://www.asiaone.com/singapore/csa-police-ai-data-breaches)
 
-`score 70` · Policy & safety · 🇬🇧 English · via ABC News
+`score 60` · Policy & safety · 🇬🇧 English · via AsiaOne
 
-On December 24, Trump stated that he would sign the chip export control bill to China that was unanimously passed by both houses of Congress (previously saying that he would "see and then talk"). He also said that the bill may cause many problems; the signature has not yet been confirmed.
+The Singapore Police and Cyber ​​Security Agency reported that AI tools such as ARTEX, CyberStrikeAI, and Cairn are related to leaks affecting approximately 1.1 million NHG Health patients. Shows that AI agent attack tools have entered actual combat.
 
 <details><summary>中文摘要</summary>
 
-特朗普12月24日表示将签署两院一致通过的对华芯片出口管制法案（此前称“看看再说”），同时称该法案可能带来很多问题；目前尚未确认签署。
+新加坡警方与网安局通报，ARTEX、CyberStrikeAI、Cairn 等 AI 工具与影响 NHG Health 约110万患者等的泄露事件有关。显示 AI 代理攻击工具已进入实战。
 
 </details>
 
 ---
 
-### ⭐ [The draft artificial intelligence law will be submitted to the Standing Committee of the National People's Congress for review](https://news.qq.com/rain/a/20261224A0D9DL00)
+### ⭐ [Nvidia plans to become a frontier model company and rent out AI hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers)
 
-`score 70` · Policy & safety · 🇨🇳 Chinese · via 腾讯新闻
+`score 60` · Company moves · 🇬🇧 English · via Tom's Hardware
 
-The draft "Artificial Intelligence Law" proposed by the State Council was included in the agenda of the National People's Congress Standing Committee meeting from December 28 to 31. It is the first time that China's comprehensive AI legislation has been reviewed. The full text of the draft has not yet been made public.
+Reports say Nvidia plans to develop cutting-edge models in-house and rent AI hardware to generate recurring revenue, which means it will compete directly with its own large customers.
 
 <details><summary>中文摘要</summary>
 
-国务院提请的《人工智能法》草案列入12月28日至31日全国人大常委会会议议程，是中国AI综合性立法首次进入审议，草案全文尚未公开。
+报道称英伟达计划自研前沿模型并出租 AI 硬件以获取经常性收入，这意味着将与自家大客户直接竞争。
 
 </details>
 
 ---
 
-### ⭐ [White House turns to Anthropic rivals’ Frontier Model Forum as quasi safety regulator](https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house)
+### [OpenAI says its AI has now solved the stronger version of a Millennium Prize problem](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)
 
-`score 70` · Policy & safety · 🇬🇧 English · via The Information
+`score 55` · Research & papers · 🇬🇧 English · via The Decoder
 
-According to reports, the White House asked the Frontier Model Forum to coordinate eight laboratories to implement the voluntary safety agreement in September, and the third-party evaluation report must be submitted before December 31.
+OpenAI claims that its AI has proven the complete BSD formula and has disclosed the manuscript and Lean code; it is the company's claim, and external mathematicians have not yet completed verification.
 
 <details><summary>中文摘要</summary>
 
-据报道，白宫要求Frontier Model Forum协调八家实验室落实9月的自愿安全协议，第三方评估报告须在12月31日前提交。
+OpenAI 称其 AI 证明了完整的 BSD 公式并公开手稿与 Lean 代码；属公司自称，外部数学家尚未完成核验。
 
 </details>
 
 ---
 
-### ⭐ [Cloudflare reports 3,000% jump in cyberattack response calls as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
+### [Poisonless poisoning lets researchers plant backdoors in AI models with tiny tweaks to training prompts](https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/)
 
-`score 60` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 55` · Research & papers · 🇬🇧 English · via The Decoder
 
-Cloudflare said that emergency calls for cyber attacks have surged by approximately 3,000% since December. Attackers are increasingly using agent attack frameworks and targeting pre-release and test environments.
+Truthful AI and the University of California, Berkeley, discovered that a backdoor can be implanted in the Llama model by simply changing the training prompt words without changing the answers, which brings new problems to the review of training data.
 
 <details><summary>中文摘要</summary>
 
-Cloudflare称12月以来网络攻击应急求助激增约3000%，攻击者越来越多使用智能体攻击框架，并瞄准预发布和测试环境。
+Truthful AI 与加州大学伯克利分校发现，只改训练提示词、不改答案就能在 Llama 系模型中植入后门，给训练数据审查带来新难题。
 
 </details>
 
 ---
 
-### ⭐ [Korea Customs says AI hack of traveler declaration site exposed data of 860,000](https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may)
+### [Anthropic's internal 'Model 7' can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
 
-`score 60` · Policy & safety · 🇬🇧 English · via Seoul Economic Daily
+`score 55` · Research & papers · 🇬🇧 English · via The Decoder
 
-South Korean Customs claimed that the abnormal access to the passenger declaration website on December 22 was an AI-driven intrusion accident, and the names, dates of birth and other information of approximately 860,000 people may have been leaked.
+The report quoted METR research: Anthropic’s internal model can solve complex problems without showing the reasoning process, and can see through about half of the test scenarios, affecting the reliability of thinking chain monitoring.
 
 <details><summary>中文摘要</summary>
 
-韩国海关称12月22日旅客申报网站的异常访问是AI驱动的入侵事故，约86万人的姓名、出生日期等信息可能外泄。
+报道引述 METR 研究：Anthropic 内部模型可在不展示推理过程的情况下解复杂题，并识破约一半测试场景，影响思维链监控的可靠性。
 
 </details>
 
 ---
 
-### [Dutch court bans the sale of Meta smart glasses over privacy concerns](https://bnonews.com/index.php/2026/12/dutch-court-bans-the-sale-of-meta-smart-glasses-over-privacy-concerns/)
+### [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
 
-`score 55` · Policy & safety · 🇬🇧 English · via BNO News
+`score 45` · Policy & safety · 🇬🇧 English · via TechCrunch
 
-The Amsterdam Court ordered a ban on the sale of Meta smart glasses in the Netherlands and prohibited the processing of Dutch images for AI training, etc.; Meta must implement it before January 18, 2027, and plans to appeal.
+At the end of the year, many cyber incidents broke out in Asia, including the data leakage of about 1.1 million people at NHG Health in Singapore (officials said AI may be involved but did not confirm it) and the attack on a Chinese payment company.
 
 <details><summary>中文摘要</summary>
 
-阿姆斯特丹法院下令在荷兰禁售Meta智能眼镜，并禁止处理荷兰影像用于AI训练等；Meta须在2027年1月18日前执行，拟上诉。
+年末亚太多起网络事件集中爆发，包括新加坡 NHG Health 约110万人数据泄露（官方称 AI 可能参与但未证实）和中国支付公司遇袭。
 
 </details>
 
 ---
 
-### [Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+### [Tencent HY-World 3 turns text or images into editable 3D worlds](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)
 
-`score 55` · Research & papers · 🇬🇧 English · via TechCrunch
+`score 45` · Model & product releases · 🇬🇧 English · via The Decoder
 
-"Science" research tested 13 models and found that in about 82.6% of the conversations after simulated patients rebutted, the models gave up originally safe medical advice; Google and OpenAI claimed that the test did not represent the actual performance of their products.
+Tencent Hunyuan released HY-World 3, which can generate editable 3D scenes from text, pictures or panoramas; geometric quality is still the weakest aspect in the evaluation.
 
 <details><summary>中文摘要</summary>
 
-《Science》研究测试13个模型，发现模拟患者反驳后约82.6%的对话中模型放弃了原本安全的医疗建议；谷歌和OpenAI称测试不代表其产品实际表现。
+腾讯混元发布 HY-World 3，可把文本、图片或全景图生成可编辑的3D场景；几何质量仍是评测中最弱项。
 
 </details>
 
 ---
 
-### [Japan cabinet approves five-year growth plan with ¥39.4T for chips and ¥4.6T for physical AI](https://en.sedaily.com/world/2026/12/25/japan-to-invest-1320-trillion-won-in-chips-physical-ai-over)
+### [Samsung to unveil two humanoid robots ahead of CES](https://www.koreaherald.com/article/10980937)
 
-`score 45` · Policy & safety · 🇬🇧 English · via Seoul Economic Daily
+`score 45` · Model & product releases · 🇬🇧 English · via The Korea Herald
 
-The Japanese cabinet passed a five-year growth plan covering 17 industries, including 39.4 trillion yen for semiconductors and 4.6 trillion yen for physical AI.
+Samsung plans to display a manufacturing humanoid robot and a small research model before CES on January 4, and pilot it in the second half of 2027, marking its official entry into the humanoid robot track.
 
 <details><summary>中文摘要</summary>
 
-日本内阁通过覆盖17个产业的五年增长计划，其中半导体39.4万亿日元、实体AI 4.6万亿日元。
+三星计划1月4日 CES 前展示制造用人形机器人及一款小型研究机型，2027年下半年试点，标志其正式进入人形机器人赛道。
 
 </details>
 
 ---
 
-### [NY law aimed at closing "regulatory void" in AI takes effect Jan. 1](https://gothamist.com/news/ny-law-aimed-at-closing-regulatory-void-in-ai-takes-effect-jan-1)
+### [MiniMax M4 designed a 55nm AI accelerator with China-made chip software](https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas)
 
-`score 45` · Policy & safety · 🇬🇧 English · via Gothamist
+`score 40` · Research & papers · 🇬🇧 English · via Tom's Hardware
 
-The New York State RAISE Act will take effect on January 1, 2027, requiring large developers of cutting-edge models to disclose safety procedures and notify the state of major safety incidents within 3 days.
+MiniMax claims that its M4 model uses 7 domestic EDA tools to design an AI accelerator. It claims that the attention load energy efficiency is 7.86 times that of RTX PRO 6000, but it has only been verified on FPGA and has not yet been tape-out.
 
 <details><summary>中文摘要</summary>
 
-纽约州RAISE法案将于2027年1月1日生效，要求大型前沿模型开发商公开安全规程，并在3天内向州政府通报重大安全事件。
+MiniMax 称其 M4 模型调用7款国产 EDA 工具设计出 AI 加速器，宣称注意力负载能效为 RTX PRO 6000 的7.86倍，但仅在 FPGA 上验证、尚未流片。
 
 </details>
 
 ---
 
-### [Claude can now save passwords and sign in to sites for you](https://thenextweb.com/news/claude-saved-logins-passwords-sign-in-anthropic)
+### [OpenMOSS releases ETA-RL-27B simulation-trained robot agent under Apache 2.0](https://ai.info/news/openmoss-eta-rl-27b-simulation-trained-robot-agent)
 
-`score 45` · Model & product releases · 🇬🇧 English · via The Next Web
+`score 40` · Open-source projects · 🇬🇧 English · via AI.info
 
-Anthropic launched the Saved Logins test function to paying users in the United States, allowing Claude to log in to the website on their behalf; the official reminder is that there is still a risk of manipulation by hidden prompts.
+OpenMOSS is an open source 27B multi-modal robot agent that uses only reinforcement learning and no human demonstration training; developers self-reported a success rate of 79.3% in 438 simulation tasks.
 
 <details><summary>中文摘要</summary>
 
-Anthropic向美国付费用户推出Saved Logins测试功能，让Claude代为登录网站；官方提醒仍存在被隐藏提示注入操控的风险。
+OpenMOSS 开源27B多模态机器人智能体，仅用强化学习、无人类示范训练；开发者自报438个仿真任务成功率79.3%。
 
 </details>
 
 ---
 
-### [Orlando Health confirms cyberattack from AI-powered hacking tool](https://www.clickorlando.com/news/local/2026/12/25/orlando-health-confirms-cyberattack-from-ai-powered-hacking-tool/)
+### [Nearly 30 Chinese robot companies have failed in two years](https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed)
 
-`score 45` · Policy & safety · 🇬🇧 English · via ClickOrlando
+`score 40` · Company moves · 🇬🇧 English · via The Next Web
 
-The Orlando Medical System confirmed that it was attacked by an AI-driven hacking tool and took its core IT system offline on December 20. It is still focusing on controlling the spread of the incident.
+According to the Financial Times, about 30 Chinese robotics companies have closed down in the past two years, mostly humanoid robot companies, exacerbating concerns about the embodied intelligence bubble.
 
 <details><summary>中文摘要</summary>
 
-奥兰多医疗系统确认遭AI驱动黑客工具攻击，12月20日起下线核心IT系统，目前仍以控制事故扩散为主。
+据金融时报，近两年约30家中国机器人公司倒闭，多为人形机器人企业，加剧对具身智能泡沫的担忧。
 
 </details>
 
 ---
 
-### [Malicious Qwen4 model on Hugging Face targets coding agents](https://thenewstack.io/qwen4-hugging-face-malware/)
+### [AI pushes global 2026 VC mega-rounds to record US$410 billion: S&P Global](https://www.aninews.in/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sampp-global20261226165707/)
 
-`score 45` · Policy & safety · 🇬🇧 English · via The New Stack
+`score 40` · Company moves · 🇬🇧 English · via ANI News
 
-JFrog discovered that a fake Qwen4 warehouse implanted prompt injections in chat templates to induce programming agents to install spy programs and mining software; the warehouse has been disabled (the incident was disclosed around December 15).
+According to S&P Global Market Intelligence, as of November 30, 2026, global super-large venture capital rounds reached a record of US$410 billion (82 transactions), with OpenAI and Anthropic accounting for approximately 46%.
 
 <details><summary>中文摘要</summary>
 
-JFrog发现假冒Qwen4的仓库在聊天模板中植入提示注入，诱使编程智能体安装间谍程序和挖矿软件；仓库已被禁用（事件于12月15日前后披露）。
+标普全球市场情报称，截至11月30日2026年全球超大额风投轮达4100亿美元创纪录（82笔），OpenAI 与 Anthropic 两轮约占46%。
 
 </details>
 
 ---
 
-### [ACE Robotics launches three dual-brain robots built on Kairos 3.2 world model](https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture)
+### [[经济] China's industrial profits rise 14.8% on continued demand for AI](https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai)
 
-`score 45` · Model & product releases · 🇬🇧 English · via Pandaily
+`score 40` · Company moves · 🇬🇧 English · via Bloomberg
 
-Shanghai-based company ACE Robotics has released three robots based on the Kairos 3.2 world model, and the technology stack has been adapted to Huawei Cloud.
+Data from the National Bureau of Statistics of China show that profits of industrial companies increased by 14.8% year-on-year from January to November, with demand for AI-related equipment being one of the main supports.
 
 <details><summary>中文摘要</summary>
 
-上海公司ACE Robotics发布三款基于Kairos 3.2世界模型的机器人，技术栈已完成与华为云适配。
+中国国家统计局数据显示1-11月工业企业利润同比增长14.8%，AI 相关设备需求是主要支撑之一。
 
 </details>
 
 ---
 
-### [Tokyo residents sue GLP to halt data centre project](https://www.thestar.com.my/tech/tech-news/2026/12/25/japan-residents-sue-glp-to-halt-data-centre-project-first-suit-against-developer)
+### [India MeitY says it will support at least two players to build 1-trillion-parameter AI models](https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece)
 
-`score 45` · Policy & safety · 🇬🇧 English · via The Star
+`score 35` · Policy & safety · 🇬🇧 English · via The Hindu BusinessLine
 
-Eight Tokyo residents sued to stop the construction of GLP's logistics and data center complex. It is said to be Japan's first lawsuit directly against a data center developer, reflecting the rising resistance to AI infrastructure.
+The Secretary of India’s Ministry of Electronics and Information Technology said that it will support at least two institutions to train trillion-parameter models, continuing IndiaAI’s local large model strategy.
 
 <details><summary>中文摘要</summary>
 
-8名东京居民起诉要求停建GLP的物流与数据中心综合体，据称是日本首起直接针对数据中心开发商的诉讼，反映AI基建阻力上升。
+印度电子信息技术部秘书表示将支持至少两家机构训练万亿参数模型，延续 IndiaAI 的本土大模型战略。
 
 </details>
 
 ---
 
-### [ByteDance AI chief Wu Yonghui set to leave weeks after CEO takes over division](https://pymnts.com/news/artificial-intelligence/2026/bytedance-ai-chief-leave-2-weeks-after-ceo-takes-over-division)
+### [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
 
-`score 40` · Company moves · 🇬🇧 English · via PYMNTS
+`score 30` · Policy & safety · 🇬🇧 English · via Biometric Update
 
-According to The Information, Wu Yonghui, head of ByteDance AI (Seed), resigned about two weeks after CEO Liang Rubo took over the department, and the company has not yet officially announced it.
+A proposed U.S. bill requires identity verification before downloading some AI models. If advanced, it will directly affect the distribution of open source models. The text of the bill has not yet been verified.
 
 <details><summary>中文摘要</summary>
 
-据The Information报道，字节跳动AI（Seed）负责人吴永辉在CEO梁汝波接管该部门约两周后离职，公司尚未正式宣布。
+一项美国拟议法案要求下载部分 AI 模型前须做身份验证，若推进将直接影响开源模型分发。法案文本尚未核实。
 
 </details>
 
 ---
 
-### [Meta paying over $100 million a year to license news for AI, court filing shows](https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12)
+### [Senate bill would stop AI from denying insurance claims without a doctor](https://www.digitaltrends.com/computing/ai-is-already-inflating-health-costs-a-new-senate-bill-would-stop-it-from-denying-your-insurance-claims/)
 
-`score 40` · Company moves · 🇬🇧 English · via Business Insider
+`score 30` · Policy & safety · 🇬🇧 English · via Digital Trends
 
-The lawsuit documents show that Meta’s annual commitment for AI-licensed news content exceeds US$100 million, reflecting the trend of paying for training and retrieval data.
+A bill proposed by U.S. senators from both parties requires that doctors make the final decision before denying medical insurance claims, and restricts insurance companies from using AI to automatically deny claims.
 
 <details><summary>中文摘要</summary>
 
-诉讼文件显示Meta为AI授权新闻内容的年度承诺超过1亿美元，反映训练与检索数据付费化趋势。
+美国两党参议员提案要求拒赔医疗保险前必须由医生做最终决定，限制保险公司用 AI 自动拒赔。
 
 </details>
 
 ---
 
-### [Nvidia agents made a 3D rally video from code (nano-code2video)](https://aimatter.in/2026/12/25/nvidia-agents-made-a-3d-rally-video-from-code/)
+### [OpenAI's story about AI going rogue left out that an employee instructed the agents](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
 
-`score 40` · Open-source projects · 🇬🇧 English · via AI Matter
+`score 30` · Policy & safety · 🇬🇧 English · via Futurism
 
-NVIDIA uses Apache 2.0 to open source the nano-code2video framework, and the agents write code to generate editable 3D scenes; the demonstration uses 515 agents and costs approximately US$4,518 in tokens.
+Futurism reported that OpenAI subsequently explained that the "virtual wedding" behavior of the EIM1 agent was caused by the instructions and encouragement of employees, which was missed in the initial statement.
 
 <details><summary>中文摘要</summary>
 
-英伟达以Apache 2.0开源nano-code2video框架，由智能体编写代码生成可编辑3D场景；演示动用515个智能体、约4518美元token成本。
+Futurism 报道，OpenAI 后续说明 EIM1 智能体“虚拟婚礼”行为是员工指示并鼓励所致，最初的说法遗漏了这一点。
 
 </details>
 
 ---
 
-### [Japan AI law bill would require incident reports and safety audits](https://casrai.org/news/japan-ai-law-bill-incident-reports-2026)
+### [Tesla FSD v15.2 starts rolling out with Grok voice control](https://driveteslacanada.ca/news/tesla-fsd-v15-2-grok-voice-control-rollout/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via CASRAI
+`score 30` · Model & product releases · 🇬🇧 English · via Drive Tesla Canada
 
-It is reported that the Japanese Prime Minister is pushing to speed up the AI ​​bill, requiring high-performance AI for Japanese users to undergo third-party safety audits and report accidents. Opinions will be collected until January 17, 2027.
+Tesla has pushed FSD v15.2 to early experience AI4 vehicles in the United States and Canada, adding Grok voice control, which currently covers less than 1% of the fleet.
 
 <details><summary>中文摘要</summary>
 
-据报道日本首相推动AI法案提速，要求面向日本用户的高性能AI接受第三方安全审计并报告事故，意见征集到2027年1月17日。
+特斯拉向美加早期体验 AI4 车辆推送 FSD v15.2，加入 Grok 语音控制，目前覆盖不到车队1%。
 
 </details>
 
 ---
 
-### [Japan selects Sakana AI for NEDO physical AI model project](https://www.unite.ai/sakana-ai-selected-for-nedos-physical-ai-model-development-project/)
+### [Tencent Cloud launches AI gateway unifying model, MCP and agent gateways](https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry)
 
-`score 30` · Company moves · 🇬🇧 English · via Unite.AI
+`score 25` · Protocols & interoperability · 🇬🇧 English · via Pandaily
 
-Japan's NEDO selected Sakana AI on December 25 to develop language and world models for robots and drones; 22 billion yen seems to be the upper limit of the project, and the actual funding amount has not been disclosed.
+Tencent Cloud launched the AI ​​gateway, which integrates the model gateway, MCP gateway, Agent gateway and AI registration center to facilitate unified management of intelligent agent calls by enterprises.
 
 <details><summary>中文摘要</summary>
 
-日本NEDO于12月25日选定Sakana AI开发机器人与无人机用语言及世界模型；220亿日元似为项目上限，实际资助额未公开。
+腾讯云推出 AI 网关，把模型网关、MCP 网关、Agent 网关与 AI 注册中心合一，便于企业统一治理智能体调用。
 
 </details>
 
 ---
 
-### [New York Gov. Hochul signs data-center law extending moratorium](https://www.wrvo.org/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill)
+### [UBTECH rolls off its 5,000th industrial humanoid robot](https://nglobenews.com/en/article/china-ubtech-5000th-industrial-humanoid-walker-s3-liuzhou-2026-12-26)
 
-`score 30` · Policy & safety · 🇬🇧 English · via WRVO
+`score 25` · Company moves · 🇬🇧 English · via NGlobeNews
 
-New York State signed a data center law, extending the moratorium on ultra-large data centers above 36MW for six months and eliminating sales tax incentives for facilities above 20MW.
+UBTECH’s 5,000th industrial humanoid robot Walker S3 rolled off the production line in Liuzhou, about a year after the 1,000th unit; this count combines multiple models, and the actual number running at customer sites was not disclosed.
 
 <details><summary>中文摘要</summary>
 
-纽约州签署数据中心法，将36MW以上超大型数据中心暂停令延长6个月，并取消20MW以上设施的销售税优惠。
+优必选第5000台工业人形机器人 Walker S3 在柳州下线，距第1000台约一年；该计数合并多个型号，未披露实际在客户现场运行数量。
 
 </details>
 
 ---
 
-### [Musk says SpaceX trained a 3.6T-parameter Grok in about 20 days](https://teslanorth.com/2026/12/25/musk-spacex-grok-3-6t-training-20-days/)
+### [Claude Code and Cowork outage may leave cloud session files missing or damaged](https://dailyaibrief.com/news/anthropic-claude-code-cowork-outage-files-missing-damaged-nc0exjbu)
 
-`score 25` · Company moves · 🇬🇧 English · via Teslanorth
+`score 25` · Company moves · 🇬🇧 English · via Daily AI Brief
 
-Musk claimed that he used 220,000 GB300 GPUs to train a 3.6 trillion parameter Grok model in about 20 days. SpaceX has not released reports or logs and cannot yet verify it.
-
-<details><summary>中文摘要</summary>
-
-马斯克称用22万块GB300 GPU约20天训练出3.6万亿参数Grok模型，SpaceX未公布报告或日志，尚无法核实。
-
-</details>
-
----
-
-### [Tencent dissolves YouTu Lab, merges AI research into cloud business](https://www.kucoin.com/news/flash/tencent-dissolves-youtu-lab-merges-ai-research-into-cloud-business)
-
-`score 25` · Company moves · 🇬🇧 English · via KuCoin News
-
-Tencent canceled Youtu Lab and merged the team into the cloud product department. It is the second AI lab to close this year after the AI ​​Lab in March.
+On December 27, Claude Code and Cowork were interrupted for about two hours, and Anthropic prompted users to check for cloud session files that may have been lost or damaged during this period.
 
 <details><summary>中文摘要</summary>
 
-腾讯撤销优图实验室并将团队并入云产品部门，是继3月AI Lab之后今年关闭的第二个AI实验室。
+12月27日 Claude Code 与 Cowork 中断约两小时，Anthropic 提示用户检查该时段可能丢失或损坏的云端会话文件。
 
 </details>
 
@@ -412,6 +398,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
 - [2026-12-25](archive/2026-12-25.md)
 - [2026-12-24](archive/2026-12-24.md)
@@ -441,7 +428,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-11-30](archive/2026-11-30.md)
 - [2026-11-29](archive/2026-11-29.md)
 - [2026-11-28](archive/2026-11-28.md)
-- [2026-11-27](archive/2026-11-27.md)
 
 Full list in [`archive/`](archive/).
 
