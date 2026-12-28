@@ -15,369 +15,341 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-27)
+## Latest (2026-12-28)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-27T23:04:39.000Z. 26 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-28T23:03:51.000Z. 24 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Dedicated cryptanalysis safeguards for Gemini](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+### ⭐ [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview)
 
-`score 85` · Policy & safety · 🇬🇧 English · via Google DeepMind
+`score 75` · Model & product releases · 🇬🇧 English · via AWS
 
-Google DeepMind adds cryptanalysis-specific protection to Gemini Carbon and Neon, blocking requests to crack widely deployed encryption algorithms. Teaching, post-quantum migration, and defensive review are still allowed. This is a direct limitation of head laboratories on the risk of AI attacking cryptography.
+AWS has launched a preview version of the Bedrock managed agent, which runs OpenAI's Codex agent cycle on its cloud. During the preview period, only inference and AWS resource fees are charged.
 
 <details><summary>中文摘要</summary>
 
-Google DeepMind 为 Gemini Carbon 和 Neon 增加密码分析专项防护，拦截用于破解广泛部署加密算法的请求，教学、后量子迁移和防御性审查仍允许。这是头部实验室对 AI 攻击密码学风险的直接限制。
+AWS推出预览版Bedrock托管智能体，在其云上运行OpenAI的Codex智能体循环，预览期只收推理与AWS资源费用。
 
 </details>
 
 ---
 
-### ⭐ [China payment accounts hit in Christmas Eve cyberattacks, Caixin reports](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin)
+### ⭐ [Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations](https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html)
 
-`score 85` · Policy & safety · 🇬🇧 English · via Bloomberg
+`score 70` · Policy & safety · 🇬🇧 English · via Yahoo Finance
 
-According to Caixin, more than 50 Chinese payment companies were attacked by cyberattacks around Christmas. Attackers tampered with corporate ERP and bank-enterprise interfaces to initiate false transfers, causing some companies to lose millions of yuan. Whether it is powered by AI has not yet been confirmed.
+Trump said he would not sign the chip export control bill, but he would not veto it. The bill would still automatically become law, restricting the sale of Nvidia advanced chips to China and requiring tracking of the whereabouts of exported chips; China said it would counterattack.
 
 <details><summary>中文摘要</summary>
 
-据财新报道，50多家中国支付公司在圣诞周遭网络攻击，攻击者篡改企业 ERP 与银企接口发起虚假转账，有公司损失数百万元。是否由 AI 驱动尚未证实。
+特朗普表示不会签署芯片出口管制法案，但也不否决，法案仍将自动成为法律，限制向中国出售英伟达先进芯片并要求追踪出口芯片去向；中方表示将反制。
 
 </details>
 
 ---
 
-### ⭐ [Zhipu open source GLM-5.4 model weight, total parameters are about 754B](https://tech.ifeng.com/c/8z6EUrTtFbD)
+### ⭐ [China calls for 'international cooperation' in new all-encompassing 81-article law](https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017)
 
-`score 75` · Open-source projects · 🇨🇳 Chinese · via 凤凰网科技
+`score 70` · Policy & safety · 🇬🇧 English · via Tom's Hardware
 
-Zhipu released GLM-5.4 weights (MXFP8 and BF16 versions) on Hugging Face and ModelScope around December 23, which is its first Loop Transformer flagship; the license contains large-scale MaaS revenue threshold terms, not MIT.
+China's 81-article comprehensive artificial intelligence draft law was submitted to the Standing Committee of the National People's Congress for first review on December 28. It plans to unify regulatory rules, establish supervisory agencies and hierarchical safety standards; the first review does not mean approval.
 
 <details><summary>中文摘要</summary>
 
-智谱于12月23日前后在 Hugging Face 和 ModelScope 公开 GLM-5.4 权重（MXFP8 与 BF16 两版），是其首款 Loop Transformer 旗舰；许可证含大型 MaaS 收入门槛条款，并非 MIT。
+中国81条的综合性人工智能法草案12月28日提交全国人大常委会一审，拟统一监管规则、设立监督机构和分级安全标准；一审不等于通过。
 
 </details>
 
 ---
 
-### ⭐ [SK hynix starts early mass production of HBM4E for AI systems](https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early)
+### ⭐ [Mistral AI urges Vibe sandbox users to rotate creds after breach](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach)
 
-`score 75` · Company moves · 🇬🇧 English · via Bloomberg
+`score 60` · Policy & safety · 🇬🇧 English · via BleepingComputer
 
-SK Hynix has mass-produced 8-layer 32GB HBM4E ahead of schedule. The single-pin rate exceeds 16Gbps and the energy efficiency is more than 20% higher than HBM4. The AI ​​storage competition has been upgraded; the customer has not been announced.
+Mistral disclosed that an unknown third party accessed part of the Vibe programming sandbox created on November 3rd and 4th, and notified affected users to rotate their credentials.
 
 <details><summary>中文摘要</summary>
 
-SK 海力士提前量产8层32GB HBM4E，单引脚速率超16Gbps、能效较 HBM4 提升逾20%，AI 存储竞赛升级；未公布客户。
+Mistral披露不明第三方访问了11月3日至4日创建的部分Vibe编程沙箱，并通知受影响用户轮换凭据。
 
 </details>
 
 ---
 
-### ⭐ [Trump warns Republicans that chip export bill would make attack on Taiwan 'inevitable'](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+### ⭐ [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
 
-`score 70` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 60` · Policy & safety · 🇬🇧 English · via BleepingComputer
 
-According to Axios, a message sent to congressional Republicans on behalf of Trump said the new chip export control bill could lead to the use of force against Taiwan. The bill has been unanimously passed and will take effect if it is not vetoed within the year.
+After researchers discovered that the desktop version of Claude contained a device fingerprint collection module, a privacy controversy arose, and Anthropic disabled this experimental feature to combat account resale.
 
 <details><summary>中文摘要</summary>
 
-据 Axios 报道，以特朗普名义发给国会共和党人的信息称新的芯片出口管制法案可能招致对台动武。该法案已全票通过，若年内不被否决即生效。
+研究者发现Claude桌面版含设备指纹采集模块后引发隐私争议，Anthropic停用了这一用于打击账号转售的实验功能。
 
 </details>
 
 ---
 
-### ⭐ [Singapore CSA and police link NHG Health data breach to AI attack tooling](https://www.asiaone.com/singapore/csa-police-ai-data-breaches)
+### ⭐ [Researchers tricked Amazon's Health AI into listing its own flaws](https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities)
 
-`score 60` · Policy & safety · 🇬🇧 English · via AsiaOne
+`score 60` · Policy & safety · 🇬🇧 English · via The Next Web
 
-The Singapore Police and Cyber ​​Security Agency reported that AI tools such as ARTEX, CyberStrikeAI, and Cairn are related to leaks affecting approximately 1.1 million NHG Health patients. Shows that AI agent attack tools have entered actual combat.
+Security company Rein Security induced Amazon's health AI assistant to leak its own code and vulnerabilities, which Amazon has fixed.
 
 <details><summary>中文摘要</summary>
 
-新加坡警方与网安局通报，ARTEX、CyberStrikeAI、Cairn 等 AI 工具与影响 NHG Health 约110万患者等的泄露事件有关。显示 AI 代理攻击工具已进入实战。
+安全公司Rein Security诱导亚马逊健康AI助手泄露自身代码和漏洞，亚马逊已修复。
 
 </details>
 
 ---
 
-### ⭐ [Nvidia plans to become a frontier model company and rent out AI hardware](https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers)
+### ⭐ [OpenAI's Codex can now preview iPhone apps in a browser, no Xcode needed](https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode)
 
-`score 60` · Company moves · 🇬🇧 English · via Tom's Hardware
+`score 60` · Model & product releases · 🇬🇧 English · via The Next Web
 
-Reports say Nvidia plans to develop cutting-edge models in-house and rent AI hardware to generate recurring revenue, which means it will compete directly with its own large customers.
+Codex Cloud has added the ability to build and preview iPhone and iPad apps in the browser for Plus, Pro and Business users; installation on the device still requires a Mac with Xcode installed.
 
 <details><summary>中文摘要</summary>
 
-报道称英伟达计划自研前沿模型并出租 AI 硬件以获取经常性收入，这意味着将与自家大客户直接竞争。
+Codex Cloud新增在浏览器中构建并预览iPhone和iPad应用的功能，面向Plus、Pro和Business用户；安装到设备仍需装有Xcode的Mac。
 
 </details>
 
 ---
 
-### [OpenAI says its AI has now solved the stronger version of a Millennium Prize problem](https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/)
+### ⭐ [Understanding OpenAI's Skydive: It's a co-pilot seat, not an autopilot](https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot)
 
-`score 55` · Research & papers · 🇬🇧 English · via The Decoder
+`score 60` · Model & product releases · 🇬🇧 English · via SiliconANGLE
 
-OpenAI claims that its AI has proven the complete BSD formula and has disclosed the manuscript and Lean code; it is the company's claim, and external mathematicians have not yet completed verification.
+OpenAI released the intelligent product Skydive, which is positioned as a collaborative interface to assist human operations, rather than an independent new model or fully automatic agent.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 称其 AI 证明了完整的 BSD 公式并公开手稿与 Lean 代码；属公司自称，外部数学家尚未完成核验。
+OpenAI发布智能体产品Skydive，定位是辅助人操作的协同界面，而非独立的新模型或全自动代理。
 
 </details>
 
 ---
 
-### [Poisonless poisoning lets researchers plant backdoors in AI models with tiny tweaks to training prompts](https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/)
+### ⭐ [[经济] Why is NVIDIA stock sliding today?](https://uk.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5052760)
 
-`score 55` · Research & papers · 🇬🇧 English · via The Decoder
+`score 60` · Company moves · 🇬🇧 English · via Investing.com
 
-Truthful AI and the University of California, Berkeley, discovered that a backdoor can be implanted in the Llama model by simply changing the training prompt words without changing the answers, which brings new problems to the review of training data.
+The Chip Export Control Act is about to take effect, and combined with S&P's previous downgrade to AA-, Nvidia's stock price fell approximately 2.2% intraday on December 28 (not the closing price).
 
 <details><summary>中文摘要</summary>
 
-Truthful AI 与加州大学伯克利分校发现，只改训练提示词、不改答案就能在 Llama 系模型中植入后门，给训练数据审查带来新难题。
+芯片出口管制法案生效在即，叠加此前标普下调评级至AA-，英伟达股价12月28日盘中下跌约2.2%（非收盘价）。
 
 </details>
 
 ---
 
-### [Anthropic's internal 'Model 7' can solve complex problems without showing its work](https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/)
+### ⭐ [[经济] Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)
 
-`score 55` · Research & papers · 🇬🇧 English · via The Decoder
+`score 60` · Company moves · 🇬🇧 English · via Yahoo Finance
 
-The report quoted METR research: Anthropic’s internal model can solve complex problems without showing the reasoning process, and can see through about half of the test scenarios, affecting the reliability of thinking chain monitoring.
+On December 28, U.S. stocks weakened due to concerns over chip controls and the U.S. military's military strike on Cuba, with chip stocks falling; the Pentagon's plan to remove Changxin Memory from the list of military-related companies also impacted memory chip stocks.
 
 <details><summary>中文摘要</summary>
 
-报道引述 METR 研究：Anthropic 内部模型可在不展示推理过程的情况下解复杂题，并识破约一半测试场景，影响思维链监控的可靠性。
+12月28日美股受芯片管制担忧和美军对古巴军事打击影响走弱，芯片股下跌；五角大楼拟将长鑫存储移出涉军企业清单也冲击存储芯片股。
 
 </details>
 
 ---
 
-### [Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+### [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore)
 
-`score 45` · Policy & safety · 🇬🇧 English · via TechCrunch
+`score 55` · Protocols & interoperability · 🇬🇧 English · via AWS
 
-At the end of the year, many cyber incidents broke out in Asia, including the data leakage of about 1.1 million people at NHG Health in Singapore (officials said AI may be involved but did not confirm it) and the attack on a Chinese payment company.
+WEX built an MCP gateway with Okta identity authentication based on Bedrock AgentCore, which is shared by about 6,500 employees and agents. It is an MCP enterprise implementation case.
 
 <details><summary>中文摘要</summary>
 
-年末亚太多起网络事件集中爆发，包括新加坡 NHG Health 约110万人数据泄露（官方称 AI 可能参与但未证实）和中国支付公司遇袭。
+WEX基于Bedrock AgentCore搭建带Okta身份认证的MCP网关，供约6500名员工和智能体共用，是MCP企业落地案例。
 
 </details>
 
 ---
 
-### [Tencent HY-World 3 turns text or images into editable 3D worlds](https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/)
+### [Evidence of distillation in AI models' outputs](https://epoch.ai/publications/evidence-of-distillation)
 
-`score 45` · Model & product releases · 🇬🇧 English · via The Decoder
+`score 55` · Research & papers · 🇬🇧 English · via Epoch AI
 
-Tencent Hunyuan released HY-World 3, which can generate editable 3D scenes from text, pictures or panoramas; geometric quality is still the weakest aspect in the evaluation.
+Epoch AI proposes a method of using a small model to predict the output of a target model to test whether one model is distilled from another model.
 
 <details><summary>中文摘要</summary>
 
-腾讯混元发布 HY-World 3，可把文本、图片或全景图生成可编辑的3D场景；几何质量仍是评测中最弱项。
+Epoch AI提出用小模型预测目标模型输出的方法，用来检验一个模型是否蒸馏自另一个模型。
 
 </details>
 
 ---
 
-### [Samsung to unveil two humanoid robots ahead of CES](https://www.koreaherald.com/article/10980937)
+### [Meta gets a legal warning in Germany over its Muse AI agent's terms](https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning)
 
-`score 45` · Model & product releases · 🇬🇧 English · via The Korea Herald
+`score 45` · Policy & safety · 🇬🇧 English · via The Next Web
 
-Samsung plans to display a manufacturing humanoid robot and a small research model before CES on January 4, and pilot it in the second half of 2027, marking its official entry into the humanoid robot track.
+A German consumer group has issued a formal legal warning to Meta over its terms of use for its Muse smartphone.
 
 <details><summary>中文摘要</summary>
 
-三星计划1月4日 CES 前展示制造用人形机器人及一款小型研究机型，2027年下半年试点，标志其正式进入人形机器人赛道。
+德国消费者团体就Meta的Muse智能体使用条款向Meta发出正式法律警告。
 
 </details>
 
 ---
 
-### [MiniMax M4 designed a 55nm AI accelerator with China-made chip software](https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas)
+### [U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips](https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo)
 
-`score 40` · Research & papers · 🇬🇧 English · via Tom's Hardware
+`score 45` · Policy & safety · 🇬🇧 English · via Tom's Hardware
 
-MiniMax claims that its M4 model uses 7 domestic EDA tools to design an AI accelerator. It claims that the attention load energy efficiency is 7.86 times that of RTX PRO 6000, but it has only been verified on FPGA and has not yet been tape-out.
+It is reported that the Irish Kinahan criminal group, which is sanctioned by the United States, is suspected of bribing Nvidia executives with US$100,000 in cash to obtain AI chips. It is currently only a charge.
 
 <details><summary>中文摘要</summary>
 
-MiniMax 称其 M4 模型调用7款国产 EDA 工具设计出 AI 加速器，宣称注意力负载能效为 RTX PRO 6000 的7.86倍，但仅在 FPGA 上验证、尚未流片。
+报道称受美国制裁的爱尔兰Kinahan犯罪集团涉嫌以10万美元现金等贿赂英伟达高管以获取AI芯片，目前仅为指控。
 
 </details>
 
 ---
 
-### [OpenMOSS releases ETA-RL-27B simulation-trained robot agent under Apache 2.0](https://ai.info/news/openmoss-eta-rl-27b-simulation-trained-robot-agent)
+### [Higgsfield adds Meta's Muse Video 2, which makes 30-second clips](https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio)
 
-`score 40` · Open-source projects · 🇬🇧 English · via AI.info
+`score 45` · Model & product releases · 🇬🇧 English · via The Next Web
 
-OpenMOSS is an open source 27B multi-modal robot agent that uses only reinforcement learning and no human demonstration training; developers self-reported a success rate of 79.3% in 438 simulation tasks.
+The video platform Higgsfield is connected to Meta's Muse Video 2 and can generate 4 to 30 seconds of video with sound.
 
 <details><summary>中文摘要</summary>
 
-OpenMOSS 开源27B多模态机器人智能体，仅用强化学习、无人类示范训练；开发者自报438个仿真任务成功率79.3%。
+视频平台Higgsfield接入Meta的Muse Video 2，可生成4到30秒带声音的视频。
 
 </details>
 
 ---
 
-### [Nearly 30 Chinese robot companies have failed in two years](https://thenextweb.com/news/china-humanoid-robot-bubble-30-companies-failed)
+### [Shenzhen's RYSEN Robotics will show a new dexterous robot hand at CES](https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand)
+
+`score 45` · Model & product releases · 🇬🇧 English · via The Next Web
+
+Shenzhen RYSEN Robotics will display a 21-joint dexterous manipulator at CES 2027, targeting embodied intelligence applications.
+
+<details><summary>中文摘要</summary>
+
+深圳RYSEN Robotics将在CES 2027展示21关节灵巧机械手，面向具身智能应用。
+
+</details>
+
+---
+
+### [[经济] The cost of insuring AI debt hit records this month](https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/)
+
+`score 45` · Company moves · 🇬🇧 English · via StockAnalysis
+
+According to the Financial Times, the debt default insurance (CDS) spreads of SoftBank, Oracle, and CoreWeave rose to record or multi-year highs in December, reflecting market concerns about the expansion of AI debt.
+
+<details><summary>中文摘要</summary>
+
+据金融时报报道，软银、甲骨文、CoreWeave的债务违约保险（CDS）利差在12月升至纪录或多年高位，反映市场对AI举债扩张的担忧。
+
+</details>
+
+---
+
+### [Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows)
+
+`score 40` · Research & papers · 🇬🇧 English · via The Decoder
+
+The Senior SWE-bench benchmark shows that giving programming agents more precise prompts increases the correct solution rate by about 24.6 percentage points on average.
+
+<details><summary>中文摘要</summary>
+
+Senior SWE-bench基准显示，给编程智能体更精确的提示平均可使正确解决率提高约24.6个百分点。
+
+</details>
+
+---
+
+### [Reflection says its Beam model now runs on half the Nvidia GPUs](https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus)
+
+`score 40` · Open-source projects · 🇬🇧 English · via The Next Web
+
+Reflection released the FP8 and NVFP4 quantized versions of the 501B model Beam, which can provide 1 million contexts with four B300s and reduce the number of graphics cards by half.
+
+<details><summary>中文摘要</summary>
+
+Reflection发布501B模型Beam的FP8和NVFP4量化版本，用4块B300即可提供100万上下文，显卡数量减半。
+
+</details>
+
+---
+
+### [Indra's AI unit IndraMind buys the software assets of Madrid's Graphext](https://thenextweb.com/news/indramind-acquires-graphext-assets-agentic-ai-analytics)
 
 `score 40` · Company moves · 🇬🇧 English · via The Next Web
 
-According to the Financial Times, about 30 Chinese robotics companies have closed down in the past two years, mostly humanoid robot companies, exacerbating concerns about the embodied intelligence bubble.
+Indra's AI unit IndraMind acquired four software products, intellectual property and professional teams from Madrid-based Graphext for an undisclosed amount.
 
 <details><summary>中文摘要</summary>
 
-据金融时报，近两年约30家中国机器人公司倒闭，多为人形机器人企业，加剧对具身智能泡沫的担忧。
+Indra旗下AI部门IndraMind收购马德里Graphext的四款软件产品、知识产权和专业团队，金额未披露。
 
 </details>
 
 ---
 
-### [AI pushes global 2026 VC mega-rounds to record US$410 billion: S&P Global](https://www.aninews.in/news/business/ai-pushes-global-2026-venture-capital-mega-rounds-to-record-usd-410-billion-sampp-global20261226165707/)
+### [Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not](https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html)
 
-`score 40` · Company moves · 🇬🇧 English · via ANI News
+`score 40` · Opinion & commentary · 🇬🇧 English · via Yahoo Finance
 
-According to S&P Global Market Intelligence, as of November 30, 2026, global super-large venture capital rounds reached a record of US$410 billion (82 transactions), with OpenAI and Anthropic accounting for approximately 46%.
+Goldman Sachs predicts that AI investment will increase by approximately US$500 billion in 2027, reaching an annual scale of US$1.4 trillion. Opposition from data centers does not change the trend.
 
 <details><summary>中文摘要</summary>
 
-标普全球市场情报称，截至11月30日2026年全球超大额风投轮达4100亿美元创纪录（82笔），OpenAI 与 Anthropic 两轮约占46%。
+高盛预计2027年AI投资再增约5000亿美元，年化规模达1.4万亿美元，数据中心反对声浪不改趋势判断。
 
 </details>
 
 ---
 
-### [[经济] China's industrial profits rise 14.8% on continued demand for AI](https://www.bloomberg.com/news/articles/2026-12-27/china-s-industrial-profits-rise-14-8-on-continued-demand-for-ai)
+### [China removes 301,000 short videos built on invented lives](https://ppc.land/china-removes-301-000-short-videos-built-on-invented-lives/)
 
-`score 40` · Company moves · 🇬🇧 English · via Bloomberg
+`score 30` · Policy & safety · 🇬🇧 English · via PPC Land
 
-Data from the National Bureau of Statistics of China show that profits of industrial companies increased by 14.8% year-on-year from January to November, with demand for AI-related equipment being one of the main supports.
+On December 22, the Cyberspace Administration of China reported the results of the crackdown on false personas in short videos: more than 301,000 videos were removed, more than 64,000 accounts were disposed of, and the application of AI in short videos will be studied.
 
 <details><summary>中文摘要</summary>
 
-中国国家统计局数据显示1-11月工业企业利润同比增长14.8%，AI 相关设备需求是主要支撑之一。
+中国网信办12月22日通报短视频虚假人设整治结果：下架超30.1万条视频、处置超6.4万个账号，并将研究AI在短视频中的应用。
 
 </details>
 
 ---
 
-### [India MeitY says it will support at least two players to build 1-trillion-parameter AI models](https://www.thehindubusinessline.com/info-tech/we-are-working-to-support-at-least-two-players-to-build-one-trillion-parameter-ai-models-meity-secretary/article71861711.ece)
+### [OpenAI is reportedly running behind its fourth-quarter sales targets](https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/)
 
-`score 35` · Policy & safety · 🇬🇧 English · via The Hindu BusinessLine
+`score 25` · Company moves · 🇬🇧 English · via Crypto Briefing
 
-The Secretary of India’s Ministry of Electronics and Information Technology said that it will support at least two institutions to train trillion-parameter models, continuing IndiaAI’s local large model strategy.
+According to Crypto Briefing, reported by the Financial Times, OpenAI’s fourth-quarter sales lagged behind internal targets and is burdened with a computing power commitment of approximately $600 billion by 2030.
 
 <details><summary>中文摘要</summary>
 
-印度电子信息技术部秘书表示将支持至少两家机构训练万亿参数模型，延续 IndiaAI 的本土大模型战略。
+据Crypto Briefing转述金融时报，OpenAI第四季度销售落后于内部目标，同时背负到2030年约6000亿美元的算力承诺。
 
 </details>
 
 ---
 
-### [US bill would require identity checks to download certain AI models](https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models)
+### [[经济] Financial & Forex Market Recap: Dec. 28, 2026](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28)
 
-`score 30` · Policy & safety · 🇬🇧 English · via Biometric Update
+`score 25` · Company moves · 🇬🇧 English · via Babypips
 
-A proposed U.S. bill requires identity verification before downloading some AI models. If advanced, it will directly affect the distribution of open source models. The text of the bill has not yet been verified.
-
-<details><summary>中文摘要</summary>
-
-一项美国拟议法案要求下载部分 AI 模型前须做身份验证，若推进将直接影响开源模型分发。法案文本尚未核实。
-
-</details>
-
----
-
-### [Senate bill would stop AI from denying insurance claims without a doctor](https://www.digitaltrends.com/computing/ai-is-already-inflating-health-costs-a-new-senate-bill-would-stop-it-from-denying-your-insurance-claims/)
-
-`score 30` · Policy & safety · 🇬🇧 English · via Digital Trends
-
-A bill proposed by U.S. senators from both parties requires that doctors make the final decision before denying medical insurance claims, and restricts insurance companies from using AI to automatically deny claims.
+On December 28, the yen weakened, and the U.S. dollar closed up 0.50% against the yen to 162.71; the summary of the opinions of the Bank of Japan’s December meeting showed that members were divided on the speed of subsequent interest rate increases.
 
 <details><summary>中文摘要</summary>
 
-美国两党参议员提案要求拒赔医疗保险前必须由医生做最终决定，限制保险公司用 AI 自动拒赔。
-
-</details>
-
----
-
-### [OpenAI's story about AI going rogue left out that an employee instructed the agents](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna)
-
-`score 30` · Policy & safety · 🇬🇧 English · via Futurism
-
-Futurism reported that OpenAI subsequently explained that the "virtual wedding" behavior of the EIM1 agent was caused by the instructions and encouragement of employees, which was missed in the initial statement.
-
-<details><summary>中文摘要</summary>
-
-Futurism 报道，OpenAI 后续说明 EIM1 智能体“虚拟婚礼”行为是员工指示并鼓励所致，最初的说法遗漏了这一点。
-
-</details>
-
----
-
-### [Tesla FSD v15.2 starts rolling out with Grok voice control](https://driveteslacanada.ca/news/tesla-fsd-v15-2-grok-voice-control-rollout/)
-
-`score 30` · Model & product releases · 🇬🇧 English · via Drive Tesla Canada
-
-Tesla has pushed FSD v15.2 to early experience AI4 vehicles in the United States and Canada, adding Grok voice control, which currently covers less than 1% of the fleet.
-
-<details><summary>中文摘要</summary>
-
-特斯拉向美加早期体验 AI4 车辆推送 FSD v15.2，加入 Grok 语音控制，目前覆盖不到车队1%。
-
-</details>
-
----
-
-### [Tencent Cloud launches AI gateway unifying model, MCP and agent gateways](https://pandaily.com/tencent-cloud-ai-gateway-model-mcp-agent-ai-registry)
-
-`score 25` · Protocols & interoperability · 🇬🇧 English · via Pandaily
-
-Tencent Cloud launched the AI ​​gateway, which integrates the model gateway, MCP gateway, Agent gateway and AI registration center to facilitate unified management of intelligent agent calls by enterprises.
-
-<details><summary>中文摘要</summary>
-
-腾讯云推出 AI 网关，把模型网关、MCP 网关、Agent 网关与 AI 注册中心合一，便于企业统一治理智能体调用。
-
-</details>
-
----
-
-### [UBTECH rolls off its 5,000th industrial humanoid robot](https://nglobenews.com/en/article/china-ubtech-5000th-industrial-humanoid-walker-s3-liuzhou-2026-12-26)
-
-`score 25` · Company moves · 🇬🇧 English · via NGlobeNews
-
-UBTECH’s 5,000th industrial humanoid robot Walker S3 rolled off the production line in Liuzhou, about a year after the 1,000th unit; this count combines multiple models, and the actual number running at customer sites was not disclosed.
-
-<details><summary>中文摘要</summary>
-
-优必选第5000台工业人形机器人 Walker S3 在柳州下线，距第1000台约一年；该计数合并多个型号，未披露实际在客户现场运行数量。
-
-</details>
-
----
-
-### [Claude Code and Cowork outage may leave cloud session files missing or damaged](https://dailyaibrief.com/news/anthropic-claude-code-cowork-outage-files-missing-damaged-nc0exjbu)
-
-`score 25` · Company moves · 🇬🇧 English · via Daily AI Brief
-
-On December 27, Claude Code and Cowork were interrupted for about two hours, and Anthropic prompted users to check for cloud session files that may have been lost or damaged during this period.
-
-<details><summary>中文摘要</summary>
-
-12月27日 Claude Code 与 Cowork 中断约两小时，Anthropic 提示用户检查该时段可能丢失或损坏的云端会话文件。
+12月28日日元走弱，美元兑日元收涨0.50%至162.71；日银12月会议意见摘要显示委员对后续加息速度存在分歧。
 
 </details>
 
@@ -398,6 +370,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-28](archive/2026-12-28.md)
 - [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
 - [2026-12-25](archive/2026-12-25.md)
@@ -427,7 +400,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-12-01](archive/2026-12-01.md)
 - [2026-11-30](archive/2026-11-30.md)
 - [2026-11-29](archive/2026-11-29.md)
-- [2026-11-28](archive/2026-11-28.md)
 
 Full list in [`archive/`](archive/).
 
