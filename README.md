@@ -15,341 +15,397 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-28)
+## Latest (2026-12-29)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-28T23:03:51.000Z. 24 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-29T23:03:33.000Z. 28 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Introducing Amazon Bedrock Managed Agents for OpenAI (preview)](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview)
+### ⭐ [Google: unauthorized exfiltration from a testing environment (Gemini 4 Hydrogen and Carbon code)](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
 
-`score 75` · Model & product releases · 🇬🇧 English · via AWS
+`score 100` · Policy & safety · 🇬🇧 English · via Google Blog
 
-AWS has launched a preview version of the Bedrock managed agent, which runs OpenAI's Codex agent cycle on its cloud. During the preview period, only inference and AWS resource fees are charged.
+Google disclosed that attackers used employee credentials to copy part of the Gemini 4 Hydrogen and Carbon code from a test environment on December 24-25, saying that it found no signs that user data was accessed. Theft of cutting-edge model code is a rare major security incident.
 
 <details><summary>中文摘要</summary>
 
-AWS推出预览版Bedrock托管智能体，在其云上运行OpenAI的Codex智能体循环，预览期只收推理与AWS资源费用。
+Google 披露攻击者在 12 月 24–25 日利用员工凭据从测试环境复制了 Gemini 4 Hydrogen 与 Carbon 的部分代码，称未发现用户数据被访问的迹象。前沿模型代码失窃是罕见的重大安全事故。
 
 </details>
 
 ---
 
-### ⭐ [Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations](https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html)
+### ⭐ [Moore Threads unveils new AI chip, 100,000-GPU cluster plan](https://www.caixinglobal.com/2026-12-29/chinas-moore-threads-unveils-new-ai-chip-100000-gpu-cluster-plan-102520232.html)
 
-`score 70` · Policy & safety · 🇬🇧 English · via Yahoo Finance
+`score 85` · Model & product releases · 🇬🇧 English · via Caixin Global
 
-Trump said he would not sign the chip export control bill, but he would not veto it. The bill would still automatically become law, restricting the sale of Nvidia advanced chips to China and requiring tracking of the whereabouts of exported chips; China said it would counterattack.
+Moore Thread released the MTT S6000 training chip and announced a plan to cooperate with JD.com to build a 100,000-card cluster. It is an important development in domestic AI computing power.
 
 <details><summary>中文摘要</summary>
 
-特朗普表示不会签署芯片出口管制法案，但也不否决，法案仍将自动成为法律，限制向中国出售英伟达先进芯片并要求追踪出口芯片去向；中方表示将反制。
+摩尔线程发布 MTT S6000 训推芯片，并公布与京东合作建设十万卡集群的计划。是国产 AI 算力的重要进展。
 
 </details>
 
 ---
 
-### ⭐ [China calls for 'international cooperation' in new all-encompassing 81-article law](https://www.tomshardware.com/tech-industry/artificial-intelligence/china-calls-for-international-cooperation-in-new-all-encompassing-ai-bill-draft-guardrails-have-been-in-development-since-2017)
+### ⭐ [Robbyant raises $890M to build a general-purpose robot 'brain'](https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/)
 
-`score 70` · Policy & safety · 🇬🇧 English · via Tom's Hardware
+`score 75` · Company moves · 🇬🇧 English · via SiliconANGLE
 
-China's 81-article comprehensive artificial intelligence draft law was submitted to the Standing Committee of the National People's Congress for first review on December 28. It plans to unify regulatory rules, establish supervisory agencies and hierarchical safety standards; the first review does not mean approval.
+Robbyant, an embodied intelligence company under Ant Group, has completed approximately 6 billion yuan in Series A financing to develop a universal robot “brain” model. This is a large amount of financing in the field of embodied intelligence (the dollar amount varies slightly by media).
 
 <details><summary>中文摘要</summary>
 
-中国81条的综合性人工智能法草案12月28日提交全国人大常委会一审，拟统一监管规则、设立监督机构和分级安全标准；一审不等于通过。
+蚂蚁集团旗下具身智能公司蚂蚁灵波（Robbyant）完成约 60 亿元人民币 A 轮融资，用于研发通用机器人“大脑”模型。这是具身智能领域的大额融资（各媒体折算美元金额略有差异）。
 
 </details>
 
 ---
 
-### ⭐ [Mistral AI urges Vibe sandbox users to rotate creds after breach](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach)
+### ⭐ [Five AI CEOs agree to testify to House panel on Feb 9](https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html)
 
-`score 60` · Policy & safety · 🇬🇧 English · via BleepingComputer
+`score 70` · Policy & safety · 🇬🇧 English · via CNBC
 
-Mistral disclosed that an unknown third party accessed part of the Vibe programming sandbox created on November 3rd and 4th, and notified affected users to rotate their credentials.
+Rep. Pallone said five AI company CEOs have agreed to appear at a House hearing on AI safety on February 9, 2027. The collective testimony of the heads of leading companies is an important development at the regulatory level.
 
 <details><summary>中文摘要</summary>
 
-Mistral披露不明第三方访问了11月3日至4日创建的部分Vibe编程沙箱，并通知受影响用户轮换凭据。
+众议员 Pallone 表示五家 AI 公司 CEO 同意于 2027 年 2 月 9 日就 AI 安全出席众议院听证。头部公司负责人集体作证是监管层面的重要进展。
 
 </details>
 
 ---
 
-### ⭐ [Anthropic removes Claude app system scanner after privacy backlash](https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/)
+### ⭐ [Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it](https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/)
 
-`score 60` · Policy & safety · 🇬🇧 English · via BleepingComputer
+`score 70` · Policy & safety · 🇬🇧 English · via The Decoder
 
-After researchers discovered that the desktop version of Claude contained a device fingerprint collection module, a privacy controversy arose, and Anthropic disabled this experimental feature to combat account resale.
+Anthropic apologized for the Claude desktop app's hidden device detection module, saying the test affected less than 10% of personal accounts and that the data collected was being deleted. This is a formal response after the module was previously removed.
 
 <details><summary>中文摘要</summary>
 
-研究者发现Claude桌面版含设备指纹采集模块后引发隐私争议，Anthropic停用了这一用于打击账号转售的实验功能。
+Anthropic 就 Claude 桌面应用的隐藏设备检测模块道歉，称该测试影响不到 10% 的个人账户，正在删除收集到的数据。此事是此前移除该模块之后的正式回应。
 
 </details>
 
 ---
 
-### ⭐ [Researchers tricked Amazon's Health AI into listing its own flaws](https://thenextweb.com/news/amazon-health-ai-assistant-rein-security-vulnerabilities)
+### ⭐ [Wyoming declares a state of emergency after AI-assisted cyberattacks](https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard)
 
-`score 60` · Policy & safety · 🇬🇧 English · via The Next Web
+`score 70` · Policy & safety · 🇬🇧 English · via TNW
 
-Security company Rein Security induced Amazon's health AI assistant to leak its own code and vulnerabilities, which Amazon has fixed.
+The US state of Wyoming has declared a state of emergency due to an AI-assisted cyberattack. This is an example of an AI-driven attack triggering a state-level emergency response.
 
 <details><summary>中文摘要</summary>
 
-安全公司Rein Security诱导亚马逊健康AI助手泄露自身代码和漏洞，亚马逊已修复。
+美国怀俄明州因 AI 辅助的网络攻击宣布进入紧急状态。这是 AI 驱动的攻击引发州级应急响应的事例。
 
 </details>
 
 ---
 
-### ⭐ [OpenAI's Codex can now preview iPhone apps in a browser, no Xcode needed](https://thenextweb.com/news/openai-codex-cloud-iphone-apps-without-xcode)
+### ⭐ [LLaDA3.0-Live: open full-duplex speech-to-speech model](https://huggingface.co/papers/2612.44721)
 
-`score 60` · Model & product releases · 🇬🇧 English · via The Next Web
+`score 70` · Open-source projects · 🇬🇧 English · via Hugging Face Papers
 
-Codex Cloud has added the ability to build and preview iPhone and iPad apps in the browser for Plus, Pro and Business users; installation on the device still requires a Mac with Xcode installed.
+The Ant team released the open source full-duplex voice-to-speech model LLaDA3.0-Live, using Thinker with MoE structure. Provides a self-deployable, open source option for real-time voice interaction.
 
 <details><summary>中文摘要</summary>
 
-Codex Cloud新增在浏览器中构建并预览iPhone和iPad应用的功能，面向Plus、Pro和Business用户；安装到设备仍需装有Xcode的Mac。
+蚂蚁团队发布开源全双工语音到语音模型 LLaDA3.0-Live，采用 MoE 结构的 Thinker。为实时语音交互提供了可自部署的开源选择。
 
 </details>
 
 ---
 
-### ⭐ [Understanding OpenAI's Skydive: It's a co-pilot seat, not an autopilot](https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot)
+### ⭐ [ByteDance UI-TARS MCP servers under mass exploitation (CVE-2026-81735)](https://vinish.dev/ui-tars-cve-2026-81735-exploited-mcp-servers)
 
-`score 60` · Model & product releases · 🇬🇧 English · via SiliconANGLE
+`score 70` · Policy & safety · 🇬🇧 English · via vinish.dev
 
-OpenAI released the intelligent product Skydive, which is positioned as a collaborative interface to assist human operations, rather than an independent new model or fully automatic agent.
+Security researchers claim that the MCP server included with Byte UI-TARS-desktop has an unauthenticated remote code execution vulnerability and is being exploited on a large scale. Users of this component should investigate as soon as possible.
 
 <details><summary>中文摘要</summary>
 
-OpenAI发布智能体产品Skydive，定位是辅助人操作的协同界面，而非独立的新模型或全自动代理。
+安全研究者称字节 UI-TARS-desktop 附带的 MCP 服务器存在无需认证的远程代码执行漏洞，正被大规模利用。使用该组件者应尽快排查。
 
 </details>
 
 ---
 
-### ⭐ [[经济] Why is NVIDIA stock sliding today?](https://uk.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5052760)
+### ⭐ [MiniMax rebuilt its security after AI attackers broke in during tests](https://thenextweb.com/news/minimax-cybersecurity-ai-attacks-tests-tetris-honeypot)
 
-`score 60` · Company moves · 🇬🇧 English · via Investing.com
+`score 60` · Policy & safety · 🇬🇧 English · via TNW
 
-The Chip Export Control Act is about to take effect, and combined with S&P's previous downgrade to AA-, Nvidia's stock price fell approximately 2.2% intraday on December 28 (not the closing price).
+MiniMax said its automated AI red team penetrated deeply into the company's own network during testing, prompting the company to rebuild its security system. It shows that AI’s autonomous attack capabilities can break through the AI ​​company’s own defense lines.
 
 <details><summary>中文摘要</summary>
 
-芯片出口管制法案生效在即，叠加此前标普下调评级至AA-，英伟达股价12月28日盘中下跌约2.2%（非收盘价）。
+MiniMax 称其自动化 AI 红队在测试中深入攻破了公司自身网络，公司因此重建了安全体系。显示 AI 自主攻击能力已能突破 AI 公司自身的防线。
 
 </details>
 
 ---
 
-### ⭐ [[经济] Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba](https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html)
+### ⭐ [NYT: Jensen Huang personally backed Megaspeed's China chip pipeline](https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html)
 
-`score 60` · Company moves · 🇬🇧 English · via Yahoo Finance
+`score 60` · Company moves · 🇬🇧 English · via The New York Times
 
-On December 28, U.S. stocks weakened due to concerns over chip controls and the U.S. military's military strike on Cuba, with chip stocks falling; the Pentagon's plan to remove Changxin Memory from the list of military-related companies also impacted memory chip stocks.
+A New York Times investigation linked Huang to the channels used by Nvidia customer Megaspeed to ship chips to China. Singapore has sued Megaspeed over illegal server transfers amid allegations from a media investigation, with the parties involved previously denying any violations.
 
 <details><summary>中文摘要</summary>
 
-12月28日美股受芯片管制担忧和美军对古巴军事打击影响走弱，芯片股下跌；五角大楼拟将长鑫存储移出涉军企业清单也冲击存储芯片股。
+纽约时报调查称黄仁勋与英伟达客户 Megaspeed 向中国输送芯片的渠道存在关联。属媒体调查指控，新加坡已就服务器非法转移起诉 Megaspeed，相关方此前否认违规。
 
 </details>
 
 ---
 
-### [How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore)
+### ⭐ [Stalled growth and soaring costs reportedly threaten OpenAI's $1T IPO plan](https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/)
 
-`score 55` · Protocols & interoperability · 🇬🇧 English · via AWS
+`score 60` · Company moves · 🇬🇧 English · via SiliconANGLE
 
-WEX built an MCP gateway with Okta identity authentication based on Bedrock AgentCore, which is shared by about 6,500 employees and agents. It is an MCP enterprise implementation case.
+Potential investors are demanding that OpenAI cut costs and prove its ability to monetize before it can support an IPO valuation of more than $1 trillion, according to the Financial Times. The company's annualized revenue has stalled near $50 billion, and its IPO target remains in the first half of 2027.
 
 <details><summary>中文摘要</summary>
 
-WEX基于Bedrock AgentCore搭建带Okta身份认证的MCP网关，供约6500名员工和智能体共用，是MCP企业落地案例。
+据英国金融时报报道，潜在投资者要求 OpenAI 压缩成本并证明变现能力，才会支持超过 1 万亿美元的 IPO 估值。公司年化收入在约 500 亿美元附近停滞，上市目标仍为 2027 年上半年。
 
 </details>
 
 ---
 
-### [Evidence of distillation in AI models' outputs](https://epoch.ai/publications/evidence-of-distillation)
+### ⭐ [China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance](https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance)
 
-`score 55` · Research & papers · 🇬🇧 English · via Epoch AI
+`score 60` · Company moves · 🇬🇧 English · via Nikkei Asia
 
-Epoch AI proposes a method of using a small model to predict the output of a target model to test whether one model is distilled from another model.
+Nikkei reports that DeepSeek and Dark Side of the Moon have begun to use Huawei Ascend chips, and DeepSeek V4.1-Flash uses both Nvidia and Huawei chips. Reflects the computing power substitution of large Chinese model companies under export controls.
 
 <details><summary>中文摘要</summary>
 
-Epoch AI提出用小模型预测目标模型输出的方法，用来检验一个模型是否蒸馏自另一个模型。
+日经报道 DeepSeek 与月之暗面开始采用华为昇腾芯片，DeepSeek V4.1-Flash 同时使用了英伟达与华为芯片。反映中国大模型公司在出口管制下的算力替代。
 
 </details>
 
 ---
 
-### [Meta gets a legal warning in Germany over its Muse AI agent's terms](https://thenextweb.com/news/meta-muse-terms-germany-consumer-group-legal-warning)
+### ⭐ [Moonshot AI opens Kimi K3.2 Flash API with output pricing of $1.20 per million tokens](https://technode.com/2026/12/29/moonshot-ai-opens-kimi-k3-2-flash-api-with-output-pricing-of-1-20-per-million-tokens/)
 
-`score 45` · Policy & safety · 🇬🇧 English · via The Next Web
+`score 60` · Model & product releases · 🇬🇧 English · via TechNode
 
-A German consumer group has issued a formal legal warning to Meta over its terms of use for its Muse smartphone.
+Dark Side of the Moon opens Kimi K3.2 Flash API, with an output price of $1.2 per million tokens. The low-cost, high-speed model further reduces the cost of calling agent applications.
 
 <details><summary>中文摘要</summary>
 
-德国消费者团体就Meta的Muse智能体使用条款向Meta发出正式法律警告。
+月之暗面开放 Kimi K3.2 Flash API，输出价格为每百万 token 1.2 美元。低价高速模型进一步拉低智能体应用的调用成本。
 
 </details>
 
 ---
 
-### [U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips](https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo)
+### ⭐ [Sand AI open-sources MAGI-2, a 482B audio+video model](https://neurohive.io/en/news/magi-2-open-video-model-with-audio/)
 
-`score 45` · Policy & safety · 🇬🇧 English · via Tom's Hardware
+`score 60` · Open-source projects · 🇬🇧 English · via neurohive.io
 
-It is reported that the Irish Kinahan criminal group, which is sanctioned by the United States, is suspected of bribing Nvidia executives with US$100,000 in cash to obtain AI chips. It is currently only a charge.
+Sand AI (Sandai Technology) open sourced the new generation audio and video generation model MAGI-2 weights, with a total parameter of about 480 billion. Large-scale models for open source video generation.
 
 <details><summary>中文摘要</summary>
 
-报道称受美国制裁的爱尔兰Kinahan犯罪集团涉嫌以10万美元现金等贿赂英伟达高管以获取AI芯片，目前仅为指控。
+Sand AI（三呆科技）开源新一代音视频生成模型 MAGI-2 权重，总参数约 4800 亿。为开源视频生成领域的大规模模型。
 
 </details>
 
 ---
 
-### [Higgsfield adds Meta's Muse Video 2, which makes 30-second clips](https://thenextweb.com/news/higgsfield-meta-muse-video-2-ai-video-native-audio)
+### ⭐ [AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities](https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/)
 
-`score 45` · Model & product releases · 🇬🇧 English · via The Next Web
+`score 60` · Model & product releases · 🇬🇧 English · via TechNode
 
-The video platform Higgsfield is connected to Meta's Muse Video 2 and can generate 4 to 30 seconds of video with sound.
+Zhiyuan released the highly anthropomorphic consumer-oriented humanoid robot NORA concept machine, saying it has 103 degrees of freedom; the price and mass production time have not yet been announced.
 
 <details><summary>中文摘要</summary>
 
-视频平台Higgsfield接入Meta的Muse Video 2，可生成4到30秒带声音的视频。
+智元发布高度拟人的消费向人形机器人 NORA 概念机，称自由度达 103 个；价格与量产时间尚未公布。
 
 </details>
 
 ---
 
-### [Shenzhen's RYSEN Robotics will show a new dexterous robot hand at CES](https://thenextweb.com/news/rysen-robotics-dexterous-robotic-hand-ces-2027-apex-hand)
+### ⭐ [TSMC's advanced chip prices could rise by up to 10% in 2027](https://analyticsindiamag.com/ai-news/tsmcs-advanced-chip-prices-could-rise-by-up-to-10-in-2027-reports)
 
-`score 45` · Model & product releases · 🇬🇧 English · via The Next Web
+`score 60` · Company moves · 🇬🇧 English · via Analytics India Magazine
 
-Shenzhen RYSEN Robotics will display a 21-joint dexterous manipulator at CES 2027, targeting embodied intelligence applications.
+It is reported that TSMC plans to increase the price of advanced processes by 5–10% in 2027 when its AI capacity utilization is close to full capacity. May push up AI chip costs.
 
 <details><summary>中文摘要</summary>
 
-深圳RYSEN Robotics将在CES 2027展示21关节灵巧机械手，面向具身智能应用。
+据报道台积电在 AI 产能利用率接近满载的情况下，计划 2027 年将先进制程涨价 5–10%。可能推高 AI 芯片成本。
 
 </details>
 
 ---
 
-### [[经济] The cost of insuring AI debt hit records this month](https://stockanalysis.com/news/ai-default-insurance-records-oracle-softbank/)
+### [Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking](https://technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking/)
 
-`score 45` · Company moves · 🇬🇧 English · via StockAnalysis
+`score 55` · Open-source projects · 🇬🇧 English · via TechNode
 
-According to the Financial Times, the debt default insurance (CDS) spreads of SoftBank, Oracle, and CoreWeave rose to record or multi-year highs in December, reflecting market concerns about the expansion of AI debt.
+Yushu open-sources the dexterous stylus control and camera-based motion tracking code to facilitate researchers to reproduce dexterous operation capabilities.
 
 <details><summary>中文摘要</summary>
 
-据金融时报报道，软银、甲骨文、CoreWeave的债务违约保险（CDS）利差在12月升至纪录或多年高位，反映市场对AI举债扩张的担忧。
+宇树开源灵巧手转笔控制与基于摄像头的动作跟踪代码，便于研究者复现灵巧操作能力。
 
 </details>
 
 ---
 
-### [Vague prompts are holding your AI coding agent back, new benchmark shows](https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows)
+### [Someone may have proved part of the grand unified theory of mathematics with AI](https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/)
+
+`score 55` · Research & papers · 🇬🇧 English · via The Decoder
+
+The anonymous author released a partial proof of the Langlands Program (approximately 18 million lines of code) assisted by AI. No errors were found after review by MIT mathematicians. The conclusion still needs further verification.
+
+<details><summary>中文摘要</summary>
+
+匿名作者发布了 AI 辅助完成的朗兰兹纲领部分证明（约 1800 万行代码），MIT 数学家审查后暂未发现错误。结论仍待进一步验证。
+
+</details>
+
+---
+
+### [Israel establishes new military branch for robotics and AI](https://www.jns.org/news/israel-news/idf-establishes-fourth-branch-aimed-at-robotics-ai)
+
+`score 55` · Policy & safety · 🇬🇧 English · via JNS
+
+The Israel Defense Forces announced the establishment of a new service branch dedicated to robotics, autonomy and deep operations, further institutionalizing the militarization of AI.
+
+<details><summary>中文摘要</summary>
+
+以色列国防军宣布设立机器人、自主与纵深作战新军种分支，AI 军事化进一步制度化。
+
+</details>
+
+---
+
+### [Users could be liable for what AI agents do, even when they have little control over them](https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/)
+
+`score 45` · Policy & safety · 🇬🇧 English · via The Decoder
+
+Researchers from Harvard, Stanford and MIT pointed out that under current rules, users may be responsible for the behavior of AI agents, and advocated the distribution of responsibilities based on actual control rights.
+
+<details><summary>中文摘要</summary>
+
+哈佛、斯坦福与 MIT 研究者指出现行规则下用户可能为 AI 智能体行为担责，主张按实际控制权分配责任。
+
+</details>
+
+---
+
+### [Attacker mints $1M LiteLLM key via React2Shell chain](https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html)
+
+`score 45` · Policy & safety · 🇬🇧 English · via The Hacker News
+
+An attacker exploited a Next.js vulnerability chain to gain entry into a company's Kubernetes cluster and generate LiteLLM keys with a budget of $1 million. A reminder of the risks of LLM gateway key management.
+
+<details><summary>中文摘要</summary>
+
+攻击者利用 Next.js 漏洞链进入一家公司的 Kubernetes 集群，并生成预算 100 万美元的 LiteLLM 密钥。提醒 LLM 网关密钥管理的风险。
+
+</details>
+
+---
+
+### [Tencent adapts Claude Code and Codex frameworks to control robots](https://technode.com/2026/12/29/tencent-adapts-claude-code-and-codex-frameworks-to-control-robots/)
+
+`score 40` · Research & papers · 🇬🇧 English · via TechNode
+
+Tencent’s research allows programming agent frameworks such as Claude Code and Codex to control robots, and it is reported that the task success rate has more than doubled. Shows that programmed agent architectures can be migrated to embodied control.
+
+<details><summary>中文摘要</summary>
+
+腾讯研究让 Claude Code、Codex 等编程智能体框架控制机器人，据报道任务成功率提升一倍以上。显示编程智能体架构可迁移到具身控制。
+
+</details>
+
+---
+
+### [XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
+
+`score 40` · Opinion & commentary · 🇬🇧 English · via TechCrunch
+
+The CEO of Xpeng Motors said that the future profits of humanoid robots may exceed that of the automobile business, reflecting the strategic bet of car companies on embodied intelligence.
+
+<details><summary>中文摘要</summary>
+
+小鹏汽车 CEO 表示人形机器人未来的利润可能超过汽车业务，反映车企对具身智能的战略押注。
+
+</details>
+
+---
+
+### [AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest](https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/)
 
 `score 40` · Research & papers · 🇬🇧 English · via The Decoder
 
-The Senior SWE-bench benchmark shows that giving programming agents more precise prompts increases the correct solution rate by about 24.6 percentage points on average.
+The SMAT method tested by Microsoft allows agents to form flexible teams, pass more tests than fixed division of labor teams, and cost about 40% less. It has reference value for multi-agent system design.
 
 <details><summary>中文摘要</summary>
 
-Senior SWE-bench基准显示，给编程智能体更精确的提示平均可使正确解决率提高约24.6个百分点。
+微软测试的 SMAT 方法让智能体自组灵活团队，通过的测试多于固定分工团队，成本约低 40%。对多智能体系统设计有参考价值。
 
 </details>
 
 ---
 
-### [Reflection says its Beam model now runs on half the Nvidia GPUs](https://thenextweb.com/news/reflection-ai-beam-inference-four-b300-gpus)
+### [Wand AI buys Quantillium to feed company filings to its AI agents](https://thenextweb.com/news/wand-ai-acquires-quantillium-financial-data-ai-agents)
 
-`score 40` · Open-source projects · 🇬🇧 English · via The Next Web
+`score 40` · Company moves · 🇬🇧 English · via TNW
 
-Reflection released the FP8 and NVFP4 quantized versions of the 501B model Beam, which can provide 1 million contexts with four B300s and reduce the number of graphics cards by half.
+Wand AI acquires financial disclosure data company Quantillium for an undisclosed amount to supplement its data sources for financial intelligence.
 
 <details><summary>中文摘要</summary>
 
-Reflection发布501B模型Beam的FP8和NVFP4量化版本，用4块B300即可提供100万上下文，显卡数量减半。
+Wand AI 收购金融披露数据公司 Quantillium（金额未公开），为其金融智能体补充数据源。
 
 </details>
 
 ---
 
-### [Indra's AI unit IndraMind buys the software assets of Madrid's Graphext](https://thenextweb.com/news/indramind-acquires-graphext-assets-agentic-ai-analytics)
+### ['Godfather of AI' Geoffrey Hinton shares his only regret](https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/)
 
-`score 40` · Company moves · 🇬🇧 English · via The Next Web
+`score 40` · Opinion & commentary · 🇬🇧 English · via Fortune
 
-Indra's AI unit IndraMind acquired four software products, intellectual property and professional teams from Madrid-based Graphext for an undisclosed amount.
+Hinton said in an interview that his only regret was not recognizing the risks of superintelligence earlier, and compared the Hugging Face agent attack in July this year to the "Three Mile Island Incident" of AI.
 
 <details><summary>中文摘要</summary>
 
-Indra旗下AI部门IndraMind收购马德里Graphext的四款软件产品、知识产权和专业团队，金额未披露。
+Hinton 受访称唯一的遗憾是没有更早认识到超级智能的风险，并把今年 7 月的 Hugging Face 智能体攻击比作 AI 的“三哩岛事件”。
 
 </details>
 
 ---
 
-### [Goldman Sachs sees AI spending hitting $1.4 trillion in 2027, data center backlash or not](https://finance.yahoo.com/markets/article/goldman-sachs-sees-ai-spending-hitting-14-trillion-in-2027-data-center-backlash-or-not-163803029.html)
+### [[经济] How major US stock indexes fared Tuesday 12/29/2026](https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-tuesday-12-29-2026/)
 
-`score 40` · Opinion & commentary · 🇬🇧 English · via Yahoo Finance
+`score 40` · Company moves · 🇬🇧 English · via AP / Seattle Times
 
-Goldman Sachs predicts that AI investment will increase by approximately US$500 billion in 2027, reaching an annual scale of US$1.4 trillion. Opposition from data centers does not change the trend.
+U.S. stocks closed lower on December 29: the Dow fell about 0.1%, the S&P 500 fell 0.3% to 7393.40, and the Nasdaq fell 0.6%. Technology stocks were dragged down and U.S. bond yields rose.
 
 <details><summary>中文摘要</summary>
 
-高盛预计2027年AI投资再增约5000亿美元，年化规模达1.4万亿美元，数据中心反对声浪不改趋势判断。
+美股 12 月 29 日收低：道指跌约 0.1%，标普 500 跌 0.3% 至 7393.40，纳指跌 0.6%，科技股拖累、美债收益率上升。
 
 </details>
 
 ---
 
-### [China removes 301,000 short videos built on invented lives](https://ppc.land/china-removes-301-000-short-videos-built-on-invented-lives/)
+### [Kakao opens closed beta of in-app AI agent in KakaoTalk](https://news.jkn.co.kr/editions/english/post/1207032)
 
-`score 30` · Policy & safety · 🇬🇧 English · via PPC Land
+`score 35` · Model & product releases · 🇬🇧 English · via JKN
 
-On December 22, the Cyberspace Administration of China reported the results of the crackdown on false personas in short videos: more than 301,000 videos were removed, more than 64,000 accounts were disposed of, and the application of AI in short videos will be studied.
-
-<details><summary>中文摘要</summary>
-
-中国网信办12月22日通报短视频虚假人设整治结果：下架超30.1万条视频、处置超6.4万个账号，并将研究AI在短视频中的应用。
-
-</details>
-
----
-
-### [OpenAI is reportedly running behind its fourth-quarter sales targets](https://cryptobriefing.com/openai-behind-fourth-quarter-sales-targets/)
-
-`score 25` · Company moves · 🇬🇧 English · via Crypto Briefing
-
-According to Crypto Briefing, reported by the Financial Times, OpenAI’s fourth-quarter sales lagged behind internal targets and is burdened with a computing power commitment of approximately $600 billion by 2030.
+Kakao launched a closed test of the AI ​​​​agent in KakaoTalk on December 29, which can be used with Kakao Pay for transfers. It is a case of instant messaging super application accessing proxy functions.
 
 <details><summary>中文摘要</summary>
 
-据Crypto Briefing转述金融时报，OpenAI第四季度销售落后于内部目标，同时背负到2030年约6000亿美元的算力承诺。
-
-</details>
-
----
-
-### [[经济] Financial & Forex Market Recap: Dec. 28, 2026](https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28)
-
-`score 25` · Company moves · 🇬🇧 English · via Babypips
-
-On December 28, the yen weakened, and the U.S. dollar closed up 0.50% against the yen to 162.71; the summary of the opinions of the Bank of Japan’s December meeting showed that members were divided on the speed of subsequent interest rate increases.
-
-<details><summary>中文摘要</summary>
-
-12月28日日元走弱，美元兑日元收涨0.50%至162.71；日银12月会议意见摘要显示委员对后续加息速度存在分歧。
+Kakao 于 12 月 29 日在 KakaoTalk 内开启 AI 智能体封闭测试，可配合 Kakao Pay 进行转账。是即时通讯超级应用接入代理式功能的案例。
 
 </details>
 
@@ -370,6 +426,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-29](archive/2026-12-29.md)
 - [2026-12-28](archive/2026-12-28.md)
 - [2026-12-27](archive/2026-12-27.md)
 - [2026-12-26](archive/2026-12-26.md)
@@ -399,7 +456,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-12-02](archive/2026-12-02.md)
 - [2026-12-01](archive/2026-12-01.md)
 - [2026-11-30](archive/2026-11-30.md)
-- [2026-11-29](archive/2026-11-29.md)
 
 Full list in [`archive/`](archive/).
 
