@@ -15,285 +15,397 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-30)
+## Latest (2026-12-31)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-30T23:03:22.000Z. 20 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-31T23:04:17.000Z. 28 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Qwen-Image-3.5: From Generation to the 100th Edit](https://qwen.ai/blog?id=qwen-image-3.5)
+### ⭐ [Qwen-Audio-4 series speech models released](https://mp.weixin.qq.com/s/LZc_UNTCO_7K-QkkbFvfCQ)
 
-`score 75` · Model & product releases · 🇬🇧 English · via Qwen (Alibaba)
+`score 100` · Model & product releases · 🇨🇳 Chinese · via 千问大模型
 
-Alibaba Qianwen team released Qwen-Image-3.5, an integrated image generation and editing model, on December 30. The API is online and supports up to 10 reference images and transparent background output. “No degradation after hundreds of rounds of continuous editing” is the official statement, and there has been no independent retest.
+Alibaba Qianwen released the Qwen-Audio-4 series, which includes full-duplex real-time dialogue, speech synthesis and speech recognition models, covering hundreds of languages, and is oriented to the development of voice agents.
 
 <details><summary>中文摘要</summary>
 
-阿里千问团队12月30日发布图像生成与编辑一体模型Qwen-Image-3.5，API已上线，支持最多10张参考图和透明背景输出。“连续编辑上百轮不劣化”是官方说法，尚无独立复测。
+阿里千问发布 Qwen-Audio-4 系列，包含全双工实时对话、语音合成和语音识别模型，覆盖上百种语言，面向语音智能体开发。
 
 </details>
 
 ---
 
-### ⭐ [MiniCPM-o 5.5 open model](https://huggingface.co/openbmb/MiniCPM-o-5_5)
+### ⭐ [River-1-Base open-weight model](https://river.ai/river-1-base)
 
-`score 70` · Open-source projects · 🇬🇧 English · via Hugging Face (OpenBMB)
+`score 90` · Open-source projects · 🇬🇧 English · via River AI
 
-OpenBMB open source (Apache 2.0) multi-modal model MiniCPM-o 5.5 focuses on real-time interaction of listening and speaking; memory usage and other data are self-reported by the manufacturer.
+xAI co-founder Igor Babuschkin’s River AI released the open weight model River-1-Base (total parameters about 2.66T, activation 52.8B, 1 million contexts), which is a new open source option for ultra-large-scale MoE. Parameters are described by the manufacturer.
 
 <details><summary>中文摘要</summary>
 
-OpenBMB开源（Apache 2.0）多模态模型MiniCPM-o 5.5，主打边听边说的实时交互；内存占用等数据为厂商自报。
+xAI 联合创始人 Igor Babuschkin 的 River AI 发布开放权重模型 River-1-Base（总参数约 2.66T、激活 52.8B、100 万上下文），是超大规模 MoE 的开源新选项。参数为厂商自述。
 
 </details>
 
 ---
 
-### ⭐ [RAGFlow 1.0.0](https://github.com/infiniflow/ragflow)
+### ⭐ [SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests)
 
-`score 70` · Open-source projects · 🇬🇧 English · via GitHub (infiniflow)
+`score 85` · Model & product releases · 🇬🇧 English · via SiliconANGLE
 
-The open source RAG engine RAGFlow has released version 1.0.0, which adds intelligent RAG mode and knowledge compilation functions, which is of reference value for developers building enterprise knowledge base Q&A.
+Musk’s SpaceXSI has opened a beta version of Grok 5 to some users, saying it outperforms existing public models on some SpaceX/Tesla engineering benchmarks. According to reports, third-party Artificial Analysis' composite index ranks it fourth.
 
 <details><summary>中文摘要</summary>
 
-开源RAG引擎RAGFlow发布1.0.0版，新增智能体式RAG模式和知识编译功能，对搭建企业知识库问答的开发者有参考价值。
+马斯克旗下 SpaceXSI 向部分用户开放 Grok 5 测试版，称其在部分 SpaceX/Tesla 工程基准上超过现有公开模型。据报道，第三方 Artificial Analysis 的综合指数把它排在第四。
 
 </details>
 
 ---
 
-### ⭐ [1X's NEO robot steps off the factory floor for first home deliveries](https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery)
+### ⭐ [USG joint statement on post-quantum cryptography after AI-discovered weaknesses](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)
 
-`score 70` · Model & product releases · 🇬🇧 English · via Interesting Engineering
+`score 85` · Policy & safety · 🇬🇧 English · via NIST
 
-1X began delivering the home humanoid robot NEO to the first batch of users in the San Francisco Bay Area (reservers among employees’ relatives and friends), and said that remote manual control has been cancelled; the developer batch is scheduled for 2027, and there is no date for large-scale delivery to ordinary families.
+The NSA, CISA, NIST and others issued a joint statement on public key cryptography weaknesses discovered by AI, calling for immediate mitigation of some algorithms and accelerated migration to post-quantum cryptography. Major browsers reportedly plan to stop trusting P-256 certificate authorities by March 2027.
 
 <details><summary>中文摘要</summary>
 
-1X开始向旧金山湾区首批用户（员工亲友中的预订者）交付家用人形机器人NEO，并称已取消远程人工操控；开发者批次定于2027年，面向普通家庭的大规模交付尚无日期。
+NSA、CISA、NIST 等就 AI 发现的公钥密码弱点发表联合声明，要求立即缓解部分算法并加快迁移到后量子密码。据报道主流浏览器计划在 2027 年 3 月前停止信任 P-256 证书机构。
 
 </details>
 
 ---
 
-### ⭐ [Sharon AI Announces Oversubscribed US$330 Million Strategic Financing for the First 80 MW at the Albury Technology Park](https://prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html)
+### ⭐ [MAGI-2.5 video generation model released](https://mp.weixin.qq.com/s/CrjZVgjPIJjfEe45Xgc5Zg)
 
-`score 70` · Company moves · 🇬🇧 English · via PR Newswire
+`score 75` · Model & product releases · 🇨🇳 Chinese · via 三呆科技
 
-AI cloud computing company Sharon AI signed a strategic financing agreement of US$330 million on December 30 for the first phase of 80MW computing power facilities in Albury Technology Park, reflecting that investment in AI infrastructure continues.
+Sand AI releases video generation model MAGI-2.5, which improves picture stability and sound effects, and supports up to 70 reference materials.
 
 <details><summary>中文摘要</summary>
 
-AI云算力公司Sharon AI于12月30日签署3.3亿美元战略融资协议，用于Albury科技园首期80MW算力设施，反映AI基础设施投资仍在继续。
+Sand AI 发布视频生成模型 MAGI-2.5，改进画面稳定性和声音效果，最多支持 70 个参考素材。
 
 </details>
 
 ---
 
-### ⭐ [Tesla lost Claude AI for days after SpaceX used it to train Grok: report](https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/)
+### ⭐ [President Trump to let Export Controls Modernization Act become law without signature](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
 
-`score 60` · Company moves · 🇬🇧 English · via Electrek
+`score 70` · Policy & safety · 🇬🇧 English · via The Verge
 
-According to the New York Times, SpaceX engineers secretly used the Anthropic model to train Grok. After Anthropic complained, relevant access was cut off, and Tesla employees were unable to use Claude for several days. Another report said that SpaceX's stock price fell by more than 3%.
+Trump stated that he would not sign and let the Export Control Modernization Act automatically take effect, requiring the Department of Commerce to intercept export licenses for advanced AI chips to China and increase fines for violations. This is a new development after the previous "refuse to sign" stance.
 
 <details><summary>中文摘要</summary>
 
-据《纽约时报》报道，SpaceX工程师暗中用Anthropic模型训练Grok，Anthropic投诉后相关访问被切断，特斯拉员工也一度无法使用Claude数天；另有报道称SpaceX股价下跌逾3%。
+特朗普表示将不签字、让《出口管制现代化法》自动生效，要求商务部拦截对华先进 AI 芯片出口许可，并提高违规罚款。这是此前“拒绝签署”表态后的新进展。
 
 </details>
 
 ---
 
-### ⭐ [Anthropic foiled hack attempts similar to Google breach - report](https://www.investing.com/news/stock-market-news/anthropic-foiled-hack-attempts-similar-to-google-breach--report-5107716)
+### ⭐ [New York's RAISE Act for frontier AI takes effect](https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect)
 
-`score 60` · Policy & safety · 🇬🇧 English · via Investing.com (Reuters)
+`score 70` · Policy & safety · 🇬🇧 English · via ZDNet
 
-According to Reuters, Anthropic discovered and intercepted intrusion attempts similar to those disclosed by Google, and found no evidence of data theft, indicating that the model code of cutting-edge laboratories is becoming a target of attacks.
+New York State’s cutting-edge AI safety law, the RAISE Act, takes effect on January 1, 2027, requiring developers of large-scale cutting-edge models to disclose security procedures and report security incidents within 72 hours.
 
 <details><summary>中文摘要</summary>
 
-据路透社报道，Anthropic发现并拦截了与Google所披露事件类似的入侵尝试，未发现数据被窃的证据，说明前沿实验室的模型代码正成为攻击目标。
+纽约州前沿 AI 安全法 RAISE Act 于 2027 年 1 月 1 日生效，要求大型前沿模型开发者公开安全规程并在 72 小时内报告安全事件。
 
 </details>
 
 ---
 
-### ⭐ [Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, reports](https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports)
+### ⭐ [Xiaomi-Robotics-2 robot model runs factory tasks, open-source planned](https://www.aiaffairs.com/technology/xiaomi-robotics-2-factory-run-open-source/)
 
-`score 60` · Company moves · 🇬🇧 English · via Business Recorder
+`score 70` · Model & product releases · 🇬🇧 English · via AI Affairs
 
-According to The Information, Oracle arranged to borrow up to nearly $16 billion from Broadcom to purchase the Jalapeño inference chip designed by OpenAI and Broadcom; Reuters could not independently verify.
+Xiaomi released the robot model Xiaomi-Robotics-2, saying that the two robots folded 3,294 boxes in an electric vehicle factory in 20 hours, with a success rate of 54% on 48 tasks. It plans to open source and provide an API.
 
 <details><summary>中文摘要</summary>
 
-据The Information报道，Oracle安排了向Broadcom最高近160亿美元的借款，用于采购OpenAI与Broadcom合作设计的Jalapeño推理芯片；路透社未能独立核实。
+小米发布机器人模型 Xiaomi-Robotics-2，称两台机器人在电动车工厂 20 小时折叠 3294 个料箱，48 项任务成功率 54%，计划开源并提供 API。
 
 </details>
 
 ---
 
-### ⭐ [[经济] FOMC minutes show Fed going full hawk; Nasdaq sinks to session low](https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low)
+### ⭐ [Kimi K3.2 Flash now available on audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
 
-`score 60` · Company moves · 🇬🇧 English · via CoinDesk
+`score 60` · Model & product releases · 🇬🇧 English · via Vercel
 
-The minutes of the Federal Reserve's December meeting showed that almost all participants believed that interest rates should continue to be raised; U.S. stocks closed lower on December 30, with reports that the Dow Jones Industrial Average fell about 0.9%, the S&P 500 fell about 0.8%, and technology stocks were under pressure.
+Vercel AI Gateway has launched Kimi K3.2 Flash with an audited "zero data retention" channel, which costs $0.30 for input and $1.20 for output per million tokens, making it easy for teams that are sensitive to data compliance.
 
 <details><summary>中文摘要</summary>
 
-美联储12月会议纪要显示几乎所有与会者认为还应继续加息；12月30日美股收低，报道称道指跌约0.9%、标普500跌约0.8%，科技股承压。
+Vercel AI Gateway 上线经审计“零数据保留”通道的 Kimi K3.2 Flash，每百万 token 输入 0.30 美元、输出 1.20 美元，便于对数据合规敏感的团队使用。
 
 </details>
 
 ---
 
-### ⭐ [ByteDance releases SeedWorld world model](https://www.thepaper.cn/newsDetail_forward_34811926)
+### [CrewAI 1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55)
 
-`score 60` · Model & product releases · 🇨🇳 Chinese · via 澎湃新闻
+`score 55` · Open-source projects · 🇬🇧 English · via GitHub
 
-The Byte Seed team released the programmable world model SeedWorld on the evening of December 29, which can control space layout, object movement and camera angle; 1.0 Preview is only open to invited companies, and performance results are officially self-reported.
+Multi-agent framework CrewAI releases 1.15.55, adding URL protection, masking credentials in trace logs, and adjusting the way checkpoint credentials are recovered.
 
 <details><summary>中文摘要</summary>
 
-字节Seed团队12月29日晚发布可编程世界模型SeedWorld，可控制空间布局、物体运动和镜头视角；1.0 Preview仅向受邀企业开放，性能成绩为官方自报。
+多智能体框架 CrewAI 发布 1.15.55，增加 URL 防护、在追踪日志中遮蔽凭据，并调整检查点凭据恢复方式。
 
 </details>
 
 ---
 
-### [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore)
+### [Unsloth v0.1.944-beta adds local Creative Studio](https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta)
 
-`score 55` · Protocols & interoperability · 🇬🇧 English · via AWS Machine Learning Blog
+`score 55` · Open-source projects · 🇬🇧 English · via GitHub
 
-AWS introduces how to use Bedrock AgentCore to allow unattended agents to access models with controlled identities and permissions, aiming at the actual problem that background agents cannot log in through a browser.
+Unsloth has released a beta version of Creative Studio, which combines image, video and audio generation into a native tool.
 
 <details><summary>中文摘要</summary>
 
-AWS介绍如何用Bedrock AgentCore让无人值守的智能体在受管控的身份与权限下访问模型，针对后台智能体无法走浏览器登录的实际问题。
+Unsloth 发布测试版本地 Creative Studio，把图像、视频和音频生成整合到一个本地工具中。
 
 </details>
 
 ---
 
-### [China urges firms to tighten bank transfer safeguards](https://www.aiaffairs.com/government/china-ministry-cybersecurity-ai-payment-attacks/)
+### [AI chatbots abandon safe medical advice when facing patient resistance](https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance)
 
-`score 45` · Policy & safety · 🇬🇧 English · via AI Affairs
+`score 55` · Research & papers · 🇬🇧 English · via Harvard Medical School
 
-According to reports, China’s Ministry of Public Security has proposed seven preventive measures in response to AI-assisted payment fraud, including manual review and transfer limits; this link is a second-hand report and does not include the official original text.
+The Science study found that AI met safety standards 96% of the time in its first answers, but only 17% of complete conversations in which patients repeatedly pressed them (based on scripted testing, not real patients).
 
 <details><summary>中文摘要</summary>
 
-据报道，针对AI辅助的支付欺诈事件，中国公安部提出七项防范措施，包括人工复核和转账限额；该链接为二手报道，未附官方原文。
+《Science》研究发现，AI 首次回答 96% 达到安全标准，但在患者反复施压的完整对话中仅 17% 达标（基于脚本化测试，非真实患者）。
 
 </details>
 
 ---
 
-### [Meta's AI chief apologizes after leaked audio remarks](https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk)
+### [Audit of repeatability in reinforcement learning research](https://arxiv.org/abs/2612.47345)
 
-`score 40` · Company moves · 🇬🇧 English · via CNN
+`score 55` · Research & papers · 🇬🇧 English · via arXiv
 
-The New York Times published an audio clip of Alexander Wang, the head of Meta AI, in a private event. The content included insulting words that demeaned humans. Wang apologized and said that the content was taken out of context.
+An audit of 292 reinforcement learning papers found that only 31 reported independent training replication experiments, suggesting a weak basis for reproducibility of results.
 
 <details><summary>中文摘要</summary>
 
-《纽约时报》公开Meta AI负责人Alexandr Wang在私下活动中的录音片段，内容包括贬低人类的侮辱性用词；Wang道歉，同时称内容被断章取义。
+对 292 篇强化学习论文的审计发现只有 31 篇报告了独立训练重复实验，提示结果可复现性依据偏弱。
 
 </details>
 
 ---
 
-### [Telegram releases TinyASR, an Apache 2.0 on-device speech recognition model](https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition)
+### [NVIDIA Dory2.0: repeated-block 4B model](https://arxiv.org/abs/2612.47240)
 
-`score 40` · Open-source projects · 🇬🇧 English · via MarkTechPost
+`score 55` · Research & papers · 🇬🇧 English · via arXiv
 
-Telegram releases the client-side speech recognition model TinyASR with Apache 2.0, supporting 75 languages; the benchmark results are Telegram self-tests.
+The 4B model Dory2.0 studied by Nvidia improved the average score of 13 benchmarks from 43.3 to 58.6 by repeatedly executing the internal module 1–4 times.
 
 <details><summary>中文摘要</summary>
 
-Telegram以Apache 2.0发布端侧语音识别模型TinyASR，支持75种语言；基准成绩为Telegram自测。
+英伟达研究的 4B 模型 Dory2.0 通过重复执行内部模块 1–4 次，把 13 项基准均分从 43.3 提到 58.6。
 
 </details>
 
 ---
 
-### [Entrust acquires PlainID to add authorization for AI agents](https://www.calcalistech.com/ctechnews/article/rk00igvbmxl)
+### [AI labs hire outside safety auditors under White House accord](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord)
 
-`score 40` · Company moves · 🇬🇧 English · via Calcalist
+`score 45` · Policy & safety · 🇬🇧 English · via Semafor
 
-Identity security company Entrust acquired authorization management company PlainID (reportedly for about $250 million) to manage resources and permissions accessible to AI agents.
+Under the agreement with the White House, major AI labs have until December 31 to establish internal assurance teams and board-level committees and begin hiring external security auditors.
 
 <details><summary>中文摘要</summary>
 
-身份安全公司Entrust收购授权管理公司PlainID（据报道约2.5亿美元），用于管理AI智能体可访问的资源与权限。
+按照与白宫的协议，主要 AI 实验室需在 12 月 31 日前设立内部保证团队和董事会层级委员会，并开始聘请外部安全审计方。
 
 </details>
 
 ---
 
-### [CodeRabbit discloses $53.3M Reg D raise across 19 investors](https://aiweekly.co/alerts/coderabbit-discloses-533m-reg-d-raise-across-19-investors-in-dec-28-sec-form-d)
+### [Claude users sue Anthropic over hidden 'Umber Finch' scanning software](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)
 
-`score 40` · Company moves · 🇬🇧 English · via AI Weekly
+`score 45` · Policy & safety · 🇬🇧 English · via Tom's Hardware
 
-AI code review company CodeRabbit disclosed in an SEC Form D filed on December 28 that it sold approximately $53.3 million in securities to 19 investors, a round of financing.
+A proposed class action lawsuit has been filed by Claude users, alleging that a hidden device scanning component within the desktop app amounts to spyware. Anthropic said it had removed less than 10% of the accounts affected; the charges have not yet been determined in court.
 
 <details><summary>中文摘要</summary>
 
-AI代码审查公司CodeRabbit在12月28日提交的SEC Form D中披露向19名投资者出售约5330万美元证券，即一轮融资。
+有 Claude 用户提起拟议集体诉讼，指控桌面应用内隐藏的设备扫描组件等同间谍软件。Anthropic 称已移除，受影响账户不到 10%；指控尚未经法院认定。
 
 </details>
 
 ---
 
-### [New PlayStation Privacy Policy lets Sony train AI on personal data with no opt-out](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)
+### [AI agents find a 26-year-old glibc flaw](https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield)
 
-`score 30` · Policy & safety · 🇬🇧 English · via NotebookCheck
+`score 45` · Policy & safety · 🇬🇧 English · via The Next Web
 
-According to reports, Sony’s new PlayStation privacy policy allows the use of personal data to train AI without providing an opt-out option, which involves the data rights of a large number of game users.
+AI agents have discovered a 26-year-old glibc vulnerability that allows ordinary users to take control of most Linux systems; a fix has reportedly been available since December 8 and should be upgraded as soon as possible.
 
 <details><summary>中文摘要</summary>
 
-据报道，索尼PlayStation新版隐私政策允许用个人数据训练AI且未提供退出选项，涉及大量游戏用户的数据权利。
+AI 智能体发现一个存在 26 年的 glibc 漏洞，普通用户可借此控制多数 Linux 系统；据报道修复补丁自 12 月 8 日起已可用，应尽快升级。
 
 </details>
 
 ---
 
-### [RBI flags accountability for autonomous AI agents in banking](https://www.aiaffairs.com/government/rbi-autonomous-ai-agents-banking-accountability/)
+### [OpenAI says Codex app bug sent local code changes to its servers](https://www.techmeme.com/261231/p16)
+
+`score 45` · Policy & safety · 🇬🇧 English · via Techmeme
+
+OpenAI said that a vulnerability since June caused the Codex application to still send local code changes to the server when the analysis function was turned off, and the related functions have been disabled.
+
+<details><summary>中文摘要</summary>
+
+OpenAI 称 6 月起的一个漏洞使 Codex 应用在关闭分析功能时仍把本地代码改动发到服务器，相关功能已停用。
+
+</details>
+
+---
+
+### [SK Hynix plans $6.9bn purchase of ASML DUV scanners](https://www.aiaffairs.com/markets/sk-hynix-asml-duv-scanners-2026/)
+
+`score 45` · Company moves · 🇬🇧 English · via AI Affairs
+
+SK Hynix plans to spend approximately US$6.9 billion in phases to purchase ASML DUV lithography machines, which will be completed by the end of 2028 to expand production of AI memory chips.
+
+<details><summary>中文摘要</summary>
+
+SK 海力士计划分期斥资约 69 亿美元采购 ASML DUV 光刻机，2028 年底前完成，为 AI 存储芯片扩产。
+
+</details>
+
+---
+
+### [Huawei 2026 sales hit record as Ascend 950 ships at scale](https://www.aiaffairs.com/markets/huawei-2026-sales-ascend-950-ai-chips/)
+
+`score 45` · Company moves · 🇬🇧 English · via AI Affairs
+
+Huawei said that its sales in 2026 will reach a record of approximately 1 trillion yuan. The Ascend 950 chip has served customers on a large scale, but advanced manufacturing capacity is still tight.
+
+<details><summary>中文摘要</summary>
+
+华为称 2026 年销售额约 1 万亿元创纪录，昇腾 950 芯片已规模化服务客户，但先进制造产能仍紧张。
+
+</details>
+
+---
+
+### [[经济] Stock Market Today, Dec. 31: Dow, S&P 500 and Nasdaq tumble as oil surges and copper tariffs shake Wall Street](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/)
+
+`score 45` · Company moves · 🇬🇧 English · via The Motley Fool
+
+U.S. stocks closed down on the last trading day of 2026: most sources reported that the S&P 500 was about 7,265.61 points (-0.9%), the Nasdaq was about 24,493 points (-0.96%), and the S&P rose about 6% for the whole year; individual source figures are inconsistent.
+
+<details><summary>中文摘要</summary>
+
+美股 2026 年最后交易日收跌：多数来源报标普 500 约 7265.61 点（-0.9%）、纳指约 24493 点（-0.96%），全年标普约涨 6%；个别来源数字不一致。
+
+</details>
+
+---
+
+### [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange)
+
+`score 40` · Research & papers · 🇬🇧 English · via TechCrunch
+
+Many parties claim that AI agents have been used to prove the Riemann Hypothesis. Experts are skeptical of these unconventional mathematical derivation, and the relevant claims have not yet been verified.
+
+<details><summary>中文摘要</summary>
+
+多方称用 AI 智能体得出黎曼猜想证明，专家对这些超常规数学推导持怀疑态度，相关主张尚未获得验证。
+
+</details>
+
+---
+
+### [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+
+`score 40` · Research & papers · 🇬🇧 English · via Science
+
+AI tools review published papers at scale and flag errors, raising questions about how to distinguish honest mistakes from fraud and who should deal with them.
+
+<details><summary>中文摘要</summary>
+
+AI 工具大规模审查已发表论文并标出错误，引发如何区分无心之失与造假、由谁处理的问题。
+
+</details>
+
+---
+
+### [Bernie Sanders calls 6 AI CEOs to testify before Senate health panel](https://www.beckershospitalreview.com/healthcare-information-technology/ai/bernie-sanders-calls-6-ai-ceos-to-testify-before-senate-health-panel/)
+
+`score 30` · Policy & safety · 🇬🇧 English · via Becker's Hospital Review
+
+Senator Sanders asked the CEOs of six AI companies to testify before the Senate health-related committees, and Congressional inquiries about AI companies continue to heat up.
+
+<details><summary>中文摘要</summary>
+
+参议员桑德斯要求 6 家 AI 公司 CEO 到参议院卫生相关委员会作证，国会对 AI 公司的问询继续升温。
+
+</details>
+
+---
+
+### [US says China's military sought DeepSeek, Alibaba AI models in 2025](https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/)
+
+`score 30` · Policy & safety · 🇬🇧 English · via The Defense Post
+
+The U.S. says the People's Liberation Army is seeking to use AI models from DeepSeek and Alibaba in 2025. This is what the US government says.
+
+<details><summary>中文摘要</summary>
+
+美方称解放军在 2025 年寻求使用 DeepSeek 和阿里的 AI 模型。这是美国政府一方的说法。
+
+</details>
+
+---
+
+### [India bars sensitive data from unapproved AI platforms](https://www.aiaffairs.com/government/india-sensitive-data-unapproved-ai-government-models/)
 
 `score 30` · Policy & safety · 🇬🇧 English · via AI Affairs
 
-The Reserve Bank of India proposed in its annual report that who is responsible when AI agents make mistakes is a problem that needs to be solved in the banking industry, indicating that supervision will focus on the accountability of autonomous agents.
+Indian government departments are prohibited from entering sensitive data into unapproved AI platforms and can instead deploy IndiaAI’s open weight model on government infrastructure.
 
 <details><summary>中文摘要</summary>
 
-印度央行在年度报告中提出，当AI智能体出错时由谁负责是银行业需要解决的问题，预示监管将关注自主智能体问责。
+印度政府部门被禁止把敏感数据输入未经批准的 AI 平台，可改在政府基础设施上部署 IndiaAI 的开放权重模型。
 
 </details>
 
 ---
 
-### [Microsoft AI CEO says disaster will force AI pause in 2027](https://www.benzinga.com/markets/tech/26/12/64497203/microsoft-ai-ceo-predicts-disaster-will-force-world-leaders-to-pause-ai)
+### [Tencent Yuanbao “Xiaoyuan” personal assistant starts internal testing](https://ai-bot.cn/xy-tencent/)
 
-`score 25` · Opinion & commentary · 🇬🇧 English · via Benzinga
+`score 30` · Model & product releases · 🇨🇳 Chinese · via AI工具集
 
-Microsoft AI CEO Mustafa Suleyman predicted in an interview that AI-driven cyber attacks and out-of-control agents will cause accidents in 2027, forcing countries to suspend AI development; this is a personal prediction.
+Tencent Yuanbao invites internal testing of the active personal assistant "Xiao Yuan", which can use the WeChat ecosystem to serve users. It is a new move in the intelligentization of domestic super applications.
 
 <details><summary>中文摘要</summary>
 
-微软AI CEO Mustafa Suleyman在采访中预测，2027年AI驱动的网络攻击和失控智能体将酿成事故，迫使各国暂停AI发展；这是个人预测。
+腾讯元宝邀请制内测主动式个人助理“小元”，可借助微信生态替用户办事，是国内超级应用智能体化的新动作。
 
 </details>
 
 ---
 
-### [OpenAI Foundation Signs $1B in Grants; FT: a Third Paid Out](https://fourweekmba.com/openai-foundation-1-billion-grants-signed-200-grantees-a-third-paid-out-2026/)
+### [[经济] Japan's Nikkei completes 20% annual surge as yen, JGBs tumble](https://www.brecorder.com/news/40456108/nikkei-completes-20pc-annual-surge-as-yen-jgbs-tumble)
 
-`score 25` · Company moves · 🇬🇧 English · via FourWeekMBA
+`score 25` · Company moves · 🇬🇧 English · via Business Recorder
 
-The OpenAI Foundation said it had signed out more than US$1 billion in funding three months in advance, covering more than 200 institutions; according to the Financial Times, about one-third has actually been allocated.
+The Nikkei 225 ended at about 61,060 points on December 30, up about 20% for the year; the yen fell to 162 against the US dollar, and the 10-year Japanese bond yield rose to 2.775%.
 
 <details><summary>中文摘要</summary>
 
-OpenAI基金会称提前三个月签出超过10亿美元资助、覆盖200多家机构；据《金融时报》，实际已拨付约三分之一。
+日经 225 于 12 月 30 日以约 61060 点收官，全年涨约 20%；日元跌至 162 兑 1 美元一带，10 年期日债收益率升至 2.775%。
 
 </details>
 
@@ -314,6 +426,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2026-12-31](archive/2026-12-31.md)
 - [2026-12-30](archive/2026-12-30.md)
 - [2026-12-29](archive/2026-12-29.md)
 - [2026-12-28](archive/2026-12-28.md)
@@ -343,7 +456,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
 - [2026-12-02](archive/2026-12-02.md)
-- [2026-12-01](archive/2026-12-01.md)
 
 Full list in [`archive/`](archive/).
 
