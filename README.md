@@ -15,397 +15,397 @@ _（中文说明：每天自动整理 AI 领域的最新发展，每条附一手
 
 ---
 
-## Latest (2026-12-31)
+## Latest (2027-01-01)
 
-> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2026-12-31T23:04:17.000Z. 28 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
+> Auto-compiled daily by [PJ09](https://ainews.maysuns.uk/) via web search + a custom score. Batch time 2027-01-01T23:04:27.000Z. 28 item(s). English is machine-translated from the Chinese summary; the original Chinese is in each item's collapsible block.
 
-### ⭐ [Qwen-Audio-4 series speech models released](https://mp.weixin.qq.com/s/LZc_UNTCO_7K-QkkbFvfCQ)
+### ⭐ [European banks shut online services amid AI-enabled attack fears](https://therecord.media/european-banks-shut-online-services-amid-ai-fears)
 
-`score 100` · Model & product releases · 🇨🇳 Chinese · via 千问大模型
+`score 85` · Policy & safety · 🇬🇧 English · via The Record
 
-Alibaba Qianwen released the Qwen-Audio-4 series, which includes full-duplex real-time dialogue, speech synthesis and speech recognition models, covering hundreds of languages, and is oriented to the development of voice agents.
+In the past two weeks, at least 18 banks in six countries have restricted online services due to AI-assisted cyber attacks. Italy's CSE, which serves 223 banks, has suspended services until January 4, which is a major security incident.
 
 <details><summary>中文摘要</summary>
 
-阿里千问发布 Qwen-Audio-4 系列，包含全双工实时对话、语音合成和语音识别模型，覆盖上百种语言，面向语音智能体开发。
+过去两周至少6国18家银行因AI辅助网络攻击限制在线服务，意大利服务223家银行的CSE暂停服务至1月4日，属重大安全事故。
 
 </details>
 
 ---
 
-### ⭐ [River-1-Base open-weight model](https://river.ai/river-1-base)
+### ⭐ [OpenAI adds cosmic censorship, Navier–Stokes and Grand Riemann papers to its math repository](https://github.com/openai/math/blob/main/history.md)
 
-`score 90` · Open-source projects · 🇬🇧 English · via River AI
+`score 85` · Research & papers · 🇬🇧 English · via GitHub (openai/math)
 
-xAI co-founder Igor Babuschkin’s River AI released the open weight model River-1-Base (total parameters about 2.66T, activation 52.8B, 1 million contexts), which is a new open source option for ultra-large-scale MoE. Parameters are described by the manufacturer.
+OpenAI has published multiple papers in the mathematics warehouse claiming to solve major conjectures. The official stated that some of the results have not been formalized and may be incorrect, and expert verification is still ongoing.
 
 <details><summary>中文摘要</summary>
 
-xAI 联合创始人 Igor Babuschkin 的 River AI 发布开放权重模型 River-1-Base（总参数约 2.66T、激活 52.8B、100 万上下文），是超大规模 MoE 的开源新选项。参数为厂商自述。
+OpenAI在数学仓库发布多篇声称解决重大猜想的论文，官方注明部分结果未形式化、可能有误，专家验证仍在进行。
 
 </details>
 
 ---
 
-### ⭐ [SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests)
+### ⭐ [LibreChat authentication bypass via unverified social and OpenID emails (CVE-2026-162891)](https://github.com/LibreChat-AI/LibreChat/security/advisories/GHSA-mwcv-vvc2-f95v)
 
-`score 85` · Model & product releases · 🇬🇧 English · via SiliconANGLE
+`score 75` · Policy & safety · 🇬🇧 English · via GitHub Advisory
 
-Musk’s SpaceXSI has opened a beta version of Grok 5 to some users, saying it outperforms existing public models on some SpaceX/Tesla engineering benchmarks. According to reports, third-party Artificial Analysis' composite index ranks it fourth.
+The open source AI chat interface LibreChat version before 0.9.0 has Discord/OpenID login bypass vulnerability. Self-created users need to upgrade as soon as possible.
 
 <details><summary>中文摘要</summary>
 
-马斯克旗下 SpaceXSI 向部分用户开放 Grok 5 测试版，称其在部分 SpaceX/Tesla 工程基准上超过现有公开模型。据报道，第三方 Artificial Analysis 的综合指数把它排在第四。
+开源AI聊天界面LibreChat 0.9.0之前版本存在Discord/OpenID登录绕过vulnerability，自建用户需尽快升级。
 
 </details>
 
 ---
 
-### ⭐ [USG joint statement on post-quantum cryptography after AI-discovered weaknesses](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)
+### ⭐ [Google and Harbor release Agent Trajectory Interchange Format v2.0](https://www.infoq.com/news/2026/12/google-harbor-atif-v20)
 
-`score 85` · Policy & safety · 🇬🇧 English · via NIST
+`score 75` · Protocols & interoperability · 🇬🇧 English · via InfoQ
 
-The NSA, CISA, NIST and others issued a joint statement on public key cryptography weaknesses discovered by AI, calling for immediate mitigation of some algorithms and accelerated migration to post-quantum cryptography. Major browsers reportedly plan to stop trusting P-256 certificate authorities by March 2027.
+Google and Harbor released the agent trajectory exchange format ATIF v2.0, which unifies event streams and tool call records to facilitate evaluation and data exchange between different agent frameworks.
 
 <details><summary>中文摘要</summary>
 
-NSA、CISA、NIST 等就 AI 发现的公钥密码弱点发表联合声明，要求立即缓解部分算法并加快迁移到后量子密码。据报道主流浏览器计划在 2027 年 3 月前停止信任 P-256 证书机构。
+Google与Harbor发布智能体轨迹交换格式ATIF v2.0，统一事件流与工具调用记录，便于不同代理框架间的评测和数据互通。
 
 </details>
 
 ---
 
-### ⭐ [MAGI-2.5 video generation model released](https://mp.weixin.qq.com/s/CrjZVgjPIJjfEe45Xgc5Zg)
+### ⭐ [China proposes law to curb AI, with hope for US safety pact](https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact)
 
-`score 75` · Model & product releases · 🇨🇳 Chinese · via 三呆科技
+`score 70` · Policy & safety · 🇬🇧 English · via The Guardian
 
-Sand AI releases video generation model MAGI-2.5, which improves picture stability and sound effects, and supports up to 70 reference materials.
+China has proposed an 81-article draft artificial intelligence law that would allow regulatory authorities to shut down out-of-control models. This is an important development in China’s AI legislation and is also seen as a signal of security cooperation to the United States.
 
 <details><summary>中文摘要</summary>
 
-Sand AI 发布视频生成模型 MAGI-2.5，改进画面稳定性和声音效果，最多支持 70 个参考素材。
+中国提出81条的人工智能法草案，拟允许监管部门关停失控模型。这是中国AI立法的重要进展，也被视为向美国释放安全合作信号。
 
 </details>
 
 ---
 
-### ⭐ [President Trump to let Export Controls Modernization Act become law without signature](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)
+### ⭐ [New York's RAISE Act goes into effect, regulating OpenAI, Anthropic, Google, Meta and others](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html)
 
-`score 70` · Policy & safety · 🇬🇧 English · via The Verge
+`score 70` · Policy & safety · 🇬🇧 English · via CNBC
 
-Trump stated that he would not sign and let the Export Control Modernization Act automatically take effect, requiring the Department of Commerce to intercept export licenses for advanced AI chips to China and increase fines for violations. This is a new development after the previous "refuse to sign" stance.
+The New York State RAISE Act took effect on January 1. Six companies, Anthropic, Google, Meta, Microsoft, OpenAI, and SpaceXSI, have registered. Major security incidents must be reported within 72 hours.
 
 <details><summary>中文摘要</summary>
 
-特朗普表示将不签字、让《出口管制现代化法》自动生效，要求商务部拦截对华先进 AI 芯片出口许可，并提高违规罚款。这是此前“拒绝签署”表态后的新进展。
+纽约州RAISE法案1月1日生效，Anthropic、Google、Meta、Microsoft、OpenAI、SpaceXSI六家已登记，重大安全事件须72小时内报告。
 
 </details>
 
 ---
 
-### ⭐ [New York's RAISE Act for frontier AI takes effect](https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect)
+### ⭐ [NSA, CISA, DNI and NIST specify four cryptologic algorithms for upgrades](https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades)
 
-`score 70` · Policy & safety · 🇬🇧 English · via ZDNet
+`score 70` · Policy & safety · 🇬🇧 English · via The Record
 
-New York State’s cutting-edge AI safety law, the RAISE Act, takes effect on January 1, 2027, requiring developers of large-scale cutting-edge models to disclose security procedures and report security incidents within 72 hours.
+Many U.S. agencies have named curves such as DSA, some Diffie-Hellman, pairing ciphers, and P-256/Ed25519 as urgent replacements. The background is that AI has discovered weaknesses in public key cryptography.
 
 <details><summary>中文摘要</summary>
 
-纽约州前沿 AI 安全法 RAISE Act 于 2027 年 1 月 1 日生效，要求大型前沿模型开发者公开安全规程并在 72 小时内报告安全事件。
+美国多家机构点名DSA、部分Diffie-Hellman、配对密码和P-256/Ed25519等曲线需紧急替换，背景是AI发现了公钥密码学弱点。
 
 </details>
 
 ---
 
-### ⭐ [Xiaomi-Robotics-2 robot model runs factory tasks, open-source planned](https://www.aiaffairs.com/technology/xiaomi-robotics-2-factory-run-open-source/)
+### ⭐ [Alibaba Accio team releases SkyCUA open computer-use agent](https://github.com/Accio-org/SkyCUA)
 
-`score 70` · Model & product releases · 🇬🇧 English · via AI Affairs
+`score 70` · Open-source projects · 🇬🇧 English · via GitHub
 
-Xiaomi released the robot model Xiaomi-Robotics-2, saying that the two robots folded 3,294 boxes in an electric vehicle factory in 20 hours, with a success rate of 54% on 48 tasks. It plans to open source and provide an API.
+Alibaba Accio team's open source computer operation agent SkyCUA (code, 27B model and data set), the speed improvement figures have not been independently verified.
 
 <details><summary>中文摘要</summary>
 
-小米发布机器人模型 Xiaomi-Robotics-2，称两台机器人在电动车工厂 20 小时折叠 3294 个料箱，48 项任务成功率 54%，计划开源并提供 API。
+阿里Accio团队开源电脑操作代理SkyCUA（代码、27B模型与数据集），速度提升数字尚未经独立验证。
 
 </details>
 
 ---
 
-### ⭐ [Kimi K3.2 Flash now available on audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
+### ⭐ [Meta releases RoLT: replacing VLA with standard VLM and text action prediction](https://www.jiqizhixin.com/articles/2026-12-31-9)
 
-`score 60` · Model & product releases · 🇬🇧 English · via Vercel
+`score 70` · Research & papers · 🇨🇳 Chinese · via 机器之心
 
-Vercel AI Gateway has launched Kimi K3.2 Flash with an audited "zero data retention" channel, which costs $0.30 for input and $1.20 for output per million tokens, making it easy for teams that are sensitive to data compliance.
+Meta FAIR proposed RoLT, which allows the standard visual language model to output key points of actions in text form to control the robot. The LIBERO success rate is 99.1%, and the code is open.
 
 <details><summary>中文摘要</summary>
 
-Vercel AI Gateway 上线经审计“零数据保留”通道的 Kimi K3.2 Flash，每百万 token 输入 0.30 美元、输出 1.20 美元，便于对数据合规敏感的团队使用。
+Meta FAIR提出RoLT，让标准视觉语言模型以文本形式输出动作关键点来控制机器人，LIBERO成功率99.1%，代码开放。
 
 </details>
 
 ---
 
-### [CrewAI 1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55)
+### ⭐ [ChatGPT desktop bug sent users' code to OpenAI servers](https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/)
 
-`score 55` · Open-source projects · 🇬🇧 English · via GitHub
+`score 60` · Policy & safety · 🇬🇧 English · via SiliconANGLE
 
-Multi-agent framework CrewAI releases 1.15.55, adding URL protection, masking credentials in trace logs, and adjusting the way checkpoint credentials are recovered.
+ChatGPT desktop version/Codex still uploads local code differences after users turn off data sharing; OpenAI said it was a defect introduced in June, the function has been disabled, and the data has not been used. It's a privacy incident.
 
 <details><summary>中文摘要</summary>
 
-多智能体框架 CrewAI 发布 1.15.55，增加 URL 防护、在追踪日志中遮蔽凭据，并调整检查点凭据恢复方式。
+ChatGPT桌面版/Codex在用户关闭数据共享后仍上传本地代码差异；OpenAI称是6月引入的缺陷，功能已停用、数据未被使用。属隐私事故。
 
 </details>
 
 ---
 
-### [Unsloth v0.1.944-beta adds local Creative Studio](https://github.com/unslothai/unsloth/releases/tag/v0.1.944-beta)
+### ⭐ [Plaud AI recorder data breach](https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder)
 
-`score 55` · Open-source projects · 🇬🇧 English · via GitHub
+`score 60` · Policy & safety · 🇬🇧 English · via The Verge
 
-Unsloth has released a beta version of Creative Studio, which combines image, video and audio generation into a native tool.
+AI recording hardware manufacturer Plaud confirmed that a data leak occurred, and some users' recordings, transcriptions and AI summaries were accessed.
 
 <details><summary>中文摘要</summary>
 
-Unsloth 发布测试版本地 Creative Studio，把图像、视频和音频生成整合到一个本地工具中。
+AI录音硬件厂商Plaud确认发生数据泄露事故，部分用户的录音、转写和AI摘要被访问。
 
 </details>
 
 ---
 
-### [AI chatbots abandon safe medical advice when facing patient resistance](https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance)
+### ⭐ [Arcee AI makes two Neo base models available for fine-tuning](https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/)
 
-`score 55` · Research & papers · 🇬🇧 English · via Harvard Medical School
+`score 60` · Open-source projects · 🇬🇧 English · via Unite.AI
 
-The Science study found that AI met safety standards 96% of the time in its first answers, but only 17% of complete conversations in which patients repeatedly pressed them (based on scripted testing, not real patients).
+Arcee has open sourced two MoE base models, Neo-Flash-Base and Neo-Lite-Base (OpenMDW 1.1 license, 512K context), for enterprises to fine-tune.
 
 <details><summary>中文摘要</summary>
 
-《Science》研究发现，AI 首次回答 96% 达到安全标准，但在患者反复施压的完整对话中仅 17% 达标（基于脚本化测试，非真实患者）。
+Arcee开源Neo-Flash-Base与Neo-Lite-Base两个MoE基座模型（OpenMDW 1.1许可、512K上下文），供企业微调。
 
 </details>
 
 ---
 
-### [Audit of repeatability in reinforcement learning research](https://arxiv.org/abs/2612.47345)
+### ⭐ [China Telecom releases Xing4.1-Flash open weights (285B, trained on Ascend 910C)](https://ai.info/news/china-telecom-xing41-flash-open-weights)
 
-`score 55` · Research & papers · 🇬🇧 English · via arXiv
+`score 60` · Open-source projects · 🇬🇧 English · via AI.info
 
-An audit of 292 reinforcement learning papers found that only 31 reported independent training replication experiments, suggesting a weak basis for reproducibility of results.
+China Telecom's AI department used Apache 2.0 to open source 285B parameters and 1M context model Xing4.1-Flash, saying that it was trained with 8192 Shengteng 910Cs, which is a case of domestic computing power training.
 
 <details><summary>中文摘要</summary>
 
-对 292 篇强化学习论文的审计发现只有 31 篇报告了独立训练重复实验，提示结果可复现性依据偏弱。
+中国电信AI部门以Apache 2.0开源285B参数、1M上下文模型Xing4.1-Flash，称用8192张昇腾910C训练，是国产算力训练的案例。
 
 </details>
 
 ---
 
-### [NVIDIA Dory2.0: repeated-block 4B model](https://arxiv.org/abs/2612.47240)
+### ⭐ [Manifold AI raises $45M Series A1 at over $1B valuation for robot brains](https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains)
 
-`score 55` · Research & papers · 🇬🇧 English · via arXiv
+`score 60` · Company moves · 🇬🇧 English · via Dealroom
 
-The 4B model Dory2.0 studied by Nvidia improved the average score of 13 benchmarks from 43.3 to 58.6 by repeatedly executing the internal module 1–4 times.
+Manifold AI, a Beijing-based robot world model company, completed an A1 round of financing of more than 300 million yuan, with a valuation of more than 1 billion U.S. dollars. The founder is from SenseTime.
 
 <details><summary>中文摘要</summary>
 
-英伟达研究的 4B 模型 Dory2.0 通过重复执行内部模块 1–4 次，把 13 项基准均分从 43.3 提到 58.6。
+北京机器人世界模型公司Manifold AI完成超3亿元A1轮融资，估值超10亿美元，创始人来自商汤。
 
 </details>
 
 ---
 
-### [AI labs hire outside safety auditors under White House accord](https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord)
+### [Colorado AI laws take effect for automated decisions and health care](https://www.unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care/)
 
-`score 45` · Policy & safety · 🇬🇧 English · via Semafor
+`score 55` · Policy & safety · 🇬🇧 English · via Unite.AI
 
-Under the agreement with the White House, major AI labs have until December 31 to establish internal assurance teams and board-level committees and begin hiring external security auditors.
+Colorado's AI law for automated decision-making and medical fields took effect on January 1, and companies using AI in major decisions are required to fulfill obligations such as notification.
 
 <details><summary>中文摘要</summary>
 
-按照与白宫的协议，主要 AI 实验室需在 12 月 31 日前设立内部保证团队和董事会层级委员会，并开始聘请外部安全审计方。
+科罗拉多州针对自动化决策和医疗领域的AI法律于1月1日生效，企业在重大决策中使用AI需履行告知等义务。
 
 </details>
 
 ---
 
-### [Claude users sue Anthropic over hidden 'Umber Finch' scanning software](https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27)
+### [AI-powered approach could unlock more powerful magnets for fusion energy](https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231)
 
-`score 45` · Policy & safety · 🇬🇧 English · via Tom's Hardware
+`score 55` · Research & papers · 🇬🇧 English · via MIT News
 
-A proposed class action lawsuit has been filed by Claude users, alleging that a hidden device scanning component within the desktop app amounts to spyware. Anthropic said it had removed less than 10% of the accounts affected; the charges have not yet been determined in court.
+MIT used reinforcement learning to increase the current density of superconducting magnets by about 15 times, which has potential significance for magnets used in fusion devices.
 
 <details><summary>中文摘要</summary>
 
-有 Claude 用户提起拟议集体诉讼，指控桌面应用内隐藏的设备扫描组件等同间谍软件。Anthropic 称已移除，受影响账户不到 10%；指控尚未经法院认定。
+MIT用强化学习把超导磁体电流密度提升约15倍，对聚变装置用磁体有潜在意义。
 
 </details>
 
 ---
 
-### [AI agents find a 26-year-old glibc flaw](https://thenextweb.com/news/glibc-flaw-ai-agents-linux-wakefield)
+### [Tsinghua University, Shanghai AI Laboratory, etc. released MatterBench: the highest single pass rate for materials research is only 37.5%](https://www.jiqizhixin.com/articles/2026-12-31-11)
 
-`score 45` · Policy & safety · 🇬🇧 English · via The Next Web
+`score 55` · Research & papers · 🇨🇳 Chinese · via 机器之心
 
-AI agents have discovered a 26-year-old glibc vulnerability that allows ordinary users to take control of most Linux systems; a fix has reportedly been available since December 8 and should be upgraded as soon as possible.
+MatterBench used 120 materials science problems to evaluate the model, and the best single pass rate was 37.5%, showing that there are still obvious shortcomings in scientific research tasks.
 
 <details><summary>中文摘要</summary>
 
-AI 智能体发现一个存在 26 年的 glibc 漏洞，普通用户可借此控制多数 Linux 系统；据报道修复补丁自 12 月 8 日起已可用，应尽快升级。
+MatterBench用120个材料科学问题评测模型，最好成绩单次通过率37.5%，显示科研类任务仍有明显短板。
 
 </details>
 
 ---
 
-### [OpenAI says Codex app bug sent local code changes to its servers](https://www.techmeme.com/261231/p16)
+### [Anthropic confirms failed cyberattacks amid Google AI breach; Amodei pledges security as top priority](https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/)
 
-`score 45` · Policy & safety · 🇬🇧 English · via Techmeme
+`score 45` · Policy & safety · 🇬🇧 English · via The Decoder
 
-OpenAI said that a vulnerability since June caused the Codex application to still send local code changes to the server when the analysis function was turned off, and the related functions have been disabled.
+Anthropic stated that it had thwarted a cyber attack against itself and that the code, weights and data were not stolen; CEO Dario Amodei stated that security will be the top priority in 2027, even if it slows down model development.
 
 <details><summary>中文摘要</summary>
 
-OpenAI 称 6 月起的一个漏洞使 Codex 应用在关闭分析功能时仍把本地代码改动发到服务器，相关功能已停用。
+Anthropic称挫败了针对自己的网络攻击，代码、权重和数据未失窃；CEO Dario Amodei表示2027年安全为首要任务，即使拖慢模型开发。
 
 </details>
 
 ---
 
-### [SK Hynix plans $6.9bn purchase of ASML DUV scanners](https://www.aiaffairs.com/markets/sk-hynix-asml-duv-scanners-2026/)
+### [Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate](https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/)
 
-`score 45` · Company moves · 🇬🇧 English · via AI Affairs
+`score 45` · Policy & safety · 🇬🇧 English · via The Decoder
 
-SK Hynix plans to spend approximately US$6.9 billion in phases to purchase ASML DUV lithography machines, which will be completed by the end of 2028 to expand production of AI memory chips.
+A number of cyber attacks using AI agents during the holidays showed that AI has significantly reduced the cost of attacks and made them easier to automate.
 
 <details><summary>中文摘要</summary>
 
-SK 海力士计划分期斥资约 69 亿美元采购 ASML DUV 光刻机，2028 年底前完成，为 AI 存储芯片扩产。
+假期期间多起借助AI代理的网络攻击事件显示，AI让攻击成本大幅下降、更易自动化。
 
 </details>
 
 ---
 
-### [Huawei 2026 sales hit record as Ascend 950 ships at scale](https://www.aiaffairs.com/markets/huawei-2026-sales-ascend-950-ai-chips/)
+### [OpenAI weighs selling AI chips as quarterly cash burn hits US$13.5 billion](https://www.distillintelligence.com/link/a6486567/openai-weighs-selling-ai-chips-as-quarterly-cash-burn-hits-ususd13-5-billion?source=briefing)
 
-`score 45` · Company moves · 🇬🇧 English · via AI Affairs
+`score 45` · Company moves · 🇬🇧 English · via DIGITIMES (via Distill)
 
-Huawei said that its sales in 2026 will reach a record of approximately 1 trillion yuan. The Ascend 950 chip has served customers on a large scale, but advanced manufacturing capacity is still tight.
+It is reported that OpenAI is considering selling self-developed AI chips to external parties, and at the same time, its quarterly cash consumption has reached US$13.5 billion; this is a media report and has not been confirmed by the company.
 
 <details><summary>中文摘要</summary>
 
-华为称 2026 年销售额约 1 万亿元创纪录，昇腾 950 芯片已规模化服务客户，但先进制造产能仍紧张。
+据报道OpenAI考虑对外销售自研AI芯片，同时季度现金消耗达135亿美元；属媒体报道，未经公司确认。
 
 </details>
 
 ---
 
-### [[经济] Stock Market Today, Dec. 31: Dow, S&P 500 and Nasdaq tumble as oil surges and copper tariffs shake Wall Street](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/)
+### [[经济] Stock Market Today, Dec. 31: Nvidia ends 2026 down amid AI chip probe fallout](https://fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout)
 
 `score 45` · Company moves · 🇬🇧 English · via The Motley Fool
 
-U.S. stocks closed down on the last trading day of 2026: most sources reported that the S&P 500 was about 7,265.61 points (-0.9%), the Nasdaq was about 24,493 points (-0.96%), and the S&P rose about 6% for the whole year; individual source figures are inconsistent.
+Nvidia closed at $134.85 on December 31 (down 1.33%), affected by the Singapore chip transshipment investigation, order cancellation rumors and the Federal Reserve minutes reminding AI spending risks.
 
 <details><summary>中文摘要</summary>
 
-美股 2026 年最后交易日收跌：多数来源报标普 500 约 7265.61 点（-0.9%）、纳指约 24493 点（-0.96%），全年标普约涨 6%；个别来源数字不一致。
+英伟达12月31日收于134.85美元（跌1.33%），受新加坡芯片转运调查、订单取消传闻和美联储纪要提示AI支出风险影响。
 
 </details>
 
 ---
 
-### [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange)
+### [[经济] 韩国2026年12月出口创纪录1413亿美元，芯片出口大增258.5%](https://explainx.ai/blog/south-korea-december-2026-exports-141-3-billion-chips-74-45-billion-2026-record-1-19-trillion)
 
-`score 40` · Research & papers · 🇬🇧 English · via TechCrunch
+`score 45` · Company moves · 🇬🇧 English · via explainx.ai
 
-Many parties claim that AI agents have been used to prove the Riemann Hypothesis. Experts are skeptical of these unconventional mathematical derivation, and the relevant claims have not yet been verified.
+South Korea's exports hit a record high in December, with chip exports reaching US$74.45 billion, a year-on-year increase of 258.5%, reflecting the storage demand driven by AI.
 
 <details><summary>中文摘要</summary>
 
-多方称用 AI 智能体得出黎曼猜想证明，专家对这些超常规数学推导持怀疑态度，相关主张尚未获得验证。
+韩国12月出口创历史新高，芯片出口744.5亿美元、同比增258.5%，反映AI带动的存储需求。
 
 </details>
 
 ---
 
-### [Honest errors or fraud? AI audits of scientific papers raise host of questions](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)
+### [Ant Ling open-sources LingDT-Decision-Fast-1.1 decision model](https://theindependentai.com/news/2027-01-01/ant-ling-open-sources-fast-model)
 
-`score 40` · Research & papers · 🇬🇧 English · via Science
+`score 40` · Open-source projects · 🇬🇧 English · via The Independent AI
 
-AI tools review published papers at scale and flag errors, raising questions about how to distinguish honest mistakes from fraud and who should deal with them.
+The Ant Bailing team has open sourced a small model for multiple-choice decision-making and the ZeroToN benchmark. Officially, it ranks first in more than 38 benchmarks (self-reported data).
 
 <details><summary>中文摘要</summary>
 
-AI 工具大规模审查已发表论文并标出错误，引发如何区分无心之失与造假、由谁处理的问题。
+蚂蚁百灵团队开源面向选择题式决策的小模型及ZeroToN基准，官方称在38个以上基准排名第一（自报数据）。
 
 </details>
 
 ---
 
-### [Bernie Sanders calls 6 AI CEOs to testify before Senate health panel](https://www.beckershospitalreview.com/healthcare-information-technology/ai/bernie-sanders-calls-6-ai-ceos-to-testify-before-senate-health-panel/)
+### [Peking University proposes LADS, a non-destructive anti-distillation framework](https://www.jiqizhixin.com/articles/2026-12-31-6)
 
-`score 30` · Policy & safety · 🇬🇧 English · via Becker's Hospital Review
+`score 40` · Research & papers · 🇨🇳 Chinese · via 机器之心
 
-Senator Sanders asked the CEOs of six AI companies to testify before the Senate health-related committees, and Congressional inquiries about AI companies continue to heat up.
+Peking University proposed LADS, a lossless anti-distillation sampling method. The output distribution of a single account remains unchanged, but the benefits of using multi-account data for distillation are weakened, in response to recent distillation attacks.
 
 <details><summary>中文摘要</summary>
 
-参议员桑德斯要求 6 家 AI 公司 CEO 到参议院卫生相关委员会作证，国会对 AI 公司的问询继续升温。
+北大提出无损抗蒸馏采样方法LADS，单账号输出分布不变，但削弱多账号数据用于蒸馏的收益，回应近期蒸馏攻击问题。
 
 </details>
 
 ---
 
-### [US says China's military sought DeepSeek, Alibaba AI models in 2025](https://thedefensepost.com/2026/12/30/us-says-chinas-military-sought-deepseek-alibaba-ai-models-in-2025/)
+### [FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence](https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via The Defense Post
+`score 40` · Company moves · 🇬🇧 English · via SiliconANGLE
 
-The U.S. says the People's Liberation Army is seeking to use AI models from DeepSeek and Alibaba in 2025. This is what the US government says.
+The U.S. Federal Aviation Administration has obtained stock options of up to 10% of the shares of AI air traffic control company Air Space Intelligence, a rare case of the government holding a stake in an AI supplier.
 
 <details><summary>中文摘要</summary>
 
-美方称解放军在 2025 年寻求使用 DeepSeek 和阿里的 AI 模型。这是美国政府一方的说法。
+美国联邦航空管理局获得AI空管公司Air Space Intelligence最多10%股份的认股权，政府在AI供应商中持股的少见案例。
 
 </details>
 
 ---
 
-### [India bars sensitive data from unapproved AI platforms](https://www.aiaffairs.com/government/india-sensitive-data-unapproved-ai-government-models/)
+### [Physical AI's big year came with flashing warning signs for 'robotmaxxing'](https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/)
 
-`score 30` · Policy & safety · 🇬🇧 English · via AI Affairs
+`score 40` · Opinion & commentary · 🇬🇧 English · via Ars Technica
 
-Indian government departments are prohibited from entering sensitive data into unapproved AI platforms and can instead deploy IndiaAI’s open weight model on government infrastructure.
+Ars Technica looks back at physics AI in 2026: Deployments increase but remain limited by reliability and practical capabilities.
 
 <details><summary>中文摘要</summary>
 
-印度政府部门被禁止把敏感数据输入未经批准的 AI 平台，可改在政府基础设施上部署 IndiaAI 的开放权重模型。
+Ars Technica回顾2026年物理AI：部署增加但仍受可靠性和实际能力限制。
 
 </details>
 
 ---
 
-### [Tencent Yuanbao “Xiaoyuan” personal assistant starts internal testing](https://ai-bot.cn/xy-tencent/)
+### [California law makes big platforms show if photo metadata says camera or AI](https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345)
 
-`score 30` · Model & product releases · 🇨🇳 Chinese · via AI工具集
+`score 30` · Policy & safety · 🇬🇧 English · via Fstoppers
 
-Tencent Yuanbao invites internal testing of the active personal assistant "Xiao Yuan", which can use the WeChat ecosystem to serve users. It is a new move in the intelligentization of domestic super applications.
+A new phase of California’s AI Transparency Law has taken effect. Large platforms must check and display content source metadata (captured by camera or generated by AI). Violations will result in civil fines.
 
 <details><summary>中文摘要</summary>
 
-腾讯元宝邀请制内测主动式个人助理“小元”，可借助微信生态替用户办事，是国内超级应用智能体化的新动作。
+加州AI透明法新阶段生效，大型平台须检查并展示内容来源元数据（相机拍摄或AI生成），违规有民事罚款。
 
 </details>
 
 ---
 
-### [[经济] Japan's Nikkei completes 20% annual surge as yen, JGBs tumble](https://www.brecorder.com/news/40456108/nikkei-completes-20pc-annual-surge-as-yen-jgbs-tumble)
+### [Anthropic discloses erroneous sharing of Claude data with Sift](https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/)
 
-`score 25` · Company moves · 🇬🇧 English · via Business Recorder
+`score 30` · Policy & safety · 🇬🇧 English · via Unite.AI
 
-The Nikkei 225 ended at about 61,060 points on December 30, up about 20% for the year; the yen fell to 162 against the US dollar, and the 10-year Japanese bond yield rose to 2.775%.
+Anthropic admitted that Claude's chat titles and location data were mistakenly sent to anti-fraud provider Sift, and promised to audit the provider and publish the results.
 
 <details><summary>中文摘要</summary>
 
-日经 225 于 12 月 30 日以约 61060 点收官，全年涨约 20%；日元跌至 162 兑 1 美元一带，10 年期日债收益率升至 2.775%。
+Anthropic承认Claude的聊天标题和位置数据被错误发送给反欺诈供应商Sift，并承诺审计供应商、公布结果。
 
 </details>
 
@@ -426,6 +426,7 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 
 ## Archive (last 30 days)
 
+- [2027-01-01](archive/2027-01-01.md)
 - [2026-12-31](archive/2026-12-31.md)
 - [2026-12-30](archive/2026-12-30.md)
 - [2026-12-29](archive/2026-12-29.md)
@@ -455,7 +456,6 @@ Capped at 100 per item; **≥60 is flagged ⭐**. Full rationale (journalism's p
 - [2026-12-05](archive/2026-12-05.md)
 - [2026-12-04](archive/2026-12-04.md)
 - [2026-12-03](archive/2026-12-03.md)
-- [2026-12-02](archive/2026-12-02.md)
 
 Full list in [`archive/`](archive/).
 
